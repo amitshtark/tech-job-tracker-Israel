@@ -1,14 +1,14 @@
 {
   "last_run": {
-    "timestamp": "2026-11-30T11:00:21.952477+00:00",
+    "timestamp": "2026-11-30T14:38:21.190502+00:00",
     "status": "completed",
     "companies": {
       "total": 338,
-      "successful_scrapes": 280,
-      "failed_scrapes": 58,
+      "successful_scrapes": 282,
+      "failed_scrapes": 56,
       "scrape_methods": {
         "ats_api": 15,
-        "html": 256,
+        "html": 258,
         "playwright": 9,
         "unknown": 0
       },
@@ -17,12 +17,11 @@
         "Network exception: ConnectionError": 5,
         "LinkedIn": 6,
         "429": 2,
-        "SPA": 6,
         "Network exception: SSLError": 2,
-        "HTTP error 430": 1,
+        "SPA": 6,
         "HTTP error 247": 1,
-        "Timeout": 5,
         "HTTP error 400": 1,
+        "Timeout": 4,
         "HTTP error 520": 1,
         "HTTP error 500": 2,
         "HTTP error 491": 1,
@@ -31,11 +30,11 @@
       "broken_404": []
     },
     "filtering": {
-      "candidate_links_found": 422,
-      "unseen_candidates": 351,
+      "candidate_links_found": 426,
+      "unseen_candidates": 358,
       "skipped_short_description": 0,
-      "rejected_excessive_min_yoe": 141,
-      "rejected_location_gate": 113,
+      "rejected_excessive_min_yoe": 143,
+      "rejected_location_gate": 111,
       "playwright_detail_fetch_cap_hits": 0
     },
     "location_rejected_sample": [
@@ -85,21 +84,21 @@
       },
       {
         "company": "apple",
-        "title": "PHY Firmware Design & Development Engineer",
-        "matched_phrase": "5+ years of experience",
-        "url": "https://jobs.apple.com/en-il/details/200696454-0881/phy-firmware-design-development-engineer?team=HRDWR"
+        "title": "BT MAC System Engineer",
+        "matched_phrase": "5+ years of",
+        "url": "https://jobs.apple.com/en-il/details/200697045-1451/bt-mac-system-engineer?team=HRDWR"
+      },
+      {
+        "company": "apple",
+        "title": "BT MAC System Engineer",
+        "matched_phrase": "5+ years of",
+        "url": "https://jobs.apple.com/en-il/details/200697045-0865/bt-mac-system-engineer?team=HRDWR"
       },
       {
         "company": "apple",
         "title": "PHY Firmware Design & Development Engineer",
         "matched_phrase": "5+ years of experience",
         "url": "https://jobs.apple.com/en-il/details/200696454-0865/phy-firmware-design-development-engineer?team=HRDWR"
-      },
-      {
-        "company": "apple",
-        "title": "VLSI Product Engineer",
-        "matched_phrase": "5+ years of experience",
-        "url": "https://jobs.apple.com/en-il/details/200695423-1451/vlsi-product-engineer?team=HRDWR"
       }
     ],
     "spa_failures_sample": [
@@ -136,11 +135,19 @@
       "approved_jobs": [
         {
           "company": "Logica-it",
-          "title": "מהנדס/ת חומרה דיגיטלית אלקטרוניקה וחשמל גוש דן",
-          "url": "https://logica-it.com/jobs/21518/",
-          "location": "Tel Aviv, Israel",
-          "experience": "About 2 years of experience required",
-          "text_snippet": "- משרות טכנולוגיות - משרות הייטק - דרושים - חברת Logica-IT\nשלחו קורות חיים\nמשרות\nמשרות\nחיפוש משרה\nמהנדס/ת חומרה דיגיטלית\nמספר משרה:\n21518\nגוש דן\nלחברת הייטק מובילה אנו מגייסים\nמהנדס/ת חומרה דיגיטלית\nמיקום: תל אביב, קו רכבת\nמה תעשו בתפקיד?\nתכנון ואימות (Verification) של מערכות דיגיטליות מתקדמות.\nאיתור ופתרון תקלות מורכבות ברמת הכרטיס האלקטרוני (Board Level Debug).\nעבודה מעשית עם ממשקים מהירים כגון DDR, PCIe, SerDes ועוד.\nשיתוף פעולה כחלק מצוות דינמי ומונחה חדשנות.\nאחריות מלאה על העבודה, משלב התכנון ועד האימות והבדיקות במעבדה.\nמה אנחנו מחפשים?\nתואר ראשון (B.Sc.) בהנדסת חשמל וניסיון של כשנתיים בת"
+          "title": "SQL Developer תוכנה גוש דן",
+          "url": "https://logica-it.com/jobs/21575/",
+          "location": "גוש דן",
+          "experience": "Entry-level SQL developer / beginning of the path",
+          "text_snippet": "- משרות טכנולוגיות - משרות הייטק - דרושים - חברת Logica-IT\nשלחו קורות חיים\nמשרות\nמשרות\nחיפוש משרה\nSQL Developer\nמספר משרה:\n21575\nגוש דן השפלה\n*מפתח/ת SQL בתחילת הדרך? זו ההזדמנות שלך להיכנס לעולם האינטגרציות!*\nלחברה מובילה דרוש/ה מפתח/ת SQL לתפקיד מגוון הכולל פיתוח וחיבור בין מערכות ארגוניות, עבודה עם בסיסי נתונים ופתרון אתגרים טכנולוגיים.\n*מה בתפקיד?*\n– פיתוח ותחזוקה של ממשקים בין מערכות.\n– עבודה עם SQL Server, כתיבת שאילתות ותהליכי נתונים.\n– ניטור ממשקים, איתור תקלות ופתרונן.\n– עבודה מול צוותי פיתוח ומערכות שונות בארגון.\n– למידה והתנסות בטכנולוגיות אינטגרציה מתקדמות.\n*מה אנחנו מחפשים?*\n– השכ"
+        },
+        {
+          "company": "upwind",
+          "title": "Full Stack Engineer Tel Aviv  ·  Full-time",
+          "url": "https://www.upwind.io/careers/co/tel-aviv/8F.570/full-stack-engineer/all",
+          "location": "Tel Aviv",
+          "experience": "No minimum years of experience required for this non-senior full-stack engineering role",
+          "text_snippet": "About the RoleWe are looking for a Full-Stack Engineer to join a unique and highly impactful team at Upwind.This team operates across both frontend and backend, building a core internal platform that powers critical workflows across the company - including R&D, Product, MDR, and Security Research teams. This system is at the heart of how Upwind operates, enabling powerful capabilities and directly impacting day-to-day work across the organization. This is a highly sensitive and critical system that directly impacts production environments and customer experience, requiring strong ownership and"
         }
       ],
       "rejected_sample": [
@@ -194,11 +201,19 @@
         },
         {
           "company": "apple",
-          "title": "PHY Firmware Design & Development Engineer",
-          "url": "https://jobs.apple.com/en-il/details/200696454-0881/phy-firmware-design-development-engineer?team=HRDWR",
-          "location": "Israel",
+          "title": "BT MAC System Engineer",
+          "url": "https://jobs.apple.com/en-il/details/200697045-1451/bt-mac-system-engineer?team=HRDWR",
+          "location": "Haifa",
           "rejection_stage": "experience_gate",
-          "reason": "Minimum YOE exceeds 2: 5+ years of experience"
+          "reason": "Minimum YOE exceeds 2: 5+ years of"
+        },
+        {
+          "company": "apple",
+          "title": "BT MAC System Engineer",
+          "url": "https://jobs.apple.com/en-il/details/200697045-0865/bt-mac-system-engineer?team=HRDWR",
+          "location": "Herzliya",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: 5+ years of"
         },
         {
           "company": "apple",
@@ -215,281 +230,40 @@
           "location": "Haifa",
           "rejection_stage": "experience_gate",
           "reason": "Minimum YOE exceeds 2: 5+ years of experience"
-        },
-        {
-          "company": "apple",
-          "title": "VLSI Product Engineer",
-          "url": "https://jobs.apple.com/en-il/details/200695423-0865/vlsi-product-engineer?team=HRDWR",
-          "location": "Herzliya",
-          "rejection_stage": "experience_gate",
-          "reason": "Minimum YOE exceeds 2: 5+ years of experience"
         }
       ],
-      "final_approved_count": 0
+      "final_approved_count": 2
     },
-    "demoted_false_positives": [
-      {
-        "company": "Logica-it",
-        "title": "מהנדס/ת חומרה דיגיטלית אלקטרוניקה וחשמל גוש דן",
-        "url": "https://logica-it.com/jobs/21518/",
-        "location": "Tel Aviv, Israel",
-        "experience": "About 2 years of experience required",
-        "text_snippet": "- משרות טכנולוגיות - משרות הייטק - דרושים - חברת Logica-IT\nשלחו קורות חיים\nמשרות\nמשרות\nחיפוש משרה\nמהנדס/ת חומרה דיגיטלית\nמספר משרה:\n21518\nגוש דן\nלחברת הייטק מובילה אנו מגייסים\nמהנדס/ת חומרה דיגיטלית\nמיקום: תל אביב, קו רכבת\nמה תעשו בתפקיד?\nתכנון ואימות (Verification) של מערכות דיגיטליות מתקדמות.\nאיתור ופתרון תקלות מורכבות ברמת הכרטיס האלקטרוני (Board Level Debug).\nעבודה מעשית עם ממשקים מהירים כגון DDR, PCIe, SerDes ועוד.\nשיתוף פעולה כחלק מצוות דינמי ומונחה חדשנות.\nאחריות מלאה על העבודה, משלב התכנון ועד האימות והבדיקות במעבדה.\nמה אנחנו מחפשים?\nתואר ראשון (B.Sc.) בהנדסת חשמל וניסיון של כשנתיים בת",
-        "reason": "The role is Digital Hardware / Electronics and Electrical Engineering (מהנדס/ת חומרה דיגיטלית), which does not match the configured target roles (Software Development, Backend, Frontend, Fullstack, Mobile, AI/ML, Data Science, Algorithms, MLOps, Software Automation).",
-        "failed_checks": [
-          "is_target_role"
-        ]
-      }
-    ],
-    "conclusions": "ריצת הזחילה מציגה אחוז הצלחה סביר בגישה לאתרים (280 מתוך 338), אך סובלת מכשלים משמעותיים באתרי SPA (כגון Elbit ו-Humanz) ומסנן תפקידים שגוי שאשר משרת חומרה למרות שאינה נמצאת ביעדי המערכת. בנוסף, ישנו נפח חסימות משמעותי (403 ו-429) שמגביל את גילוי המשרות.",
+    "demoted_false_positives": [],
+    "conclusions": "ריצת הזחילה הפעילה בהצלחה 282 מתוך 338 חברות, אך סבלה מבעיות חסימה וגישה מסוג SPA (כגון ב-Elbit ו-Humanz) ומספר שגיאות 403 (24 מקרים). מנגנוני הסינון תפקדו כראוי בסינון משרות מחוץ לישראל (111 נדחו) ובסינון משרות עם דרישת ניסיון גבוהה (143 נדחו), אך אחוז ההמרה הסופי נמוך מאוד ביחס ל-426 קישורים שנמצאו.",
     "recommendations": [
-      "יש לעדכן את מסנן התפקידים (target_roles) או להוסיף מנגנון אימות נוקשה יותר כדי למנוע הכללה שגויה של משרות חומרה ואלקטרוניקה כמו זו של Logica-it.",
-      "יש לשדרג את מנגנון הרינדור עבור אתרי SPA (כפי שנצפה בדגימת הכשלים של Elbit Systems ו-Humanz) המדווחים על 0 קישורים לאחר רינדור.",
-      "מומלץ לטפל בשגיאות ה-403 וה-429 הנפוצות (24 שגיאות 403) באמצעות החלפת פרוקסי או התאמת User-Agent כדי להגדיל את כמות החילוצים המוצלחים.",
-      "יש לבחון את הגדרות סינון המיקום והניסיון כדי לוודא שאין פספוס של משרות רלוונטיות עקב שגיאות פרסינג של טקסט חופשי."
+      "יש לשלב כלי רינדור מתקדם (כגון Playwright או API ייעודי) עבור אתרי חברות הנופלים בקטגוריית SPA, שכן אותרו 5 אתרים מרכזיים שלא החזירו קישורים כלל עקב בעיות רינדור.",
+      "מומלץ לחקור את גורמי שגיאות ה-403 (24 חברות) ולבחון הוספת Rotating Proxies או התאמת User-Agent כדי לצמצם את כשלונות הסגירה.",
+      "כדאי להרחיב את טווח התפקידים או לבדוק את הגדרות ה-Target Roles, שכן מתוך 426 קישורים שנמצאו רק 2 משרות עברו את כל השלבים ואושרו."
     ],
     "second_judge": [
       {
         "job_index": 1,
         "is_single_specific_job": true,
-        "is_target_role": false,
+        "is_target_role": true,
         "is_matching_yoe": true,
         "is_matching_location": true,
-        "approved": false,
-        "reason": "The role is Digital Hardware / Electronics and Electrical Engineering (מהנדס/ת חומרה דיגיטלית), which does not match the configured target roles (Software Development, Backend, Frontend, Fullstack, Mobile, AI/ML, Data Science, Algorithms, MLOps, Software Automation)."
+        "approved": true,
+        "reason": "משרת SQL Developer המכוונת לתחילת הדרך (0-2 שנים), ממוקמת בגוש דן (ישראל), ועונה על הגדרות תפקידי הפיתוח."
+      },
+      {
+        "job_index": 2,
+        "is_single_specific_job": true,
+        "is_target_role": true,
+        "is_matching_yoe": true,
+        "is_matching_location": true,
+        "approved": true,
+        "reason": "משרת Full Stack Engineer בתל אביב, ללא דרישת שנות ניסיון מינימליות למשרה לא-בכירה, תואמת לתפקידי הפיתוח המוגדרים."
       }
     ],
     "audit_status": "completed"
   },
   "runs": [
-    {
-      "timestamp": "2026-11-29T14:38:55.453116+00:00",
-      "status": "completed",
-      "companies": {
-        "total": 338,
-        "successful_scrapes": 282,
-        "failed_scrapes": 56,
-        "scrape_methods": {
-          "ats_api": 15,
-          "html": 258,
-          "playwright": 9,
-          "unknown": 0
-        },
-        "failure_breakdown": {
-          "403": 25,
-          "Network exception: ConnectionError": 5,
-          "LinkedIn": 6,
-          "429": 2,
-          "SPA": 5,
-          "Network exception: SSLError": 2,
-          "HTTP error 247": 1,
-          "Timeout": 4,
-          "HTTP error 400": 1,
-          "HTTP error 520": 1,
-          "HTTP error 500": 2,
-          "HTTP error 491": 1,
-          "HTTP error 502": 1
-        },
-        "broken_404": []
-      },
-      "filtering": {
-        "candidate_links_found": 420,
-        "unseen_candidates": 346,
-        "skipped_short_description": 0,
-        "rejected_excessive_min_yoe": 129,
-        "rejected_location_gate": 101,
-        "playwright_detail_fetch_cap_hits": 22
-      },
-      "location_rejected_sample": [
-        {
-          "company": "AllCloud",
-          "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
-          "page_location": "București, RO",
-          "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
-          "page_location": "Romania",
-          "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
-          "page_location": "București, RO",
-          "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "Forward Deployed Engineer Professional Services  ·  Full-time  ·  Intermediate",
-          "page_location": "Romania",
-          "url": "https://allcloud.io/careers/co/romania/ED.57F/forward-deployed-engineer/all"
-        },
-        {
-          "company": "EY ISRAEL",
-          "title": "Learn about AI-empowered career experiences at EY",
-          "page_location": "Select your locationLocal sites / Select your location",
-          "url": "https://www.ey.com/en_gl/careers/ai"
-        }
-      ],
-      "yoe_rejected_sample": [
-        {
-          "company": "AI21 Labs",
-          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-          "matched_phrase": "3+ years",
-          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
-        },
-        {
-          "company": "AllCloud",
-          "title": "G&A - IT Specialist IT/IS  ·  Full-time  ·  Intermediate",
-          "matched_phrase": "5+ years of experience",
-          "url": "https://allcloud.io/careers/co/israel/3B.47E/ga-it-specialist/all"
-        },
-        {
-          "company": "apple",
-          "title": "PHY Firmware Design & Development Engineer",
-          "matched_phrase": "5+ years of experience",
-          "url": "https://jobs.apple.com/en-il/details/200696454-0881/phy-firmware-design-development-engineer?team=HRDWR"
-        },
-        {
-          "company": "apple",
-          "title": "PHY Firmware Design & Development Engineer",
-          "matched_phrase": "5+ years of experience",
-          "url": "https://jobs.apple.com/en-il/details/200696454-0865/phy-firmware-design-development-engineer?team=HRDWR"
-        },
-        {
-          "company": "apple",
-          "title": "VLSI Product Engineer",
-          "matched_phrase": "5+ years of experience",
-          "url": "https://jobs.apple.com/en-il/details/200695423-1451/vlsi-product-engineer?team=HRDWR"
-        }
-      ],
-      "spa_failures_sample": [
-        {
-          "company": "Elbit Systems Ltd",
-          "url": "https://elbitsystemscareer.com/jobs/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Haat",
-          "url": "https://careers.haat.delivery/careers",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Humanz",
-          "url": "https://www.humanz.com/careers/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Ness",
-          "url": "https://www.ness-tech.co.il/careers/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "SB0",
-          "url": "https://sb0.tech/",
-          "reason": "No job links found after rendering"
-        }
-      ],
-      "ai": {
-        "batches_sent": 15,
-        "http_429_count": 0,
-        "circuit_breaker_triggered": false,
-        "approved_jobs": [],
-        "rejected_sample": [
-          {
-            "company": "AI21 Labs",
-            "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-            "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
-            "location": "Tel Aviv",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 3+ years"
-          },
-          {
-            "company": "AllCloud",
-            "title": "G&A - IT Specialist IT/IS  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/israel/3B.47E/ga-it-specialist/all",
-            "location": "Ra'anana, Israel",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
-          },
-          {
-            "company": "AllCloud",
-            "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all",
-            "location": "București, RO",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: București, RO"
-          },
-          {
-            "company": "AllCloud",
-            "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all",
-            "location": "Romania",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: Romania"
-          },
-          {
-            "company": "AllCloud",
-            "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
-            "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all",
-            "location": "București, RO",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: București, RO"
-          },
-          {
-            "company": "AllCloud",
-            "title": "Forward Deployed Engineer Professional Services  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/romania/ED.57F/forward-deployed-engineer/all",
-            "location": "Romania",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: Romania"
-          },
-          {
-            "company": "apple",
-            "title": "PHY Firmware Design & Development Engineer",
-            "url": "https://jobs.apple.com/en-il/details/200696454-0881/phy-firmware-design-development-engineer?team=HRDWR",
-            "location": "Israel",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
-          },
-          {
-            "company": "apple",
-            "title": "PHY Firmware Design & Development Engineer",
-            "url": "https://jobs.apple.com/en-il/details/200696454-0865/phy-firmware-design-development-engineer?team=HRDWR",
-            "location": "Herzliya",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
-          },
-          {
-            "company": "apple",
-            "title": "VLSI Product Engineer",
-            "url": "https://jobs.apple.com/en-il/details/200695423-1451/vlsi-product-engineer?team=HRDWR",
-            "location": "Haifa",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
-          },
-          {
-            "company": "apple",
-            "title": "VLSI Product Engineer",
-            "url": "https://jobs.apple.com/en-il/details/200695423-0865/vlsi-product-engineer?team=HRDWR",
-            "location": "Herzliya",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
-          }
-        ],
-        "final_approved_count": 0
-      },
-      "demoted_false_positives": [],
-      "conclusions": "מהלשכה עולה כי מריצת הזחילה לא אושרו משרות כלל (final_approved_count: 0), בעיקר עקב סינון מחמיר של שנות ניסיון ומיקום. בנוסף, קיימות תקלות עיבוד ב-5 אתרי SPA (כגון Elbit Systems ו-Humanz) שלא הצליחו לייצר קישורי משרות.",
-      "recommendations": [
-        "יש לעדכן את מנגנון הרינדור (Playwright) עבור אתרי ה-SPA שנכשלו (כדוגמת Elbit Systems ו-Humanz) מאחר ולא נמצאו בהם קישורי משרות.",
-        "מומלץ לבحון מחדש את סינון המיקום הגלובלי, שכן חלק ממשרות AllCloud ברומניה נדחו בצורה תקינה אך כדאי לוודא שחברות בינלאומיות לא מסוננות בטעות במלואן.",
-        "לאור העובדה שכל המשרות נדחו בשערי הניסיון והמיקום (129 בגין ניסיון ו-101 בגין מיקום), מומלץ לבדוק האם טווח הניסיון המבוקש (0-2) הדוק מדי ביחס למשרות הגוזלות את עיקר התוצאות בשוק הישראלי."
-      ],
-      "second_judge": [],
-      "audit_status": "completed"
-    },
     {
       "timestamp": "2026-11-29T18:21:10.722490+00:00",
       "status": "completed",
@@ -1497,6 +1271,270 @@
           "is_matching_location": true,
           "approved": false,
           "reason": "The role is Digital Hardware / Electronics and Electrical Engineering (מהנדס/ת חומרה דיגיטלית), which does not match the configured target roles (Software Development, Backend, Frontend, Fullstack, Mobile, AI/ML, Data Science, Algorithms, MLOps, Software Automation)."
+        }
+      ],
+      "audit_status": "completed"
+    },
+    {
+      "timestamp": "2026-11-30T14:38:21.190502+00:00",
+      "status": "completed",
+      "companies": {
+        "total": 338,
+        "successful_scrapes": 282,
+        "failed_scrapes": 56,
+        "scrape_methods": {
+          "ats_api": 15,
+          "html": 258,
+          "playwright": 9,
+          "unknown": 0
+        },
+        "failure_breakdown": {
+          "403": 24,
+          "Network exception: ConnectionError": 5,
+          "LinkedIn": 6,
+          "429": 2,
+          "Network exception: SSLError": 2,
+          "SPA": 6,
+          "HTTP error 247": 1,
+          "HTTP error 400": 1,
+          "Timeout": 4,
+          "HTTP error 520": 1,
+          "HTTP error 500": 2,
+          "HTTP error 491": 1,
+          "HTTP error 502": 1
+        },
+        "broken_404": []
+      },
+      "filtering": {
+        "candidate_links_found": 426,
+        "unseen_candidates": 358,
+        "skipped_short_description": 0,
+        "rejected_excessive_min_yoe": 143,
+        "rejected_location_gate": 111,
+        "playwright_detail_fetch_cap_hits": 0
+      },
+      "location_rejected_sample": [
+        {
+          "company": "AllCloud",
+          "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
+          "page_location": "București, RO",
+          "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all"
+        },
+        {
+          "company": "AllCloud",
+          "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
+          "page_location": "Romania",
+          "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all"
+        },
+        {
+          "company": "AllCloud",
+          "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
+          "page_location": "București, RO",
+          "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all"
+        },
+        {
+          "company": "AllCloud",
+          "title": "Forward Deployed Engineer Professional Services  ·  Full-time  ·  Intermediate",
+          "page_location": "Romania",
+          "url": "https://allcloud.io/careers/co/romania/ED.57F/forward-deployed-engineer/all"
+        },
+        {
+          "company": "EY ISRAEL",
+          "title": "Learn about AI-empowered career experiences at EY",
+          "page_location": "Select your locationLocal sites / Select your location",
+          "url": "https://www.ey.com/en_gl/careers/ai"
+        }
+      ],
+      "yoe_rejected_sample": [
+        {
+          "company": "AI21 Labs",
+          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+          "matched_phrase": "3+ years",
+          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
+        },
+        {
+          "company": "AllCloud",
+          "title": "G&A - IT Specialist IT/IS  ·  Full-time  ·  Intermediate",
+          "matched_phrase": "5+ years of experience",
+          "url": "https://allcloud.io/careers/co/israel/3B.47E/ga-it-specialist/all"
+        },
+        {
+          "company": "apple",
+          "title": "BT MAC System Engineer",
+          "matched_phrase": "5+ years of",
+          "url": "https://jobs.apple.com/en-il/details/200697045-1451/bt-mac-system-engineer?team=HRDWR"
+        },
+        {
+          "company": "apple",
+          "title": "BT MAC System Engineer",
+          "matched_phrase": "5+ years of",
+          "url": "https://jobs.apple.com/en-il/details/200697045-0865/bt-mac-system-engineer?team=HRDWR"
+        },
+        {
+          "company": "apple",
+          "title": "PHY Firmware Design & Development Engineer",
+          "matched_phrase": "5+ years of experience",
+          "url": "https://jobs.apple.com/en-il/details/200696454-0865/phy-firmware-design-development-engineer?team=HRDWR"
+        }
+      ],
+      "spa_failures_sample": [
+        {
+          "company": "Elbit Systems Ltd",
+          "url": "https://elbitsystemscareer.com/jobs/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Haat",
+          "url": "https://careers.haat.delivery/careers",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Humanz",
+          "url": "https://www.humanz.com/careers/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Ness",
+          "url": "https://www.ness-tech.co.il/careers/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "SB0",
+          "url": "https://sb0.tech/",
+          "reason": "No job links found after rendering"
+        }
+      ],
+      "ai": {
+        "batches_sent": 13,
+        "http_429_count": 0,
+        "circuit_breaker_triggered": false,
+        "approved_jobs": [
+          {
+            "company": "Logica-it",
+            "title": "SQL Developer תוכנה גוש דן",
+            "url": "https://logica-it.com/jobs/21575/",
+            "location": "גוש דן",
+            "experience": "Entry-level SQL developer / beginning of the path",
+            "text_snippet": "- משרות טכנולוגיות - משרות הייטק - דרושים - חברת Logica-IT\nשלחו קורות חיים\nמשרות\nמשרות\nחיפוש משרה\nSQL Developer\nמספר משרה:\n21575\nגוש דן השפלה\n*מפתח/ת SQL בתחילת הדרך? זו ההזדמנות שלך להיכנס לעולם האינטגרציות!*\nלחברה מובילה דרוש/ה מפתח/ת SQL לתפקיד מגוון הכולל פיתוח וחיבור בין מערכות ארגוניות, עבודה עם בסיסי נתונים ופתרון אתגרים טכנולוגיים.\n*מה בתפקיד?*\n– פיתוח ותחזוקה של ממשקים בין מערכות.\n– עבודה עם SQL Server, כתיבת שאילתות ותהליכי נתונים.\n– ניטור ממשקים, איתור תקלות ופתרונן.\n– עבודה מול צוותי פיתוח ומערכות שונות בארגון.\n– למידה והתנסות בטכנולוגיות אינטגרציה מתקדמות.\n*מה אנחנו מחפשים?*\n– השכ"
+          },
+          {
+            "company": "upwind",
+            "title": "Full Stack Engineer Tel Aviv  ·  Full-time",
+            "url": "https://www.upwind.io/careers/co/tel-aviv/8F.570/full-stack-engineer/all",
+            "location": "Tel Aviv",
+            "experience": "No minimum years of experience required for this non-senior full-stack engineering role",
+            "text_snippet": "About the RoleWe are looking for a Full-Stack Engineer to join a unique and highly impactful team at Upwind.This team operates across both frontend and backend, building a core internal platform that powers critical workflows across the company - including R&D, Product, MDR, and Security Research teams. This system is at the heart of how Upwind operates, enabling powerful capabilities and directly impacting day-to-day work across the organization. This is a highly sensitive and critical system that directly impacts production environments and customer experience, requiring strong ownership and"
+          }
+        ],
+        "rejected_sample": [
+          {
+            "company": "AI21 Labs",
+            "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+            "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
+            "location": "Tel Aviv",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years"
+          },
+          {
+            "company": "AllCloud",
+            "title": "G&A - IT Specialist IT/IS  ·  Full-time  ·  Intermediate",
+            "url": "https://allcloud.io/careers/co/israel/3B.47E/ga-it-specialist/all",
+            "location": "Ra'anana, Israel",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
+          },
+          {
+            "company": "AllCloud",
+            "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
+            "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all",
+            "location": "București, RO",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: București, RO"
+          },
+          {
+            "company": "AllCloud",
+            "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
+            "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all",
+            "location": "Romania",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: Romania"
+          },
+          {
+            "company": "AllCloud",
+            "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
+            "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all",
+            "location": "București, RO",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: București, RO"
+          },
+          {
+            "company": "AllCloud",
+            "title": "Forward Deployed Engineer Professional Services  ·  Full-time  ·  Intermediate",
+            "url": "https://allcloud.io/careers/co/romania/ED.57F/forward-deployed-engineer/all",
+            "location": "Romania",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: Romania"
+          },
+          {
+            "company": "apple",
+            "title": "BT MAC System Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697045-1451/bt-mac-system-engineer?team=HRDWR",
+            "location": "Haifa",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          },
+          {
+            "company": "apple",
+            "title": "BT MAC System Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697045-0865/bt-mac-system-engineer?team=HRDWR",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          },
+          {
+            "company": "apple",
+            "title": "PHY Firmware Design & Development Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200696454-0865/phy-firmware-design-development-engineer?team=HRDWR",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
+          },
+          {
+            "company": "apple",
+            "title": "VLSI Product Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200695423-1451/vlsi-product-engineer?team=HRDWR",
+            "location": "Haifa",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
+          }
+        ],
+        "final_approved_count": 2
+      },
+      "demoted_false_positives": [],
+      "conclusions": "ריצת הזחילה הפעילה בהצלחה 282 מתוך 338 חברות, אך סבלה מבעיות חסימה וגישה מסוג SPA (כגון ב-Elbit ו-Humanz) ומספר שגיאות 403 (24 מקרים). מנגנוני הסינון תפקדו כראוי בסינון משרות מחוץ לישראל (111 נדחו) ובסינון משרות עם דרישת ניסיון גבוהה (143 נדחו), אך אחוז ההמרה הסופי נמוך מאוד ביחס ל-426 קישורים שנמצאו.",
+      "recommendations": [
+        "יש לשלב כלי רינדור מתקדם (כגון Playwright או API ייעודי) עבור אתרי חברות הנופלים בקטגוריית SPA, שכן אותרו 5 אתרים מרכזיים שלא החזירו קישורים כלל עקב בעיות רינדור.",
+        "מומלץ לחקור את גורמי שגיאות ה-403 (24 חברות) ולבחון הוספת Rotating Proxies או התאמת User-Agent כדי לצמצם את כשלונות הסגירה.",
+        "כדאי להרחיב את טווח התפקידים או לבדוק את הגדרות ה-Target Roles, שכן מתוך 426 קישורים שנמצאו רק 2 משרות עברו את כל השלבים ואושרו."
+      ],
+      "second_judge": [
+        {
+          "job_index": 1,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "משרת SQL Developer המכוונת לתחילת הדרך (0-2 שנים), ממוקמת בגוש דן (ישראל), ועונה על הגדרות תפקידי הפיתוח."
+        },
+        {
+          "job_index": 2,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "משרת Full Stack Engineer בתל אביב, ללא דרישת שנות ניסיון מינימליות למשרה לא-בכירה, תואמת לתפקידי הפיתוח המוגדרים."
         }
       ],
       "audit_status": "completed"
