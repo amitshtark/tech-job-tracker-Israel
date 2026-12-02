@@ -29,6 +29,8 @@ from job_crawler import (
     call_gemini_with_retries,
     is_excluded_role_title,
     is_seniority_title,
+    parse_workday_url,
+    build_workday_cxs_url,
 )
 
 
@@ -615,6 +617,129 @@ class JobLocationTests(unittest.TestCase):
 
         self.assertEqual(len(candidates), 1)
         self.assertEqual(candidates[0]["page_location"], "Tel Aviv")
+
+    def test_ness_hebrew_cta_extracts_title_from_job_card(self):
+        soup = BeautifulSoup(
+            """
+            <article class="job-card">
+              <div class="position-title">Backend Software Engineer</div>
+              <a href="/careers/?jobId=12345">לפירוט המשרה</a>
+            </article>
+            """,
+            "html.parser",
+        )
+
+        candidates = extract_candidates_from_soup(
+            soup,
+            "https://www.ness-tech.co.il/careers",
+            {"name": "Ness"},
+        )
+
+        self.assertEqual(len(candidates), 1)
+        self.assertEqual(candidates[0]["title"], "Backend Software Engineer")
+
+    def test_workday_url_parsing_and_cxs_endpoint(self):
+        parsed = parse_workday_url(
+            "https://broadcom.wd1.myworkdayjobs.com/External_Career"
+        )
+
+        self.assertEqual(
+            parsed,
+            ("broadcom.wd1.myworkdayjobs.com", "broadcom", "External_Career"),
+        )
+        self.assertEqual(
+            parse_workday_url(
+                "https://broadcom.wd1.myworkdayjobs.com/en-US/External_Career"
+            ),
+            parsed,
+        )
+        self.assertEqual(
+            build_workday_cxs_url(*parsed),
+            "https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs",
+        )
+
+    def test_workday_api_builds_candidate_from_cxs_posting(self):
+        response = MagicMock(status_code=200)
+        response.json.return_value = {
+            "total": 1,
+            "jobPostings": [{
+                "title": "Software Engineer",
+                "externalPath": "/job/IL/Tel-Aviv/Software-Engineer_100",
+                "locationsText": "Tel Aviv, Israel",
+            }],
+        }
+        details_response = MagicMock(status_code=200)
+        details_response.json.return_value = {
+            "jobPostingInfo": {
+                "jobDescription": "<p>Software engineering role and requirements.</p>",
+            },
+        }
+        with (
+            patch.object(job_crawler.requests, "post", return_value=response) as post,
+            patch.object(job_crawler.requests, "get", return_value=details_response),
+        ):
+            handled, candidates = job_crawler.try_ats_api_scrape(
+                {"name": "Broadcom Israel"},
+                "https://broadcom.wd1.myworkdayjobs.com/External_Career",
+            )
+
+        self.assertTrue(handled)
+        self.assertEqual(len(candidates), 1)
+        self.assertEqual(
+            candidates[0]["url"],
+            "https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IL/Tel-Aviv/Software-Engineer_100",
+        )
+        self.assertIn("Software engineering role", candidates[0]["requirements_text"])
+        post.assert_called_once_with(
+            "https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs",
+            json={
+                "appliedFacets": {},
+                "limit": 20,
+                "offset": 0,
+                "searchText": "Israel",
+            },
+            headers={
+                **job_crawler.HEADERS,
+                "Accept": "application/json",
+                "Content-Type": "application/json",
+            },
+            timeout=10,
+        )
+
+    def test_humanz_workable_widget_api_is_used(self):
+        unavailable = MagicMock(status_code=404)
+        widget = MagicMock(status_code=200)
+        widget.json.return_value = {
+            "jobs": [{
+                "title": "Backend Engineer",
+                "shortcode": "ABC123",
+                "location": {"city": "Ramat Gan", "country": "Israel"},
+            }],
+        }
+        with (
+            patch.object(job_crawler.requests, "post", return_value=unavailable),
+            patch.object(job_crawler.requests, "get", return_value=widget) as get,
+        ):
+            handled, candidates = job_crawler.try_ats_api_scrape(
+                {"name": "Humanz"},
+                "https://www.humanz.com/careers/",
+            )
+
+        self.assertTrue(handled)
+        self.assertEqual(len(candidates), 1)
+        self.assertEqual(
+            candidates[0]["url"],
+            "https://apply.workable.com/humanz/j/ABC123",
+        )
+        get.assert_called_once_with(
+            "https://apply.workable.com/api/v1/widget/accounts/humanz",
+            headers={**job_crawler.HEADERS, "Accept": "application/json"},
+            timeout=10,
+        )
+
+    def test_elbit_query_job_ids_are_job_url_hints(self):
+        self.assertRegex("https://elbit.example/careers?jobId=12345", job_crawler.JOB_URL_HINT_REGEX)
+        self.assertRegex("https://elbit.example/careers?jid=12345", job_crawler.JOB_URL_HINT_REGEX)
 
     def test_jsonld_country_object_is_normalized(self):
         description = "A software engineering role. " * 15

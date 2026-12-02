@@ -404,7 +404,7 @@ NON_JOB_URL_PATTERNS = re.compile(
 )
 
 JOB_URL_HINT_REGEX = re.compile(
-    r"(/jobs?/|/careers?/|/positions?/|/openings?/|/vacancies/|greenhouse\.io|lever\.co|ashbyhq\.com|comeet\.com|workdayjobs\.com)",
+    r"(/jobs?/|/careers?/|/positions?/|/openings?/|/vacancies/|greenhouse\.io|lever\.co|ashbyhq\.com|comeet\.com|workdayjobs\.com|[?&](?:jobid|jid)=)",
     re.IGNORECASE
 )
 
@@ -432,7 +432,7 @@ MARKETING_TITLE_REGEX = re.compile(
 )
 
 GENERIC_CTA_REGEX = re.compile(
-    r"^(read more|learn more|apply now|apply|view job|see details|more details|details|לפרטים|הגש מועמדות|למשרה|קרא עוד)$",
+    r"^(read more|learn more|apply now|apply|view job|see details|more details|details|לפרטים|לפירוט המשרה|לפרטי המשרה|צפה במשרה|הגש מועמדות|למשרה|קרא עוד)$",
     re.IGNORECASE
 )
 
@@ -623,13 +623,233 @@ def test_gemini_preflight():
 
 # --- ATS API Direct Scrapers ---
 
+def parse_workday_url(url):
+    parsed = urlparse(url)
+    hostname = parsed.hostname or ""
+    if not hostname.lower().endswith(".myworkdayjobs.com"):
+        return None
+
+    host = parsed.netloc
+    tenant = hostname.split(".", 1)[0]
+    path_parts = [part for part in parsed.path.split("/") if part]
+    while path_parts and re.fullmatch(r"[a-z]{2}-[a-z]{2}", path_parts[0], re.IGNORECASE):
+        path_parts.pop(0)
+    if not path_parts:
+        return None
+
+    return host, tenant, path_parts[0]
+
+
+def build_workday_cxs_url(host, tenant, site, path="jobs"):
+    return f"https://{host}/wday/cxs/{tenant}/{site}/{path.lstrip('/')}"
+
+
+def _job_location_text(location):
+    if isinstance(location, dict):
+        return ", ".join(
+            str(value).strip()
+            for value in (location.get("city"), location.get("region"), location.get("country"))
+            if value
+        ) or str(location.get("name", "Unspecified"))
+    if isinstance(location, list):
+        return ", ".join(filter(None, (_job_location_text(item) for item in location))) or "Unspecified"
+    return str(location or "Unspecified")
+
+
+def _workable_jobs_from_response(payload):
+    if isinstance(payload, list):
+        return payload
+    if isinstance(payload, dict):
+        jobs = payload.get("jobs") or payload.get("results") or []
+        return jobs if isinstance(jobs, list) else []
+    return []
+
+
 def try_ats_api_scrape(company_info, url):
     name = company_info["name"]
     parsed = urlparse(url)
     host = parsed.netloc.lower()
     path_parts = [p for p in parsed.path.split("/") if p]
 
-    # 1. Greenhouse API
+    # 1. Workday CXS API
+    workday = parse_workday_url(url)
+    if workday:
+        workday_host, tenant, site = workday
+        api_url = build_workday_cxs_url(workday_host, tenant, site)
+        candidates = []
+        try:
+            for offset in range(0, 100, 20):
+                response = requests.post(
+                    api_url,
+                    json={
+                        "appliedFacets": {},
+                        "limit": 20,
+                        "offset": offset,
+                        "searchText": "Israel",
+                    },
+                    headers={
+                        **HEADERS,
+                        "Accept": "application/json",
+                        "Content-Type": "application/json",
+                    },
+                    timeout=10,
+                )
+                if response.status_code != 200:
+                    if offset == 0:
+                        return False, []
+                    break
+
+                payload = response.json()
+                postings = payload.get("jobPostings", []) if isinstance(payload, dict) else []
+                if not postings:
+                    return True, candidates
+
+                for posting in postings:
+                    title = posting.get("title", "")
+                    external_path = posting.get("externalPath", "")
+                    if not title or not external_path:
+                        continue
+                    job_url = f"https://{workday_host}/{site}{external_path if external_path.startswith('/') else '/' + external_path}"
+                    if not is_title_candidate(title, job_url):
+                        continue
+
+                    loc = posting.get("locationsText") or _job_location_text(posting.get("location"))
+                    requirements = ""
+                    try:
+                        detail_url = build_workday_cxs_url(
+                            workday_host, tenant, site, external_path
+                        )
+                        detail_response = requests.get(detail_url, headers=HEADERS, timeout=10)
+                        if detail_response.status_code == 200:
+                            detail_payload = detail_response.json()
+                            details = detail_payload.get("jobPostingInfo", {})
+                            if isinstance(details, dict):
+                                loc = (
+                                    details.get("location")
+                                    or details.get("locationsText")
+                                    or details.get("additionalLocations")
+                                    or loc
+                                )
+                                requirements = BeautifulSoup(
+                                    details.get("jobDescription") or "",
+                                    "html.parser",
+                                ).get_text(separator="\n", strip=True)
+                    except (requests.RequestException, ValueError):
+                        pass
+
+                    loc = _job_location_text(loc)
+                    if IS_ISRAEL_TARGET and FOREIGN_LOCATION_REGEX.search(loc) and not ISRAEL_LOCATION_REGEX.search(loc):
+                        continue
+                    candidates.append({
+                        "company": name,
+                        "title": title,
+                        "url": job_url,
+                        "context_snippet": f"{title} - {loc}",
+                        "requirements_text": requirements[:6000],
+                        "page_location": loc,
+                        "referral_contact": company_info.get("referral_contact", "הגשה ישירה באתר (ללא רפרל)"),
+                        "referral_type": company_info.get("referral_type", "הגשה ישירה")
+                    })
+
+                total = payload.get("total", 0) if isinstance(payload, dict) else 0
+                if (total and offset + len(postings) >= total) or len(postings) < 20:
+                    break
+            return True, candidates
+        except (requests.RequestException, ValueError):
+            return False, []
+
+    # 2. Workable public API, including the Humanz careers embed.
+    workable_slug = None
+    if host.endswith("apply.workable.com") and path_parts:
+        workable_slug = path_parts[0]
+    elif name.casefold() == "humanz":
+        workable_slug = "humanz"
+    if workable_slug:
+        api_urls = [
+            (
+                "post",
+                f"https://apply.workable.com/api/v3/accounts/{workable_slug}/jobs",
+            ),
+            (
+                "get",
+                f"https://apply.workable.com/api/v1/widget/accounts/{workable_slug}",
+            ),
+        ]
+        for method, api_url in api_urls:
+            try:
+                if method == "post":
+                    response = requests.post(
+                        api_url,
+                        json={
+                            "query": "",
+                            "location": "",
+                            "department": [],
+                            "workplace": [],
+                            "remote": [],
+                            "employment_type": [],
+                        },
+                        headers={
+                            **HEADERS,
+                            "Accept": "application/json",
+                            "Content-Type": "application/json",
+                        },
+                        timeout=10,
+                    )
+                else:
+                    response = requests.get(
+                        api_url,
+                        headers={**HEADERS, "Accept": "application/json"},
+                        timeout=10,
+                    )
+                if response.status_code != 200:
+                    continue
+
+                postings = _workable_jobs_from_response(response.json())
+                candidates = []
+                for posting in postings:
+                    title = posting.get("title") or posting.get("name") or ""
+                    shortcode = posting.get("shortcode") or posting.get("shortCode") or ""
+                    job_url = (
+                        posting.get("url")
+                        or posting.get("applicationUrl")
+                        or (
+                            f"https://apply.workable.com/{workable_slug}/j/{shortcode}"
+                            if shortcode
+                            else ""
+                        )
+                    )
+                    if job_url and not urlparse(job_url).scheme:
+                        job_url = urljoin(f"https://apply.workable.com/{workable_slug}/", job_url)
+                    if not is_title_candidate(title, job_url):
+                        continue
+
+                    loc = _job_location_text(
+                        posting.get("location")
+                        or posting.get("locations")
+                        or posting.get("city")
+                    )
+                    if IS_ISRAEL_TARGET and FOREIGN_LOCATION_REGEX.search(loc) and not ISRAEL_LOCATION_REGEX.search(loc):
+                        continue
+                    description = posting.get("description") or posting.get("descriptionPlain") or ""
+                    requirements = BeautifulSoup(
+                        description, "html.parser"
+                    ).get_text(separator="\n", strip=True)
+                    candidates.append({
+                        "company": name,
+                        "title": title,
+                        "url": job_url,
+                        "context_snippet": f"{title} - {loc}",
+                        "requirements_text": requirements[:6000],
+                        "page_location": loc,
+                        "referral_contact": company_info.get("referral_contact", "הגשה ישירה באתר (ללא רפרל)"),
+                        "referral_type": company_info.get("referral_type", "הגשה ישירה")
+                    })
+                if candidates or method == "get":
+                    return True, candidates
+            except (requests.RequestException, ValueError):
+                continue
+
+    # 3. Greenhouse API
     if "greenhouse.io" in host and path_parts:
         board = path_parts[0]
         api_url = f"https://boards-api.greenhouse.io/v1/boards/{board}/jobs?content=true"
@@ -662,7 +882,7 @@ def try_ats_api_scrape(company_info, url):
         except Exception:
             pass
 
-    # 2. Lever API
+    # 4. Lever API
     if "jobs.lever.co" in host and path_parts:
         slug = path_parts[0]
         api_url = f"https://api.lever.co/v0/postings/{slug}?mode=json"
@@ -697,7 +917,7 @@ def try_ats_api_scrape(company_info, url):
         except Exception:
             pass
 
-    # 3. Ashby API
+    # 5. Ashby API
     if "jobs.ashbyhq.com" in host and path_parts:
         slug = path_parts[0]
         api_url = f"https://api.ashbyhq.com/posting-api/job-board/{slug}"
@@ -784,14 +1004,46 @@ def extract_candidates_from_soup(soup, base_url, company_info):
         page_location = "Unspecified"
 
         if GENERIC_CTA_REGEX.match(title) and a.parent:
-            heading = a.parent.find(["h1", "h2", "h3", "h4", "strong"])
-            if heading:
-                title = heading.get_text(separator=" ", strip=True)
-            elif a.parent.parent:
-                heading = a.parent.parent.find(["h1", "h2", "h3", "h4", "strong"])
+            card_containers = [a.parent, a.parent.parent] if a.parent.parent else [a.parent]
+            extracted_title = None
+            for card in card_containers:
+                heading = card.find(["h1", "h2", "h3", "h4", "strong"])
                 if heading:
-                    title = heading.get_text(separator=" ", strip=True)
-                    parent_context = a.parent.parent.get_text(separator=" ", strip=True)
+                    extracted_title = heading.get_text(separator=" ", strip=True)
+                    break
+            if not extracted_title:
+                for card in card_containers:
+                    for element in [card, *card.find_all(True)]:
+                        classes = element.get("class", [])
+                        class_names = " ".join(classes if isinstance(classes, list) else [classes])
+                        if re.search(
+                            r"(?:^|[-_\s])(?:title|position|job[-_\s]?(?:title|position))(?:$|[-_\s])",
+                            class_names,
+                            re.IGNORECASE,
+                        ):
+                            candidate_title = element.get_text(separator=" ", strip=True)
+                            if candidate_title and not GENERIC_CTA_REGEX.match(candidate_title):
+                                extracted_title = candidate_title
+                                break
+                    if extracted_title:
+                        break
+            if not extracted_title:
+                for card in card_containers:
+                    for line in card.get_text(separator="\n", strip=True).splitlines():
+                        line = line.strip()
+                        if (
+                            4 <= len(line) <= 130
+                            and not GENERIC_CTA_REGEX.match(line)
+                            and is_title_candidate(line, href)
+                        ):
+                            extracted_title = line
+                            break
+                    if extracted_title:
+                        break
+            if extracted_title:
+                title = extracted_title
+            if len(card_containers) > 1:
+                parent_context = card_containers[-1].get_text(separator=" ", strip=True)
 
         container = a.parent
         for _ in range(3):
