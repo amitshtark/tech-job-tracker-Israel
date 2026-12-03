@@ -1,40 +1,41 @@
 {
   "last_run": {
-    "timestamp": "2026-12-02T11:03:58.417937+00:00",
+    "timestamp": "2026-12-03T06:39:40.739999+00:00",
     "status": "completed",
     "companies": {
       "total": 358,
-      "successful_scrapes": 299,
-      "failed_scrapes": 59,
+      "successful_scrapes": 298,
+      "failed_scrapes": 60,
       "scrape_methods": {
-        "ats_api": 22,
+        "ats_api": 23,
         "html": 273,
-        "playwright": 4,
+        "playwright": 2,
         "unknown": 0
       },
       "failure_breakdown": {
-        "403": 22,
+        "403": 24,
         "Network exception: ConnectionError": 5,
-        "SPA": 7,
-        "429": 6,
         "LinkedIn": 6,
+        "429": 7,
+        "SPA": 6,
         "Network exception: SSLError": 2,
-        "Timeout": 5,
         "HTTP error 247": 1,
+        "Timeout": 4,
         "HTTP error 400": 1,
-        "HTTP error 202": 2,
+        "HTTP error 520": 1,
+        "HTTP error 500": 1,
         "HTTP error 491": 1,
-        "HTTP error 500": 1
+        "HTTP error 502": 1
       },
       "broken_404": []
     },
     "filtering": {
-      "candidate_links_found": 543,
-      "unseen_candidates": 460,
+      "candidate_links_found": 592,
+      "unseen_candidates": 502,
       "skipped_short_description": 0,
-      "rejected_excessive_min_yoe": 146,
-      "rejected_location_gate": 103,
-      "playwright_detail_fetch_cap_hits": 100
+      "rejected_excessive_min_yoe": 154,
+      "rejected_location_gate": 106,
+      "playwright_detail_fetch_cap_hits": 107
     },
     "location_rejected_sample": [
       {
@@ -76,39 +77,34 @@
         "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
       },
       {
-        "company": "Alice (Formerly ActiveFence)",
-        "title": "GenAI Security Researcher (UK)",
-        "matched_phrase": "3+ years of",
-        "url": "https://alice.io/positions/position-89_579"
-      },
-      {
-        "company": "Alice (Formerly ActiveFence)",
-        "title": "Child Safety Researcher",
-        "matched_phrase": "Minimum 5 years of",
-        "url": "https://alice.io/positions/position-38_576"
-      },
-      {
-        "company": "Alice (Formerly ActiveFence)",
-        "title": "AI Full-stack Engineer",
-        "matched_phrase": "5+ years",
-        "url": "https://alice.io/positions/position-fe_474"
-      },
-      {
         "company": "AllCloud",
         "title": "D&A - Generative AI Engineer Professional Services  ·  Full-time  ·  Intermediate",
         "matched_phrase": "3+ years of experience",
         "url": "https://allcloud.io/careers/co/israel/90.570/da-generative-ai-engineer/all"
+      },
+      {
+        "company": "AllCloud",
+        "title": "G&A - IT Specialist IT/IS  ·  Full-time  ·  Intermediate",
+        "matched_phrase": "5+ years of experience",
+        "url": "https://allcloud.io/careers/co/israel/3B.47E/ga-it-specialist/all"
+      },
+      {
+        "company": "apple",
+        "title": "Q - Machine Learning Data Researcher",
+        "matched_phrase": "5+ years of industry",
+        "url": "https://jobs.apple.com/en-il/details/200665429-0865/q-machine-learning-data-researcher?team=MLAI"
+      },
+      {
+        "company": "apple",
+        "title": "BT MAC System Engineer",
+        "matched_phrase": "5+ years of",
+        "url": "https://jobs.apple.com/en-il/details/200697045-1451/bt-mac-system-engineer?team=HRDWR"
       }
     ],
     "spa_failures_sample": [
       {
-        "company": "Broadcom Israel",
-        "url": "https://broadcom.wd1.myworkdayjobs.com/External_Career",
-        "reason": "No job links found after rendering"
-      },
-      {
-        "company": "Cato Networks",
-        "url": "https://www.catonetworks.com/careers/",
+        "company": "Dell",
+        "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/jobs?lastSelectedFacet=LOCATIONS&selectedLocationsFacet=300000000471047&selectedTitlesFacet=ENGREDEV%3BENGINEERING+SERVICES",
         "reason": "No job links found after rendering"
       },
       {
@@ -125,148 +121,113 @@
         "company": "Ness",
         "url": "https://www.ness-tech.co.il/careers/",
         "reason": "No job links found after rendering"
+      },
+      {
+        "company": "SB0",
+        "url": "https://sb0.tech/",
+        "reason": "No job links found after rendering"
       }
     ],
     "ai": {
-      "batches_sent": 27,
+      "batches_sent": 31,
       "http_429_count": 0,
       "circuit_breaker_triggered": false,
       "approved_jobs": [
         {
-          "company": "Mobileye",
-          "title": "We’re looking for a Deep Learning Algorithm Developer to help us build cutting-edge 3D object detection algorithms.",
-          "url": "https://jobs.eu.lever.co/mobileye/7aa00e13-3ae1-4dd7-a853-cb5b2a535c6a/apply",
-          "location": "Ramat Gan",
-          "experience": "Entry level / Algorithm Developer role with no strict minimum YOE requirement stated",
-          "text_snippet": "Mobileye - 3D Deep Learning Algorithm Developer\nDismiss\nPrivacy Notice\nThis website uses cookies to improve your web experience. By using the site, you agree to the use of cookies.\nCookie Policy\nDismiss\n3D Deep Learning Algorithm Developer\nRamat Gan, Israel\nR&D – Algorithms /\nFull time /\nHybrid\nSubmit your application\nLinkedIn profile\nLoading...\nApply with LinkedIn\nProfile added\nAuthorize sharing of selected\nLinkedIn profile details to\nauto-complete this form.\nLearn more\nResume/CV\nATTACH RESUME/CV\nCouldn't auto-read resume.\nAnalyzing resume...\nSuccess!\nFile exceeds the maximum upload size of\n1"
+          "company": "Marvell Israel",
+          "title": "AI research intern",
+          "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Petah-Tikva/AI-research-intern_2605267",
+          "location": "Petah Tikva",
+          "experience": "Currently enrolled in Bachelor's, Master's, or PhD program (Internship)",
+          "text_snippet": "About Marvell Marvell’s semiconductor solutions are the essential building blocks of the data infrastructure that connects our world. Across enterprise, cloud and AI, and carrier architectures, our innovative technology is enabling new possibilities. At Marvell, you can affect the arc of individual lives, lift the trajectory of entire industries, and fuel the transformative potential of tomorrow. For those looking to make their mark on purposeful and enduring innovation, above and beyond fleeting trends, Marvell is a place to thrive, learn, and lead. Your Team, Your Impact The AI Research team"
+        },
+        {
+          "company": "Marvell Israel",
+          "title": "Design Verification- Intern",
+          "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/IL---Petah-Tikva/Design-Verification--Intern_2604486",
+          "location": "Petah Tikva",
+          "experience": "Intern role for students pursuing B.S. or M.S. degree",
+          "text_snippet": "About Marvell Marvell’s semiconductor solutions are the essential building blocks of the data infrastructure that connects our world. Across enterprise, cloud and AI, and carrier architectures, our innovative technology is enabling new possibilities. At Marvell, you can affect the arc of individual lives, lift the trajectory of entire industries, and fuel the transformative potential of tomorrow. For those looking to make their mark on purposeful and enduring innovation, above and beyond fleeting trends, Marvell is a place to thrive, learn, and lead. Your Team, Your Impact Join a highly skille"
+        },
+        {
+          "company": "Marvell Israel",
+          "title": "Design Verification- Intern",
+          "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Petah-Tikva/Design-Verification--Intern_2604479",
+          "location": "Petah Tikva",
+          "experience": "Intern role for students pursuing BS/MS degree",
+          "text_snippet": "About Marvell Marvell’s semiconductor solutions are the essential building blocks of the data infrastructure that connects our world. Across enterprise, cloud and AI, and carrier architectures, our innovative technology is enabling new possibilities. At Marvell, you can affect the arc of individual lives, lift the trajectory of entire industries, and fuel the transformative potential of tomorrow. For those looking to make their mark on purposeful and enduring innovation, above and beyond fleeting trends, Marvell is a place to thrive, learn, and lead. Your Team, Your Impact Join a highly skille"
         },
         {
           "company": "Mobileye",
-          "title": "Mobileye is seeking an Algorithm Developer to solve real-world problems using Computer Vision and Signal Processing.",
-          "url": "https://jobs.eu.lever.co/mobileye/4445a729-d5ec-4ae4-b1f6-5bea979b4dce/apply",
+          "title": "Your job will include a combination of classic programming and algorithm development.",
+          "url": "https://jobs.eu.lever.co/mobileye/2a8920e0-6dc6-48a8-b8b7-2f42f432e637/apply",
           "location": "Jerusalem",
-          "experience": "Algorithm Developer role with no minimum years requirement",
-          "text_snippet": "Mobileye - Algorithm Developer - Vision Algorithms\nDismiss\nPrivacy Notice\nThis website uses cookies to improve your web experience. By using the site, you agree to the use of cookies.\nCookie Policy\nDismiss\nAlgorithm Developer - Vision Algorithms\nJerusalem, Israel\nR&D – Algorithms /\nFull time /\nHybrid\nSubmit your application\nLinkedIn profile\nLoading...\nApply with LinkedIn\nProfile added\nAuthorize sharing of selected\nLinkedIn profile details to\nauto-complete this form.\nLearn more\nResume/CV\nATTACH RESUME/CV\nCouldn't auto-read resume.\nAnalyzing resume...\nSuccess!\nFile exceeds the maximum upload siz"
+          "experience": "Algorithm Developer requiring grade sheet submission, typical for student/graduate positions",
+          "text_snippet": "Mobileye - Algorithm Developer for Objects Modeling\nDismiss\nPrivacy Notice\nThis website uses cookies to improve your web experience. By using the site, you agree to the use of cookies.\nCookie Policy\nDismiss\nAlgorithm Developer for Objects Modeling\nJerusalem, Israel\nR&D – Algorithms /\nFull time /\nHybrid\nSubmit your application\nLinkedIn profile\nLoading...\nApply with LinkedIn\nProfile added\nAuthorize sharing of selected\nLinkedIn profile details to\nauto-complete this form.\nLearn more\nResume/CV\nATTACH RESUME/CV\nCouldn't auto-read resume.\nAnalyzing resume...\nSuccess!\nFile exceeds the maximum upload s"
         },
         {
           "company": "Mobileye",
-          "title": "Are you passionate about cutting-edge technology, data-driven decision-making, and making a real impact on road safety?",
-          "url": "https://jobs.eu.lever.co/mobileye/0ea9583a-7cee-48d2-91b7-efaa08725de2/apply",
+          "title": "Your job will include a combination of classic programming and algorithm development.",
+          "url": "https://jobs.eu.lever.co/mobileye/331ce77a-8179-444a-924c-189f131afd50/apply",
+          "location": "Haifa",
+          "experience": "Algorithm Developer requiring university/college grade sheet, typical for student/graduate positions",
+          "text_snippet": "Mobileye - Algorithm Developer for Radar/Lidar Group\nDismiss\nPrivacy Notice\nThis website uses cookies to improve your web experience. By using the site, you agree to the use of cookies.\nCookie Policy\nDismiss\nAlgorithm Developer for Radar/Lidar Group\nHaifa, Israel\nR&D – Algorithms /\nFull time /\nHybrid\nSubmit your application\nLinkedIn profile\nLoading...\nApply with LinkedIn\nProfile added\nAuthorize sharing of selected\nLinkedIn profile details to\nauto-complete this form.\nLearn more\nResume/CV\nATTACH RESUME/CV\nCouldn't auto-read resume.\nAnalyzing resume...\nSuccess!\nFile exceeds the maximum upload siz"
+        },
+        {
+          "company": "Mobileye",
+          "title": "Your job will include a combination of classic programming and algorithm development.",
+          "url": "https://jobs.eu.lever.co/mobileye/c14fbc4f-8047-421b-968f-a3b5bd2c5146/apply",
           "location": "Jerusalem, Israel",
-          "experience": "Student position accepting students and entry-level candidates (0-2 YOE)",
-          "text_snippet": "Mobileye - Algorithm Developer Student\nDismiss\nPrivacy Notice\nThis website uses cookies to improve your web experience. By using the site, you agree to the use of cookies.\nCookie Policy\nDismiss\nAlgorithm Developer Student\nJerusalem, Israel\nR&D – Algorithms /\nStudent /\nHybrid\nSubmit your application\nLinkedIn profile\nLoading...\nApply with LinkedIn\nProfile added\nAuthorize sharing of selected\nLinkedIn profile details to\nauto-complete this form.\nLearn more\nResume/CV\nATTACH RESUME/CV\nCouldn't auto-read resume.\nAnalyzing resume...\nSuccess!\nFile exceeds the maximum upload size of\n100MB\n. Please try a "
+          "experience": "Junior-friendly or entry-level algorithm role accepting fresh graduates (requires grade sheet submission).",
+          "text_snippet": "Mobileye - Algorithm Developer for Radar/Lidar Group\nDismiss\nPrivacy Notice\nThis website uses cookies to improve your web experience. By using the site, you agree to the use of cookies.\nCookie Policy\nDismiss\nAlgorithm Developer for Radar/Lidar Group\nJerusalem, Israel\nR&D – Algorithms /\nFull time /\nHybrid\nSubmit your application\nLinkedIn profile\nLoading...\nApply with LinkedIn\nProfile added\nAuthorize sharing of selected\nLinkedIn profile details to\nauto-complete this form.\nLearn more\nResume/CV\nATTACH RESUME/CV\nCouldn't auto-read resume.\nAnalyzing resume...\nSuccess!\nFile exceeds the maximum upload"
         },
         {
           "company": "Mobileye",
-          "title": "Take part in building CI/CD processes, automated testing, and development workflows for production algorithm systems.",
-          "url": "https://jobs.eu.lever.co/mobileye/da4f0a8d-6af3-4150-9acf-1898e83d5a61/apply",
+          "title": "Research and develop innovative algorithms for autonomous driving planning and decision-making.",
+          "url": "https://jobs.eu.lever.co/mobileye/055a3a86-a6d4-42ae-a09c-8adb41c5b383/apply",
           "location": "Ramat Gan, Israel",
-          "experience": "Non-senior C++ Developer role with no minimum years requirement",
-          "text_snippet": "Mobileye - C++ Developer – Neural Network Integration & Production 3D Sensing Systems\nDismiss\nPrivacy Notice\nThis website uses cookies to improve your web experience. By using the site, you agree to the use of cookies.\nCookie Policy\nDismiss\nC++ Developer – Neural Network Integration & Production 3D Sensing Systems\nRamat Gan, Israel\nR&D – Software /\nFull time /\nHybrid\nSubmit your application\nLinkedIn profile\nLoading...\nApply with LinkedIn\nProfile added\nAuthorize sharing of selected\nLinkedIn profile details to\nauto-complete this form.\nLearn more\nResume/CV\nATTACH RESUME/CV\nCouldn't auto-read resu"
+          "experience": "Algorithm Researcher role accepting entry-level/recent graduates (requires grade sheet submission).",
+          "text_snippet": "Mobileye - Algorithm Researcher – Autonomous Driving (CTO Group)\nDismiss\nPrivacy Notice\nThis website uses cookies to improve your web experience. By using the site, you agree to the use of cookies.\nCookie Policy\nDismiss\nAlgorithm Researcher – Autonomous Driving (CTO Group)\nRamat Gan, Israel\nR&D – Algorithms /\nFull time /\nHybrid\nSubmit your application\nLinkedIn profile\nLoading...\nApply with LinkedIn\nProfile added\nAuthorize sharing of selected\nLinkedIn profile details to\nauto-complete this form.\nLearn more\nResume/CV\nATTACH RESUME/CV\nCouldn't auto-read resume.\nAnalyzing resume...\nSuccess!\nFile ex"
         },
         {
           "company": "Mobileye",
-          "title": "You will maintain and troubleshoot CI/CD pipelines and automated AI development tools.",
-          "url": "https://jobs.eu.lever.co/mobileye/9495066e-ebcc-49ed-bac5-0480be15753f/apply",
+          "title": "Research and develop innovative algorithms for autonomous driving planning and decision-making.",
+          "url": "https://jobs.eu.lever.co/mobileye/99456421-9f43-4f5b-98d1-4f2e0695ba04/apply",
           "location": "Jerusalem, Israel",
-          "experience": "Non-senior C++ Software Engineer role with no minimum years requirement",
-          "text_snippet": "Mobileye - C++ Software Engineer\nDismiss\nPrivacy Notice\nThis website uses cookies to improve your web experience. By using the site, you agree to the use of cookies.\nCookie Policy\nDismiss\nC++ Software Engineer\nJerusalem, Israel\nR&D – Software /\nFull time /\nHybrid\nSubmit your application\nLinkedIn profile\nLoading...\nApply with LinkedIn\nProfile added\nAuthorize sharing of selected\nLinkedIn profile details to\nauto-complete this form.\nLearn more\nResume/CV\nATTACH RESUME/CV\nCouldn't auto-read resume.\nAnalyzing resume...\nSuccess!\nFile exceeds the maximum upload size of\n100MB\n. Please try a smaller size"
+          "experience": "Algorithm Researcher role accepting entry-level/recent graduates (requires grade sheet submission).",
+          "text_snippet": "Mobileye - Algorithm Researcher – Autonomous Driving (CTO Group)\nDismiss\nPrivacy Notice\nThis website uses cookies to improve your web experience. By using the site, you agree to the use of cookies.\nCookie Policy\nDismiss\nAlgorithm Researcher – Autonomous Driving (CTO Group)\nJerusalem, Israel\nR&D – Algorithms /\nFull time /\nHybrid\nSubmit your application\nLinkedIn profile\nLoading...\nApply with LinkedIn\nProfile added\nAuthorize sharing of selected\nLinkedIn profile details to\nauto-complete this form.\nLearn more\nResume/CV\nATTACH RESUME/CV\nCouldn't auto-read resume.\nAnalyzing resume...\nSuccess!\nFile ex"
         },
         {
           "company": "Mobileye",
-          "title": "You will get a deep understanding of Mobileye's HW architecture as well as end-to-end use cases and CV\\DL algorithms.",
-          "url": "https://jobs.eu.lever.co/mobileye/5d034aa4-279a-4538-9e76-ba5300a6dfc8/apply",
-          "location": "Haifa, Israel",
-          "experience": "Non-senior C++ Software Engineer role with no minimum years requirement",
-          "text_snippet": "Mobileye - C++ Software Engineer - Tools Team\nDismiss\nPrivacy Notice\nThis website uses cookies to improve your web experience. By using the site, you agree to the use of cookies.\nCookie Policy\nDismiss\nC++ Software Engineer - Tools Team\nHaifa, Israel\nR&D – Software /\nFull time /\nHybrid\nSubmit your application\nLinkedIn profile\nLoading...\nApply with LinkedIn\nProfile added\nAuthorize sharing of selected\nLinkedIn profile details to\nauto-complete this form.\nLearn more\nResume/CV\nATTACH RESUME/CV\nCouldn't auto-read resume.\nAnalyzing resume...\nSuccess!\nFile exceeds the maximum upload size of\n100MB\n. Ple"
-        },
-        {
-          "company": "Mobileye",
-          "title": "Develop ML-driven tools for large-scale data mining across video and image databases.",
-          "url": "https://jobs.eu.lever.co/mobileye/babc54fb-939c-44a4-ba19-fa39b10d6831/apply",
+          "title": "Work on developing and optimizing control algorithms for the vehicle.",
+          "url": "https://jobs.eu.lever.co/mobileye/06289ebe-d521-4dcd-81a8-a1b388367ecd/apply",
           "location": "Ramat Gan, Israel",
-          "experience": "No explicit minimum years requirement stated for this Data Scientist role.",
-          "text_snippet": "Mobileye - Data Scientist\nDismiss\nPrivacy Notice\nThis website uses cookies to improve your web experience. By using the site, you agree to the use of cookies.\nCookie Policy\nDismiss\nData Scientist\nRamat Gan, Israel\nR&D – Algorithms /\nFull time /\nHybrid\nSubmit your application\nLinkedIn profile\nLoading...\nApply with LinkedIn\nProfile added\nAuthorize sharing of selected\nLinkedIn profile details to\nauto-complete this form.\nLearn more\nResume/CV\nATTACH RESUME/CV\nCouldn't auto-read resume.\nAnalyzing resume...\nSuccess!\nFile exceeds the maximum upload size of\n100MB\n. Please try a smaller size.\nFull name\n"
+          "experience": "Control Algorithms Engineer role without senior title or minimum experience requirement.",
+          "text_snippet": "Mobileye - Control Algorithms Engineer\nDismiss\nPrivacy Notice\nThis website uses cookies to improve your web experience. By using the site, you agree to the use of cookies.\nCookie Policy\nDismiss\nControl Algorithms Engineer\nRamat Gan, Israel\nR&D – Algorithms /\nFull time /\nHybrid\nSubmit your application\nLinkedIn profile\nLoading...\nApply with LinkedIn\nProfile added\nAuthorize sharing of selected\nLinkedIn profile details to\nauto-complete this form.\nLearn more\nResume/CV\nATTACH RESUME/CV\nCouldn't auto-read resume.\nAnalyzing resume...\nSuccess!\nFile exceeds the maximum upload size of\n100MB\n. Please try "
         },
         {
           "company": "Mobileye",
-          "title": "Conduct hands-on research and development of AI and Deep Learning algorithms for real-world automotive perception tasks.",
-          "url": "https://jobs.eu.lever.co/mobileye/3f688c83-654a-49c2-aa7e-d2636adfc6b0/apply",
+          "title": "Develop and implement deep learning algorithms for computer vision problems.",
+          "url": "https://jobs.eu.lever.co/mobileye/a5f9e2a7-0642-4bfd-8d00-25730788a521/apply",
           "location": "Jerusalem, Israel",
-          "experience": "No explicit minimum years requirement stated for this Deep Learning Algorithm Engineer role.",
-          "text_snippet": "Mobileye - Deep Learning Algorithm Engineer - REM Semantics\nDismiss\nPrivacy Notice\nThis website uses cookies to improve your web experience. By using the site, you agree to the use of cookies.\nCookie Policy\nDismiss\nDeep Learning Algorithm Engineer - REM Semantics\nJerusalem, Israel\nR&D – Algorithms /\nFull time /\nHybrid\nSubmit your application\nLinkedIn profile\nLoading...\nApply with LinkedIn\nProfile added\nAuthorize sharing of selected\nLinkedIn profile details to\nauto-complete this form.\nLearn more\nResume/CV\nATTACH RESUME/CV\nCouldn't auto-read resume.\nAnalyzing resume...\nSuccess!\nFile exceeds the "
+          "experience": "Temporary algorithm engineer position with no explicit minimum YOE requirement",
+          "text_snippet": "Mobileye - Deep Learning Algorithm Engineer – Sensing Group (Temporary Position)\nDismiss\nPrivacy Notice\nThis website uses cookies to improve your web experience. By using the site, you agree to the use of cookies.\nCookie Policy\nDismiss\nDeep Learning Algorithm Engineer – Sensing Group (Temporary Position)\nJerusalem, Israel\nR&D – Algorithms /\nFull time /\nHybrid\nSubmit your application\nLinkedIn profile\nLoading...\nApply with LinkedIn\nProfile added\nAuthorize sharing of selected\nLinkedIn profile details to\nauto-complete this form.\nLearn more\nResume/CV\nATTACH RESUME/CV\nCouldn't auto-read resume.\nAnal"
         },
         {
           "company": "Mobileye",
-          "title": "Develop and improve deep learning models for planning, decision making, and driving behavior.",
-          "url": "https://jobs.eu.lever.co/mobileye/01a16cde-2ce4-4c80-a6df-fe56bc223816/apply",
-          "location": "Jerusalem, Israel",
-          "experience": "No explicit minimum years requirement stated for this Deep Learning Algorithm Engineer role.",
-          "text_snippet": "Mobileye - Deep Learning Algorithm Engineer | Learned-Policy Group\nDismiss\nPrivacy Notice\nThis website uses cookies to improve your web experience. By using the site, you agree to the use of cookies.\nCookie Policy\nDismiss\nDeep Learning Algorithm Engineer | Learned-Policy Group\nJerusalem, Israel\nR&D – Algorithms /\nFull time /\nHybrid\nSubmit your application\nLinkedIn profile\nLoading...\nApply with LinkedIn\nProfile added\nAuthorize sharing of selected\nLinkedIn profile details to\nauto-complete this form.\nLearn more\nResume/CV\nATTACH RESUME/CV\nCouldn't auto-read resume.\nAnalyzing resume...\nSuccess!\nFil"
-        },
-        {
-          "company": "Mobileye",
-          "title": "If you’re a brilliant, hands-on researcher with a passion for shaping the future — this is your launchpad.",
-          "url": "https://jobs.eu.lever.co/mobileye/e8c3725e-4403-4982-a458-587c6fa25b8f/apply",
+          "title": "Develop and implement deep learning algorithms for computer vision problems.",
+          "url": "https://jobs.eu.lever.co/mobileye/eb428a41-16a8-43b4-9ef9-6eea2153c974/apply",
           "location": "Ramat Gan, Israel",
-          "experience": "No explicit minimum years requirement stated for this Deep Learning Researcher role.",
-          "text_snippet": "Mobileye - Deep Learning Researcher\nDismiss\nPrivacy Notice\nThis website uses cookies to improve your web experience. By using the site, you agree to the use of cookies.\nCookie Policy\nDismiss\nDeep Learning Researcher\nRamat Gan, Israel\nR&D – Algorithms /\nFull time /\nHybrid\nSubmit your application\nLinkedIn profile\nLoading...\nApply with LinkedIn\nProfile added\nAuthorize sharing of selected\nLinkedIn profile details to\nauto-complete this form.\nLearn more\nResume/CV\nATTACH RESUME/CV\nCouldn't auto-read resume.\nAnalyzing resume...\nSuccess!\nFile exceeds the maximum upload size of\n100MB\n. Please try a smal"
+          "experience": "Temporary algorithm engineer position with no explicit minimum YOE requirement",
+          "text_snippet": "Mobileye - Deep Learning Algorithm Engineer – Sensing Group (Temporary Position)\nDismiss\nPrivacy Notice\nThis website uses cookies to improve your web experience. By using the site, you agree to the use of cookies.\nCookie Policy\nDismiss\nDeep Learning Algorithm Engineer – Sensing Group (Temporary Position)\nRamat Gan, Israel\nR&D – Algorithms /\nFull time /\nHybrid\nSubmit your application\nLinkedIn profile\nLoading...\nApply with LinkedIn\nProfile added\nAuthorize sharing of selected\nLinkedIn profile details to\nauto-complete this form.\nLearn more\nResume/CV\nATTACH RESUME/CV\nCouldn't auto-read resume.\nAnal"
         },
         {
-          "company": "Mobileye",
-          "title": "Own software features end-to-end, from design through implementation, integration, testing, and maintenance.",
-          "url": "https://jobs.eu.lever.co/mobileye/7095ceb2-0f4a-4cb1-a7dd-642d2cff9dcd/apply",
-          "location": "Petah Tikva, Israel",
-          "experience": "No explicit minimum years requirement stated for this Embedded C++ Software Developer role.",
-          "text_snippet": "Mobileye - Embedded C++ Software Developer\nDismiss\nPrivacy Notice\nThis website uses cookies to improve your web experience. By using the site, you agree to the use of cookies.\nCookie Policy\nDismiss\nEmbedded C++ Software Developer\nPetah Tikva, Israel\nR&D – Software /\nFull time /\nHybrid\nSubmit your application\nLinkedIn profile\nLoading...\nApply with LinkedIn\nProfile added\nAuthorize sharing of selected\nLinkedIn profile details to\nauto-complete this form.\nLearn more\nResume/CV\nATTACH RESUME/CV\nCouldn't auto-read resume.\nAnalyzing resume...\nSuccess!\nFile exceeds the maximum upload size of\n100MB\n. Ple"
-        },
-        {
-          "company": "Mobileye",
-          "title": "Develop and maintain embedded applications in C++ on Ubuntu.",
-          "url": "https://jobs.eu.lever.co/mobileye/fddc1e14-fb29-4181-9228-2a0e12d299bc/apply",
-          "location": "Jerusalem, Israel",
-          "experience": "No explicit minimum years requirement stated for this Embedded Software Application Engineer role.",
-          "text_snippet": "Mobileye - Embedded Software Application Engineer\nDismiss\nPrivacy Notice\nThis website uses cookies to improve your web experience. By using the site, you agree to the use of cookies.\nCookie Policy\nDismiss\nEmbedded Software Application Engineer\nJerusalem, Israel\nR&D – Software /\nFull time /\nOn-site\nSubmit your application\nLinkedIn profile\nLoading...\nApply with LinkedIn\nProfile added\nAuthorize sharing of selected\nLinkedIn profile details to\nauto-complete this form.\nLearn more\nResume/CV\nATTACH RESUME/CV\nCouldn't auto-read resume.\nAnalyzing resume...\nSuccess!\nFile exceeds the maximum upload size o"
-        },
-        {
-          "company": "Mobileye",
-          "title": "Review and contribute to Hardware-Software Interface specifications (register maps, memory maps, interrupts, boot sequences)",
-          "url": "https://jobs.eu.lever.co/mobileye/2c8dbb83-2f6d-4e2a-a393-770d2a27e679/apply",
-          "location": "Jerusalem, Israel",
-          "experience": "No explicit minimum years requirement stated for this Embedded System Engineer role.",
-          "text_snippet": "Mobileye - Embedded System Engineer - Camera Team\nDismiss\nPrivacy Notice\nThis website uses cookies to improve your web experience. By using the site, you agree to the use of cookies.\nCookie Policy\nDismiss\nEmbedded System Engineer - Camera Team\nJerusalem, Israel\nR&D – Software /\nFull time /\nHybrid\nSubmit your application\nLinkedIn profile\nLoading...\nApply with LinkedIn\nProfile added\nAuthorize sharing of selected\nLinkedIn profile details to\nauto-complete this form.\nLearn more\nResume/CV\nATTACH RESUME/CV\nCouldn't auto-read resume.\nAnalyzing resume...\nSuccess!\nFile exceeds the maximum upload size of"
-        },
-        {
-          "company": "Mobileye",
-          "title": "B.Sc. in Computer Science, Software Engineering, or related technical field.",
-          "url": "https://jobs.eu.lever.co/mobileye/1b3f71b9-fe39-41d3-bd43-4ae7ad18f92e/apply",
-          "location": "Jerusalem, Israel",
-          "experience": "Entry level / degree requirement with no minimum experience specified for Machine Learning Software Engineer",
-          "text_snippet": "Mobileye - Machine Learning Software Engineer\nMachine Learning Software Engineer\nJerusalem, Israel\nR&D – Software /\nFull time /\nHybrid\nSubmit your application\nLinkedIn profile\nLoading...\nApply with LinkedIn\nProfile added\nAuthorize sharing of selected\nLinkedIn profile details to\nauto-complete this form.\nLearn more\nResume/CV\nATTACH RESUME/CV\nCouldn't auto-read resume.\nAnalyzing resume...\nSuccess!\nFile exceeds the maximum upload size of\n100MB\n. Please try a smaller size.\nFull name\nEmail\nPhone\nCurrent location\nNo location found. Try entering a different location\nLoading\nCurrent company\nLinks\nLinke"
-        },
-        {
-          "company": "Mobileye",
-          "title": "B.Sc. in Computer Science, Software Engineering, or related technical field.",
-          "url": "https://jobs.eu.lever.co/mobileye/72e986e2-94b4-49f6-be5f-74a48de8a71d/apply",
-          "location": "Ramat Gan, Israel",
-          "experience": "Entry level / degree requirement with no minimum experience specified for Machine Learning Software Engineer",
-          "text_snippet": "Mobileye - Machine Learning Software Engineer\nMachine Learning Software Engineer\nRamat Gan, Israel\nR&D – Software /\nFull time /\nHybrid\nSubmit your application\nLinkedIn profile\nLoading...\nApply with LinkedIn\nProfile added\nAuthorize sharing of selected\nLinkedIn profile details to\nauto-complete this form.\nLearn more\nResume/CV\nATTACH RESUME/CV\nCouldn't auto-read resume.\nAnalyzing resume...\nSuccess!\nFile exceeds the maximum upload size of\n100MB\n. Please try a smaller size.\nFull name\nEmail\nPhone\nCurrent location\nNo location found. Try entering a different location\nLoading\nCurrent company\nLinks\nLinke"
-        },
-        {
-          "company": "Mobileye",
-          "title": "M.Sc. or Ph.D. in Computer Science, Electrical Engineering, or a related field.",
-          "url": "https://jobs.eu.lever.co/mobileye/998b921e-04c5-4aef-b86d-1c13d518e53c/apply",
-          "location": "Jerusalem, Israel",
-          "experience": "Reinforcement Learning Researcher requiring M.Sc. or Ph.D.",
-          "text_snippet": "Mobileye - Reinforcement Learning Researcher | Learned-Policy Group\nReinforcement Learning Researcher | Learned-Policy Group\nJerusalem, Israel\nR&D – Algorithms /\nFull time /\nHybrid\nSubmit your application\nLinkedIn profile\nLoading...\nApply with LinkedIn\nProfile added\nAuthorize sharing of selected\nLinkedIn profile details to\nauto-complete this form.\nLearn more\nResume/CV\nATTACH RESUME/CV\nCouldn't auto-read resume.\nAnalyzing resume...\nSuccess!\nFile exceeds the maximum upload size of\n100MB\n. Please try a smaller size.\nFull name\nEmail\nPhone\nCurrent location\nNo location found. Try entering a differen"
-        },
-        {
-          "company": "Mobileye",
-          "title": "M.Sc. or Ph.D. in Computer Science, Electrical Engineering, or a related field.",
-          "url": "https://jobs.eu.lever.co/mobileye/c980d794-a1c8-41c3-ae2c-730e1260831e/apply",
-          "location": "Ramat Gan, Israel",
-          "experience": "Reinforcement Learning Researcher requiring M.Sc. or Ph.D.",
-          "text_snippet": "Mobileye - Reinforcement Learning Researcher | Learned-Policy Group\nReinforcement Learning Researcher | Learned-Policy Group\nRamat Gan, Israel\nR&D – Algorithms /\nFull time /\nHybrid\nSubmit your application\nLinkedIn profile\nLoading...\nApply with LinkedIn\nProfile added\nAuthorize sharing of selected\nLinkedIn profile details to\nauto-complete this form.\nLearn more\nResume/CV\nATTACH RESUME/CV\nCouldn't auto-read resume.\nAnalyzing resume...\nSuccess!\nFile exceeds the maximum upload size of\n100MB\n. Please try a smaller size.\nFull name\nEmail\nPhone\nCurrent location\nNo location found. Try entering a differen"
+          "company": "Logica-it",
+          "title": "מהנדס/ת חומרה דיגיטלית אלקטרוניקה וחשמל גוש דן",
+          "url": "https://logica-it.com/jobs/21518/",
+          "location": "תל אביב / Israel",
+          "experience": "Requires B.Sc. in Electrical Engineering and about 2 years of experience.",
+          "text_snippet": "- משרות טכנולוגיות - משרות הייטק - דרושים - חברת Logica-IT\nשלחו קורות חיים\nמשרות\nמשרות\nחיפוש משרה\nמהנדס/ת חומרה דיגיטלית\nמספר משרה:\n21518\nגוש דן\nלחברת הייטק מובילה אנו מגייסים\nמהנדס/ת חומרה דיגיטלית\nמיקום: תל אביב, קו רכבת\nמה תעשו בתפקיד?\nתכנון ואימות (Verification) של מערכות דיגיטליות מתקדמות.\nאיתור ופתרון תקלות מורכבות ברמת הכרטיס האלקטרוני (Board Level Debug).\nעבודה מעשית עם ממשקים מהירים כגון DDR, PCIe, SerDes ועוד.\nשיתוף פעולה כחלק מצוות דינמי ומונחה חדשנות.\nאחריות מלאה על העבודה, משלב התכנון ועד האימות והבדיקות במעבדה.\nמה אנחנו מחפשים?\nתואר ראשון (B.Sc.) בהנדסת חשמל וניסיון של כשנתיים בת"
         }
       ],
       "rejected_sample": [
@@ -277,30 +238,6 @@
           "location": "Tel Aviv",
           "rejection_stage": "experience_gate",
           "reason": "Minimum YOE exceeds 2: 3+ years"
-        },
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "GenAI Security Researcher (UK)",
-          "url": "https://alice.io/positions/position-89_579",
-          "location": "Ramat Gan",
-          "rejection_stage": "experience_gate",
-          "reason": "Minimum YOE exceeds 2: 3+ years of"
-        },
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "Child Safety Researcher",
-          "url": "https://alice.io/positions/position-38_576",
-          "location": "Ramat Gan",
-          "rejection_stage": "experience_gate",
-          "reason": "Minimum YOE exceeds 2: Minimum 5 years of"
-        },
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "AI Full-stack Engineer",
-          "url": "https://alice.io/positions/position-fe_474",
-          "location": "Ramat Gan",
-          "rejection_stage": "experience_gate",
-          "reason": "Minimum YOE exceeds 2: 5+ years"
         },
         {
           "company": "AllCloud",
@@ -349,41 +286,40 @@
           "location": "Romania",
           "rejection_stage": "location_gate",
           "reason": "Explicit non-Israel location: Romania"
+        },
+        {
+          "company": "apple",
+          "title": "Q - Machine Learning Data Researcher",
+          "url": "https://jobs.apple.com/en-il/details/200665429-0865/q-machine-learning-data-researcher?team=MLAI",
+          "location": "Herzliya",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: 5+ years of industry"
+        },
+        {
+          "company": "apple",
+          "title": "BT MAC System Engineer",
+          "url": "https://jobs.apple.com/en-il/details/200697045-1451/bt-mac-system-engineer?team=HRDWR",
+          "location": "Haifa",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: 5+ years of"
+        },
+        {
+          "company": "apple",
+          "title": "BT MAC System Engineer",
+          "url": "https://jobs.apple.com/en-il/details/200697045-0865/bt-mac-system-engineer?team=HRDWR",
+          "location": "Herzliya",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: 5+ years of"
         }
       ],
-      "final_approved_count": 15
+      "final_approved_count": 12
     },
-    "demoted_false_positives": [
-      {
-        "company": "Mobileye",
-        "title": "M.Sc. or Ph.D. in Computer Science, Electrical Engineering, or a related field.",
-        "url": "https://jobs.eu.lever.co/mobileye/998b921e-04c5-4aef-b86d-1c13d518e53c/apply",
-        "location": "Jerusalem, Israel",
-        "experience": "Reinforcement Learning Researcher requiring M.Sc. or Ph.D.",
-        "text_snippet": "Mobileye - Reinforcement Learning Researcher | Learned-Policy Group\nReinforcement Learning Researcher | Learned-Policy Group\nJerusalem, Israel\nR&D – Algorithms /\nFull time /\nHybrid\nSubmit your application\nLinkedIn profile\nLoading...\nApply with LinkedIn\nProfile added\nAuthorize sharing of selected\nLinkedIn profile details to\nauto-complete this form.\nLearn more\nResume/CV\nATTACH RESUME/CV\nCouldn't auto-read resume.\nAnalyzing resume...\nSuccess!\nFile exceeds the maximum upload size of\n100MB\n. Please try a smaller size.\nFull name\nEmail\nPhone\nCurrent location\nNo location found. Try entering a differen",
-        "reason": "Requires M.Sc. or Ph.D., but title/experience indicates advanced research scope exceeding standard entry-level expectations.",
-        "failed_checks": [
-          "is_matching_yoe"
-        ]
-      },
-      {
-        "company": "Mobileye",
-        "title": "M.Sc. or Ph.D. in Computer Science, Electrical Engineering, or a related field.",
-        "url": "https://jobs.eu.lever.co/mobileye/c980d794-a1c8-41c3-ae2c-730e1260831e/apply",
-        "location": "Ramat Gan, Israel",
-        "experience": "Reinforcement Learning Researcher requiring M.Sc. or Ph.D.",
-        "text_snippet": "Mobileye - Reinforcement Learning Researcher | Learned-Policy Group\nReinforcement Learning Researcher | Learned-Policy Group\nRamat Gan, Israel\nR&D – Algorithms /\nFull time /\nHybrid\nSubmit your application\nLinkedIn profile\nLoading...\nApply with LinkedIn\nProfile added\nAuthorize sharing of selected\nLinkedIn profile details to\nauto-complete this form.\nLearn more\nResume/CV\nATTACH RESUME/CV\nCouldn't auto-read resume.\nAnalyzing resume...\nSuccess!\nFile exceeds the maximum upload size of\n100MB\n. Please try a smaller size.\nFull name\nEmail\nPhone\nCurrent location\nNo location found. Try entering a differen",
-        "reason": "Requires M.Sc. or Ph.D. for advanced research role exceeding standard 0-2 YOE scope.",
-        "failed_checks": [
-          "is_matching_yoe"
-        ]
-      }
-    ],
-    "conclusions": "ריצת הזחילה מציגה שיעור הצלחה סביר באיסוף מאתרים (כ-83.5% הצלחה מתוך 358 חברות), אך סובלת מצווארי בקבוק משמעותיים: כשלים בטעינת עמודי SPA (כגון Broadcom ו-Cato Networks) ומספר רב של משרות שנדחו עקב דרישות ניסיון (146) ומיקום (103). בנוסף, נמצאו כשלים בהגדרת דרישות הניסיון לחלק ממשרות המחקר הדורשות תארים מתקדמים במסגרת משרות המיועדות לטווח 0-2 שנות ניסיון.",
+    "demoted_false_positives": [],
+    "conclusions": "מהריצה עולה כי מנגנון הסנון מתפקד ביעילות באיתור משרות סטודנטים וג'וניור בתחומי אלגוריתמים ו-AI (כגון ב-Marvell ו-Mobileye), אך קיימים צווארי בקבוק משמעותיים: כשלים בטעינת אתרי SPA (כגון Dell ו-Elbit) המונעים סריקת משרות, לצד סינון של 154 משרות עקב דרישת ניסיון מינימלי ו-106 משרות עקב מיקום גיאוגרפי (חלקן משרות בחוץ לארץ שגובו בטעות או דרישות ניסיון גבוהות במעט מהסף).",
     "recommendations": [
-      "יש לשפר את מנגנון הרינדור (Playwright/Headless Browser) כדי להתמודד עם 5 כישלוני ה-SPA המדווחים (כמו ב-Broadcom ו-Cato Networks) המונעים מראש חילוץ קישורים.",
-      "יש להדק את הסינון המוקדם של דרישות הסף (Yoe Gate) כך שמשרות הדורשות באופן מפורש M.Sc. או Ph.D. ייפסלו אוטומטית כאשר הגדרת המערכת היא למשרות ג'וניור/סטודנט (0-2 YOE).",
-      "יש לבחון מחדש את סינון המיקום (Location Gate) לאור 103 משרות שנדחו, ולוודא שחברות המרכזיות בישראל כמו AllCloud אינן נדחות בטעות בגלל סניפים בחו\"ל (כגון רומניה)."
+      "יש לשפר את מנגנון ה-Playwright והטיפול בדפי SPA עבור חברות כמו Dell, Elbit ו-Ness, מאחר שדווחו כשלים מסוג 'No job links found after rendering'.",
+      "מומלץ לעדכן את מסנן המיקום כך שימנע מראש סריקה של משרות מחוץ לישראל (כגון בוקרשט/רומניה שנמצאו בדוגמאות הדחייה של AllCloud), כדי לחסוך משאבים ב-location_gate.",
+      "יש לבחון מחדש את רף סנון שנות הניסיון (rejected_excessive_min_yoe: 154) כדי לוודא שאין פספוס של משרות ג'וניור שבהן דרישת הניסיון היא גמישה או ניתנת להכלה במסגרת טווח ה-0-2."
     ],
     "second_judge": [
       {
@@ -393,7 +329,7 @@
         "is_matching_yoe": true,
         "is_matching_location": true,
         "approved": true,
-        "reason": "Matches target role (AI/ML/Algorithms), located in Ramat Gan, Israel, no minimum YOE specified (treated as 0-2)."
+        "reason": "AI research intern role matching student eligibility, Petah Tikva, Israel location, and target AI/ML role."
       },
       {
         "job_index": 2,
@@ -402,7 +338,7 @@
         "is_matching_yoe": true,
         "is_matching_location": true,
         "approved": true,
-        "reason": "Matches target role (Algorithms), located in Jerusalem, Israel, no minimum YOE specified."
+        "reason": "Design Verification intern role for students, Petah Tikva, Israel."
       },
       {
         "job_index": 3,
@@ -411,7 +347,7 @@
         "is_matching_yoe": true,
         "is_matching_location": true,
         "approved": true,
-        "reason": "Student position matching target role and location (Jerusalem, Israel)."
+        "reason": "Design Verification intern role for students, Petah Tikva, Israel."
       },
       {
         "job_index": 4,
@@ -420,7 +356,7 @@
         "is_matching_yoe": true,
         "is_matching_location": true,
         "approved": true,
-        "reason": "Matches Software Development/Backend, located in Ramat Gan, Israel, no minimum YOE."
+        "reason": "Algorithm Developer role for objects modeling, Jerusalem, Israel, matching entry/student criteria."
       },
       {
         "job_index": 5,
@@ -429,7 +365,7 @@
         "is_matching_yoe": true,
         "is_matching_location": true,
         "approved": true,
-        "reason": "Matches Software Development, located in Jerusalem, Israel, no minimum YOE."
+        "reason": "Algorithm Developer for Radar/Lidar, Haifa, Israel, entry-level/student friendly."
       },
       {
         "job_index": 6,
@@ -438,7 +374,7 @@
         "is_matching_yoe": true,
         "is_matching_location": true,
         "approved": true,
-        "reason": "Matches Software Development, located in Haifa, Israel, no minimum YOE."
+        "reason": "Algorithm Developer for Radar/Lidar, Jerusalem, Israel, entry-level friendly."
       },
       {
         "job_index": 7,
@@ -447,7 +383,7 @@
         "is_matching_yoe": true,
         "is_matching_location": true,
         "approved": true,
-        "reason": "Matches Data Science role, located in Ramat Gan, Israel, no minimum YOE."
+        "reason": "Algorithm Researcher, Ramat Gan, Israel, accepting recent graduates."
       },
       {
         "job_index": 8,
@@ -456,7 +392,8 @@
         "is_matching_yoe": true,
         "is_matching_location": true,
         "approved": true,
-        "reason": "Matches AI/ML role, located in Jerusalem, Israel, no minimum YOE."
+        "yaml": "",
+        "reason": "Algorithm Researcher, Jerusalem, Israel, accepting recent graduates."
       },
       {
         "job_index": 9,
@@ -465,7 +402,7 @@
         "is_matching_yoe": true,
         "is_matching_location": true,
         "approved": true,
-        "reason": "Matches AI/ML role, located in Jerusalem, Israel, no minimum YOE."
+        "reason": "Control Algorithms Engineer, Ramat Gan, Israel, non-senior entry-level position."
       },
       {
         "job_index": 10,
@@ -474,7 +411,7 @@
         "is_matching_yoe": true,
         "is_matching_location": true,
         "approved": true,
-        "reason": "Matches AI/ML role, located in Ramat Gan, Israel, no minimum YOE."
+        "reason": "Deep Learning Algorithm Engineer, Jerusalem, Israel, temporary/entry-level position with no min YOE."
       },
       {
         "job_index": 11,
@@ -483,7 +420,7 @@
         "is_matching_yoe": true,
         "is_matching_location": true,
         "approved": true,
-        "reason": "Matches Software Development, located in Petah Tikva, Israel, no minimum YOE."
+        "reason": "Deep Learning Algorithm Engineer, Ramat Gan, Israel, temporary/entry-level position with no min YOE."
       },
       {
         "job_index": 12,
@@ -491,288 +428,13 @@
         "is_target_role": true,
         "is_matching_yoe": true,
         "is_matching_location": true,
-        "reported_location": "Jerusalem, Israel",
         "approved": true,
-        "reason": "Matches Software Development, located in Jerusalem, Israel, no minimum YOE."
-      },
-      {
-        "job_index": 13,
-        "is_single_specific_job": true,
-        "is_target_role": true,
-        "is_matching_yoe": true,
-        "is_matching_location": true,
-        "approved": true,
-        "reason": "Matches Software Development, located in Jerusalem, Israel, no minimum YOE."
-      },
-      {
-        "job_index": 14,
-        "is_single_specific_job": true,
-        "is_target_role": true,
-        "is_matching_yoe": true,
-        "is_matching_location": true,
-        "approved": true,
-        "reason": "Matches Software Development/ML, located in Jerusalem, Israel, degree requirement only."
-      },
-      {
-        "job_index": 15,
-        "is_single_specific_job": true,
-        "is_target_role": true,
-        "is_matching_yoe": true,
-        "is_matching_location": true,
-        "approved": true,
-        "reason": "Matches Software Development/ML, located in Ramat Gan, Israel, degree requirement only."
-      },
-      {
-        "job_index": 16,
-        "is_single_specific_job": true,
-        "is_target_role": true,
-        "is_matching_yoe": false,
-        "is_matching_location": true,
-        "approved": false,
-        "reason": "Requires M.Sc. or Ph.D., but title/experience indicates advanced research scope exceeding standard entry-level expectations."
-      },
-      {
-        "job_index": 17,
-        "is_single_specific_job": true,
-        "is_target_role": true,
-        "is_matching_yoe": false,
-        "is_matching_location": true,
-        "approved": false,
-        "reason": "Requires M.Sc. or Ph.D. for advanced research role exceeding standard 0-2 YOE scope."
+        "reason": "Digital Hardware Engineer requiring ~2 years of experience, meeting the 0-2 YOE range."
       }
     ],
     "audit_status": "completed"
   },
   "runs": [
-    {
-      "timestamp": "2026-12-01T14:38:40.782799+00:00",
-      "status": "completed",
-      "companies": {
-        "total": 358,
-        "successful_scrapes": 300,
-        "failed_scrapes": 58,
-        "scrape_methods": {
-          "ats_api": 20,
-          "html": 271,
-          "playwright": 9,
-          "unknown": 0
-        },
-        "failure_breakdown": {
-          "403": 24,
-          "Network exception: ConnectionError": 6,
-          "LinkedIn": 6,
-          "429": 2,
-          "Network exception: SSLError": 2,
-          "SPA": 6,
-          "HTTP error 247": 1,
-          "Timeout": 5,
-          "HTTP error 400": 1,
-          "HTTP error 520": 1,
-          "HTTP error 500": 2,
-          "HTTP error 491": 1,
-          "HTTP error 502": 1
-        },
-        "broken_404": []
-      },
-      "filtering": {
-        "candidate_links_found": 439,
-        "unseen_candidates": 369,
-        "skipped_short_description": 0,
-        "rejected_excessive_min_yoe": 161,
-        "rejected_location_gate": 112,
-        "playwright_detail_fetch_cap_hits": 0
-      },
-      "location_rejected_sample": [
-        {
-          "company": "AllCloud",
-          "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
-          "page_location": "București, RO",
-          "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
-          "page_location": "Romania",
-          "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
-          "page_location": "București, RO",
-          "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "Forward Deployed Engineer Professional Services  ·  Full-time  ·  Intermediate",
-          "page_location": "Romania",
-          "url": "https://allcloud.io/careers/co/romania/ED.57F/forward-deployed-engineer/all"
-        },
-        {
-          "company": "EY ISRAEL",
-          "title": "Learn about AI-empowered career experiences at EY",
-          "page_location": "Select your locationLocal sites / Select your location",
-          "url": "https://www.ey.com/en_gl/careers/ai"
-        }
-      ],
-      "yoe_rejected_sample": [
-        {
-          "company": "AI21 Labs",
-          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-          "matched_phrase": "3+ years",
-          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
-        },
-        {
-          "company": "AllCloud",
-          "title": "D&A - Generative AI Engineer Professional Services  ·  Full-time  ·  Intermediate",
-          "matched_phrase": "3+ years of experience",
-          "url": "https://allcloud.io/careers/co/israel/90.570/da-generative-ai-engineer/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "G&A - IT Specialist IT/IS  ·  Full-time  ·  Intermediate",
-          "matched_phrase": "5+ years of experience",
-          "url": "https://allcloud.io/careers/co/israel/3B.47E/ga-it-specialist/all"
-        },
-        {
-          "company": "apple",
-          "title": "BT MAC System Engineer",
-          "matched_phrase": "5+ years of",
-          "url": "https://jobs.apple.com/en-il/details/200697045-0865/bt-mac-system-engineer?team=HRDWR"
-        },
-        {
-          "company": "apple",
-          "title": "PHY Firmware Design & Development Engineer",
-          "matched_phrase": "5+ years of experience",
-          "url": "https://jobs.apple.com/en-il/details/200696454-0881/phy-firmware-design-development-engineer?team=HRDWR"
-        }
-      ],
-      "spa_failures_sample": [
-        {
-          "company": "Elbit Systems Ltd",
-          "url": "https://elbitsystemscareer.com/jobs/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Haat",
-          "url": "https://careers.haat.delivery/careers",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Humanz",
-          "url": "https://www.humanz.com/careers/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Ness",
-          "url": "https://www.ness-tech.co.il/careers/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "SB0",
-          "url": "https://sb0.tech/",
-          "reason": "No job links found after rendering"
-        }
-      ],
-      "ai": {
-        "batches_sent": 12,
-        "http_429_count": 0,
-        "circuit_breaker_triggered": false,
-        "approved_jobs": [],
-        "rejected_sample": [
-          {
-            "company": "AI21 Labs",
-            "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-            "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
-            "location": "Tel Aviv",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 3+ years"
-          },
-          {
-            "company": "AllCloud",
-            "title": "D&A - Generative AI Engineer Professional Services  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/israel/90.570/da-generative-ai-engineer/all",
-            "location": "Ra'anana, Israel",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 3+ years of experience"
-          },
-          {
-            "company": "AllCloud",
-            "title": "G&A - IT Specialist IT/IS  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/israel/3B.47E/ga-it-specialist/all",
-            "location": "Ra'anana, Israel",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
-          },
-          {
-            "company": "AllCloud",
-            "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all",
-            "location": "București, RO",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: București, RO"
-          },
-          {
-            "company": "AllCloud",
-            "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all",
-            "location": "Romania",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: Romania"
-          },
-          {
-            "company": "AllCloud",
-            "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
-            "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all",
-            "location": "București, RO",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: București, RO"
-          },
-          {
-            "company": "AllCloud",
-            "title": "Forward Deployed Engineer Professional Services  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/romania/ED.57F/forward-deployed-engineer/all",
-            "location": "Romania",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: Romania"
-          },
-          {
-            "company": "apple",
-            "title": "BT MAC System Engineer",
-            "url": "https://jobs.apple.com/en-il/details/200697045-0865/bt-mac-system-engineer?team=HRDWR",
-            "location": "Herzliya",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of"
-          },
-          {
-            "company": "apple",
-            "title": "PHY Firmware Design & Development Engineer",
-            "url": "https://jobs.apple.com/en-il/details/200696454-0881/phy-firmware-design-development-engineer?team=HRDWR",
-            "location": "Israel",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
-          },
-          {
-            "company": "apple",
-            "title": "PHY Firmware Design & Development Engineer",
-            "url": "https://jobs.apple.com/en-il/details/200696454-0865/phy-firmware-design-development-engineer?team=HRDWR",
-            "location": "Herzliya",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
-          }
-        ],
-        "final_approved_count": 0
-      },
-      "demoted_false_positives": [],
-      "conclusions": "ריצת הזחילה סיימה 300 סריקות מוצלחות מתוך 358 חברות, אך לא נמצאו משרות שאושרו בסופו של דבר (0 משרות מאושרות). הסיבות העיקריות לדחיית משרות הן שער דרישות הניסיון (rejected_excessive_min_yoe: 161) ושער המיקום (rejected_location_gate: 112). בנוסף, קיימות 6 תקלות מסוג SPA ותקלות חיבור שונות (כגון 24 שגיאות 403) שמנעו גישה לחלק מהמשרות. הגדרת טווח הניסיון המחמירה (עד 2 שנות ניסיון) יחד עם משרות הדורשות ניסיון רב בחברות כמו Apple ו-AI21 הובילו לסינון מלא של המשרות שנבחנו בשלבים מתקדמים.",
-      "recommendations": [
-        "יש לטפל ב-6 תקלות ה-SPA שנצפו בדוחות (לדוגמה ב-Elbit Systems ו-Humanz) על ידי שיפור מנגנון הרינדור ב-Playwright כדי למנוע אובדן של משרות פוטנציאליות.",
-        "מומלץ לבחון מחדש את סינון המיקום עבור חברות גלובליות (כמו AllCloud) כדי למנוע דחייה שגויה של משרות שרלוונטיות לישראל אך מופיעות תחת סניפים אזוריים.",
-        "יש לבצע אופטימיזציה לשער הניסיון (Yoe Gate) כך שמשרות הכוללות דרישות מעורפלות או דרישות נמוכות לבוגרים לא יידחו אוטומטית כאשר קיים פוטנציאל להתאמה לטווח 0-2 שנות ניסיון.",
-        "נדרש לחקור את 24 שגיאות ה-403 ושגיאות הרשת כדי לשפר את אחוזי ההצלחה בסריקת חברות שחוסמות בקשות אוטומטיות."
-      ],
-      "second_judge": [],
-      "audit_status": "completed"
-    },
     {
       "timestamp": "2026-12-01T18:22:20.972725+00:00",
       "status": "completed",
@@ -1995,6 +1657,441 @@
           "is_matching_location": true,
           "approved": false,
           "reason": "Requires M.Sc. or Ph.D. for advanced research role exceeding standard 0-2 YOE scope."
+        }
+      ],
+      "audit_status": "completed"
+    },
+    {
+      "timestamp": "2026-12-03T06:39:40.739999+00:00",
+      "status": "completed",
+      "companies": {
+        "total": 358,
+        "successful_scrapes": 298,
+        "failed_scrapes": 60,
+        "scrape_methods": {
+          "ats_api": 23,
+          "html": 273,
+          "playwright": 2,
+          "unknown": 0
+        },
+        "failure_breakdown": {
+          "403": 24,
+          "Network exception: ConnectionError": 5,
+          "LinkedIn": 6,
+          "429": 7,
+          "SPA": 6,
+          "Network exception: SSLError": 2,
+          "HTTP error 247": 1,
+          "Timeout": 4,
+          "HTTP error 400": 1,
+          "HTTP error 520": 1,
+          "HTTP error 500": 1,
+          "HTTP error 491": 1,
+          "HTTP error 502": 1
+        },
+        "broken_404": []
+      },
+      "filtering": {
+        "candidate_links_found": 592,
+        "unseen_candidates": 502,
+        "skipped_short_description": 0,
+        "rejected_excessive_min_yoe": 154,
+        "rejected_location_gate": 106,
+        "playwright_detail_fetch_cap_hits": 107
+      },
+      "location_rejected_sample": [
+        {
+          "company": "AllCloud",
+          "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
+          "page_location": "București, RO",
+          "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all"
+        },
+        {
+          "company": "AllCloud",
+          "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
+          "page_location": "Romania",
+          "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all"
+        },
+        {
+          "company": "AllCloud",
+          "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
+          "page_location": "București, RO",
+          "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all"
+        },
+        {
+          "company": "AllCloud",
+          "title": "Forward Deployed Engineer Professional Services  ·  Full-time  ·  Intermediate",
+          "page_location": "Romania",
+          "url": "https://allcloud.io/careers/co/romania/ED.57F/forward-deployed-engineer/all"
+        },
+        {
+          "company": "Fullpath",
+          "title": "DevSecOps Engineer Israel: Tel Aviv More Details",
+          "page_location": "Location Type (from Google maps) / Country/Region",
+          "url": "https://www.fullpath.com/careers/co/israel-tel-aviv/F3.578/devsecops-engineer/all/"
+        }
+      ],
+      "yoe_rejected_sample": [
+        {
+          "company": "AI21 Labs",
+          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+          "matched_phrase": "3+ years",
+          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
+        },
+        {
+          "company": "AllCloud",
+          "title": "D&A - Generative AI Engineer Professional Services  ·  Full-time  ·  Intermediate",
+          "matched_phrase": "3+ years of experience",
+          "url": "https://allcloud.io/careers/co/israel/90.570/da-generative-ai-engineer/all"
+        },
+        {
+          "company": "AllCloud",
+          "title": "G&A - IT Specialist IT/IS  ·  Full-time  ·  Intermediate",
+          "matched_phrase": "5+ years of experience",
+          "url": "https://allcloud.io/careers/co/israel/3B.47E/ga-it-specialist/all"
+        },
+        {
+          "company": "apple",
+          "title": "Q - Machine Learning Data Researcher",
+          "matched_phrase": "5+ years of industry",
+          "url": "https://jobs.apple.com/en-il/details/200665429-0865/q-machine-learning-data-researcher?team=MLAI"
+        },
+        {
+          "company": "apple",
+          "title": "BT MAC System Engineer",
+          "matched_phrase": "5+ years of",
+          "url": "https://jobs.apple.com/en-il/details/200697045-1451/bt-mac-system-engineer?team=HRDWR"
+        }
+      ],
+      "spa_failures_sample": [
+        {
+          "company": "Dell",
+          "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/jobs?lastSelectedFacet=LOCATIONS&selectedLocationsFacet=300000000471047&selectedTitlesFacet=ENGREDEV%3BENGINEERING+SERVICES",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Elbit Systems Ltd",
+          "url": "https://elbitsystemscareer.com/jobs/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Haat",
+          "url": "https://careers.haat.delivery/open-positions",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Ness",
+          "url": "https://www.ness-tech.co.il/careers/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "SB0",
+          "url": "https://sb0.tech/",
+          "reason": "No job links found after rendering"
+        }
+      ],
+      "ai": {
+        "batches_sent": 31,
+        "http_429_count": 0,
+        "circuit_breaker_triggered": false,
+        "approved_jobs": [
+          {
+            "company": "Marvell Israel",
+            "title": "AI research intern",
+            "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Petah-Tikva/AI-research-intern_2605267",
+            "location": "Petah Tikva",
+            "experience": "Currently enrolled in Bachelor's, Master's, or PhD program (Internship)",
+            "text_snippet": "About Marvell Marvell’s semiconductor solutions are the essential building blocks of the data infrastructure that connects our world. Across enterprise, cloud and AI, and carrier architectures, our innovative technology is enabling new possibilities. At Marvell, you can affect the arc of individual lives, lift the trajectory of entire industries, and fuel the transformative potential of tomorrow. For those looking to make their mark on purposeful and enduring innovation, above and beyond fleeting trends, Marvell is a place to thrive, learn, and lead. Your Team, Your Impact The AI Research team"
+          },
+          {
+            "company": "Marvell Israel",
+            "title": "Design Verification- Intern",
+            "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/IL---Petah-Tikva/Design-Verification--Intern_2604486",
+            "location": "Petah Tikva",
+            "experience": "Intern role for students pursuing B.S. or M.S. degree",
+            "text_snippet": "About Marvell Marvell’s semiconductor solutions are the essential building blocks of the data infrastructure that connects our world. Across enterprise, cloud and AI, and carrier architectures, our innovative technology is enabling new possibilities. At Marvell, you can affect the arc of individual lives, lift the trajectory of entire industries, and fuel the transformative potential of tomorrow. For those looking to make their mark on purposeful and enduring innovation, above and beyond fleeting trends, Marvell is a place to thrive, learn, and lead. Your Team, Your Impact Join a highly skille"
+          },
+          {
+            "company": "Marvell Israel",
+            "title": "Design Verification- Intern",
+            "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Petah-Tikva/Design-Verification--Intern_2604479",
+            "location": "Petah Tikva",
+            "experience": "Intern role for students pursuing BS/MS degree",
+            "text_snippet": "About Marvell Marvell’s semiconductor solutions are the essential building blocks of the data infrastructure that connects our world. Across enterprise, cloud and AI, and carrier architectures, our innovative technology is enabling new possibilities. At Marvell, you can affect the arc of individual lives, lift the trajectory of entire industries, and fuel the transformative potential of tomorrow. For those looking to make their mark on purposeful and enduring innovation, above and beyond fleeting trends, Marvell is a place to thrive, learn, and lead. Your Team, Your Impact Join a highly skille"
+          },
+          {
+            "company": "Mobileye",
+            "title": "Your job will include a combination of classic programming and algorithm development.",
+            "url": "https://jobs.eu.lever.co/mobileye/2a8920e0-6dc6-48a8-b8b7-2f42f432e637/apply",
+            "location": "Jerusalem",
+            "experience": "Algorithm Developer requiring grade sheet submission, typical for student/graduate positions",
+            "text_snippet": "Mobileye - Algorithm Developer for Objects Modeling\nDismiss\nPrivacy Notice\nThis website uses cookies to improve your web experience. By using the site, you agree to the use of cookies.\nCookie Policy\nDismiss\nAlgorithm Developer for Objects Modeling\nJerusalem, Israel\nR&D – Algorithms /\nFull time /\nHybrid\nSubmit your application\nLinkedIn profile\nLoading...\nApply with LinkedIn\nProfile added\nAuthorize sharing of selected\nLinkedIn profile details to\nauto-complete this form.\nLearn more\nResume/CV\nATTACH RESUME/CV\nCouldn't auto-read resume.\nAnalyzing resume...\nSuccess!\nFile exceeds the maximum upload s"
+          },
+          {
+            "company": "Mobileye",
+            "title": "Your job will include a combination of classic programming and algorithm development.",
+            "url": "https://jobs.eu.lever.co/mobileye/331ce77a-8179-444a-924c-189f131afd50/apply",
+            "location": "Haifa",
+            "experience": "Algorithm Developer requiring university/college grade sheet, typical for student/graduate positions",
+            "text_snippet": "Mobileye - Algorithm Developer for Radar/Lidar Group\nDismiss\nPrivacy Notice\nThis website uses cookies to improve your web experience. By using the site, you agree to the use of cookies.\nCookie Policy\nDismiss\nAlgorithm Developer for Radar/Lidar Group\nHaifa, Israel\nR&D – Algorithms /\nFull time /\nHybrid\nSubmit your application\nLinkedIn profile\nLoading...\nApply with LinkedIn\nProfile added\nAuthorize sharing of selected\nLinkedIn profile details to\nauto-complete this form.\nLearn more\nResume/CV\nATTACH RESUME/CV\nCouldn't auto-read resume.\nAnalyzing resume...\nSuccess!\nFile exceeds the maximum upload siz"
+          },
+          {
+            "company": "Mobileye",
+            "title": "Your job will include a combination of classic programming and algorithm development.",
+            "url": "https://jobs.eu.lever.co/mobileye/c14fbc4f-8047-421b-968f-a3b5bd2c5146/apply",
+            "location": "Jerusalem, Israel",
+            "experience": "Junior-friendly or entry-level algorithm role accepting fresh graduates (requires grade sheet submission).",
+            "text_snippet": "Mobileye - Algorithm Developer for Radar/Lidar Group\nDismiss\nPrivacy Notice\nThis website uses cookies to improve your web experience. By using the site, you agree to the use of cookies.\nCookie Policy\nDismiss\nAlgorithm Developer for Radar/Lidar Group\nJerusalem, Israel\nR&D – Algorithms /\nFull time /\nHybrid\nSubmit your application\nLinkedIn profile\nLoading...\nApply with LinkedIn\nProfile added\nAuthorize sharing of selected\nLinkedIn profile details to\nauto-complete this form.\nLearn more\nResume/CV\nATTACH RESUME/CV\nCouldn't auto-read resume.\nAnalyzing resume...\nSuccess!\nFile exceeds the maximum upload"
+          },
+          {
+            "company": "Mobileye",
+            "title": "Research and develop innovative algorithms for autonomous driving planning and decision-making.",
+            "url": "https://jobs.eu.lever.co/mobileye/055a3a86-a6d4-42ae-a09c-8adb41c5b383/apply",
+            "location": "Ramat Gan, Israel",
+            "experience": "Algorithm Researcher role accepting entry-level/recent graduates (requires grade sheet submission).",
+            "text_snippet": "Mobileye - Algorithm Researcher – Autonomous Driving (CTO Group)\nDismiss\nPrivacy Notice\nThis website uses cookies to improve your web experience. By using the site, you agree to the use of cookies.\nCookie Policy\nDismiss\nAlgorithm Researcher – Autonomous Driving (CTO Group)\nRamat Gan, Israel\nR&D – Algorithms /\nFull time /\nHybrid\nSubmit your application\nLinkedIn profile\nLoading...\nApply with LinkedIn\nProfile added\nAuthorize sharing of selected\nLinkedIn profile details to\nauto-complete this form.\nLearn more\nResume/CV\nATTACH RESUME/CV\nCouldn't auto-read resume.\nAnalyzing resume...\nSuccess!\nFile ex"
+          },
+          {
+            "company": "Mobileye",
+            "title": "Research and develop innovative algorithms for autonomous driving planning and decision-making.",
+            "url": "https://jobs.eu.lever.co/mobileye/99456421-9f43-4f5b-98d1-4f2e0695ba04/apply",
+            "location": "Jerusalem, Israel",
+            "experience": "Algorithm Researcher role accepting entry-level/recent graduates (requires grade sheet submission).",
+            "text_snippet": "Mobileye - Algorithm Researcher – Autonomous Driving (CTO Group)\nDismiss\nPrivacy Notice\nThis website uses cookies to improve your web experience. By using the site, you agree to the use of cookies.\nCookie Policy\nDismiss\nAlgorithm Researcher – Autonomous Driving (CTO Group)\nJerusalem, Israel\nR&D – Algorithms /\nFull time /\nHybrid\nSubmit your application\nLinkedIn profile\nLoading...\nApply with LinkedIn\nProfile added\nAuthorize sharing of selected\nLinkedIn profile details to\nauto-complete this form.\nLearn more\nResume/CV\nATTACH RESUME/CV\nCouldn't auto-read resume.\nAnalyzing resume...\nSuccess!\nFile ex"
+          },
+          {
+            "company": "Mobileye",
+            "title": "Work on developing and optimizing control algorithms for the vehicle.",
+            "url": "https://jobs.eu.lever.co/mobileye/06289ebe-d521-4dcd-81a8-a1b388367ecd/apply",
+            "location": "Ramat Gan, Israel",
+            "experience": "Control Algorithms Engineer role without senior title or minimum experience requirement.",
+            "text_snippet": "Mobileye - Control Algorithms Engineer\nDismiss\nPrivacy Notice\nThis website uses cookies to improve your web experience. By using the site, you agree to the use of cookies.\nCookie Policy\nDismiss\nControl Algorithms Engineer\nRamat Gan, Israel\nR&D – Algorithms /\nFull time /\nHybrid\nSubmit your application\nLinkedIn profile\nLoading...\nApply with LinkedIn\nProfile added\nAuthorize sharing of selected\nLinkedIn profile details to\nauto-complete this form.\nLearn more\nResume/CV\nATTACH RESUME/CV\nCouldn't auto-read resume.\nAnalyzing resume...\nSuccess!\nFile exceeds the maximum upload size of\n100MB\n. Please try "
+          },
+          {
+            "company": "Mobileye",
+            "title": "Develop and implement deep learning algorithms for computer vision problems.",
+            "url": "https://jobs.eu.lever.co/mobileye/a5f9e2a7-0642-4bfd-8d00-25730788a521/apply",
+            "location": "Jerusalem, Israel",
+            "experience": "Temporary algorithm engineer position with no explicit minimum YOE requirement",
+            "text_snippet": "Mobileye - Deep Learning Algorithm Engineer – Sensing Group (Temporary Position)\nDismiss\nPrivacy Notice\nThis website uses cookies to improve your web experience. By using the site, you agree to the use of cookies.\nCookie Policy\nDismiss\nDeep Learning Algorithm Engineer – Sensing Group (Temporary Position)\nJerusalem, Israel\nR&D – Algorithms /\nFull time /\nHybrid\nSubmit your application\nLinkedIn profile\nLoading...\nApply with LinkedIn\nProfile added\nAuthorize sharing of selected\nLinkedIn profile details to\nauto-complete this form.\nLearn more\nResume/CV\nATTACH RESUME/CV\nCouldn't auto-read resume.\nAnal"
+          },
+          {
+            "company": "Mobileye",
+            "title": "Develop and implement deep learning algorithms for computer vision problems.",
+            "url": "https://jobs.eu.lever.co/mobileye/eb428a41-16a8-43b4-9ef9-6eea2153c974/apply",
+            "location": "Ramat Gan, Israel",
+            "experience": "Temporary algorithm engineer position with no explicit minimum YOE requirement",
+            "text_snippet": "Mobileye - Deep Learning Algorithm Engineer – Sensing Group (Temporary Position)\nDismiss\nPrivacy Notice\nThis website uses cookies to improve your web experience. By using the site, you agree to the use of cookies.\nCookie Policy\nDismiss\nDeep Learning Algorithm Engineer – Sensing Group (Temporary Position)\nRamat Gan, Israel\nR&D – Algorithms /\nFull time /\nHybrid\nSubmit your application\nLinkedIn profile\nLoading...\nApply with LinkedIn\nProfile added\nAuthorize sharing of selected\nLinkedIn profile details to\nauto-complete this form.\nLearn more\nResume/CV\nATTACH RESUME/CV\nCouldn't auto-read resume.\nAnal"
+          },
+          {
+            "company": "Logica-it",
+            "title": "מהנדס/ת חומרה דיגיטלית אלקטרוניקה וחשמל גוש דן",
+            "url": "https://logica-it.com/jobs/21518/",
+            "location": "תל אביב / Israel",
+            "experience": "Requires B.Sc. in Electrical Engineering and about 2 years of experience.",
+            "text_snippet": "- משרות טכנולוגיות - משרות הייטק - דרושים - חברת Logica-IT\nשלחו קורות חיים\nמשרות\nמשרות\nחיפוש משרה\nמהנדס/ת חומרה דיגיטלית\nמספר משרה:\n21518\nגוש דן\nלחברת הייטק מובילה אנו מגייסים\nמהנדס/ת חומרה דיגיטלית\nמיקום: תל אביב, קו רכבת\nמה תעשו בתפקיד?\nתכנון ואימות (Verification) של מערכות דיגיטליות מתקדמות.\nאיתור ופתרון תקלות מורכבות ברמת הכרטיס האלקטרוני (Board Level Debug).\nעבודה מעשית עם ממשקים מהירים כגון DDR, PCIe, SerDes ועוד.\nשיתוף פעולה כחלק מצוות דינמי ומונחה חדשנות.\nאחריות מלאה על העבודה, משלב התכנון ועד האימות והבדיקות במעבדה.\nמה אנחנו מחפשים?\nתואר ראשון (B.Sc.) בהנדסת חשמל וניסיון של כשנתיים בת"
+          }
+        ],
+        "rejected_sample": [
+          {
+            "company": "AI21 Labs",
+            "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+            "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
+            "location": "Tel Aviv",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years"
+          },
+          {
+            "company": "AllCloud",
+            "title": "D&A - Generative AI Engineer Professional Services  ·  Full-time  ·  Intermediate",
+            "url": "https://allcloud.io/careers/co/israel/90.570/da-generative-ai-engineer/all",
+            "location": "Ra'anana, Israel",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years of experience"
+          },
+          {
+            "company": "AllCloud",
+            "title": "G&A - IT Specialist IT/IS  ·  Full-time  ·  Intermediate",
+            "url": "https://allcloud.io/careers/co/israel/3B.47E/ga-it-specialist/all",
+            "location": "Ra'anana, Israel",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
+          },
+          {
+            "company": "AllCloud",
+            "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
+            "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all",
+            "location": "București, RO",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: București, RO"
+          },
+          {
+            "company": "AllCloud",
+            "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
+            "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all",
+            "location": "Romania",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: Romania"
+          },
+          {
+            "company": "AllCloud",
+            "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
+            "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all",
+            "location": "București, RO",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: București, RO"
+          },
+          {
+            "company": "AllCloud",
+            "title": "Forward Deployed Engineer Professional Services  ·  Full-time  ·  Intermediate",
+            "url": "https://allcloud.io/careers/co/romania/ED.57F/forward-deployed-engineer/all",
+            "location": "Romania",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: Romania"
+          },
+          {
+            "company": "apple",
+            "title": "Q - Machine Learning Data Researcher",
+            "url": "https://jobs.apple.com/en-il/details/200665429-0865/q-machine-learning-data-researcher?team=MLAI",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of industry"
+          },
+          {
+            "company": "apple",
+            "title": "BT MAC System Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697045-1451/bt-mac-system-engineer?team=HRDWR",
+            "location": "Haifa",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          },
+          {
+            "company": "apple",
+            "title": "BT MAC System Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697045-0865/bt-mac-system-engineer?team=HRDWR",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          }
+        ],
+        "final_approved_count": 12
+      },
+      "demoted_false_positives": [],
+      "conclusions": "מהריצה עולה כי מנגנון הסנון מתפקד ביעילות באיתור משרות סטודנטים וג'וניור בתחומי אלגוריתמים ו-AI (כגון ב-Marvell ו-Mobileye), אך קיימים צווארי בקבוק משמעותיים: כשלים בטעינת אתרי SPA (כגון Dell ו-Elbit) המונעים סריקת משרות, לצד סינון של 154 משרות עקב דרישת ניסיון מינימלי ו-106 משרות עקב מיקום גיאוגרפי (חלקן משרות בחוץ לארץ שגובו בטעות או דרישות ניסיון גבוהות במעט מהסף).",
+      "recommendations": [
+        "יש לשפר את מנגנון ה-Playwright והטיפול בדפי SPA עבור חברות כמו Dell, Elbit ו-Ness, מאחר שדווחו כשלים מסוג 'No job links found after rendering'.",
+        "מומלץ לעדכן את מסנן המיקום כך שימנע מראש סריקה של משרות מחוץ לישראל (כגון בוקרשט/רומניה שנמצאו בדוגמאות הדחייה של AllCloud), כדי לחסוך משאבים ב-location_gate.",
+        "יש לבחון מחדש את רף סנון שנות הניסיון (rejected_excessive_min_yoe: 154) כדי לוודא שאין פספוס של משרות ג'וניור שבהן דרישת הניסיון היא גמישה או ניתנת להכלה במסגרת טווח ה-0-2."
+      ],
+      "second_judge": [
+        {
+          "job_index": 1,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "AI research intern role matching student eligibility, Petah Tikva, Israel location, and target AI/ML role."
+        },
+        {
+          "job_index": 2,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "Design Verification intern role for students, Petah Tikva, Israel."
+        },
+        {
+          "job_index": 3,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "Design Verification intern role for students, Petah Tikva, Israel."
+        },
+        {
+          "job_index": 4,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "Algorithm Developer role for objects modeling, Jerusalem, Israel, matching entry/student criteria."
+        },
+        {
+          "job_index": 5,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "Algorithm Developer for Radar/Lidar, Haifa, Israel, entry-level/student friendly."
+        },
+        {
+          "job_index": 6,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "Algorithm Developer for Radar/Lidar, Jerusalem, Israel, entry-level friendly."
+        },
+        {
+          "job_index": 7,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "Algorithm Researcher, Ramat Gan, Israel, accepting recent graduates."
+        },
+        {
+          "job_index": 8,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "yaml": "",
+          "reason": "Algorithm Researcher, Jerusalem, Israel, accepting recent graduates."
+        },
+        {
+          "job_index": 9,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "Control Algorithms Engineer, Ramat Gan, Israel, non-senior entry-level position."
+        },
+        {
+          "job_index": 10,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "Deep Learning Algorithm Engineer, Jerusalem, Israel, temporary/entry-level position with no min YOE."
+        },
+        {
+          "job_index": 11,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "Deep Learning Algorithm Engineer, Ramat Gan, Israel, temporary/entry-level position with no min YOE."
+        },
+        {
+          "job_index": 12,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "Digital Hardware Engineer requiring ~2 years of experience, meeting the 0-2 YOE range."
         }
       ],
       "audit_status": "completed"
