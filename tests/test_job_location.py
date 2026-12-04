@@ -315,6 +315,44 @@ class JobLocationTests(unittest.TestCase):
         self.assertTrue(has_excessive_min_yoe("Requires 3-5 years of experience", 2))
         self.assertTrue(has_excessive_min_yoe("Requires 3+ years of experience", 2))
 
+    def test_hebrew_minimum_yoe_phrases_are_rejected(self):
+        self.assertEqual(
+            has_excessive_min_yoe("לפחות 3 שנות ניסיון", 2),
+            (True, "לפחות 3 שנות ניסיון"),
+        )
+        self.assertEqual(
+            has_excessive_min_yoe("4 שנות ניסיון לפחות", 2),
+            (True, "4 שנות ניסיון לפחות"),
+        )
+
+    def test_hebrew_experienced_title_is_senior_unless_entry_level_is_explicit(self):
+        self.assertTrue(job_crawler.is_seniority_title("מפתח Full Stack מנוסה", 2))
+        self.assertFalse(job_crawler.is_seniority_title("Junior מפתח מנוסה", 2))
+        self.assertFalse(job_crawler.is_seniority_title("מפתח מנוסה 0-2 YOE", 2))
+
+    def test_detail_fetch_preserves_hebrew_requirements_text(self):
+        html = """
+        <html><body><main>
+            <h1>מפתח Full Stack</h1>
+            <h2>דרישות התפקיד</h2>
+            <ul><li>לפחות 3 שנות ניסיון בפיתוח תוכנה</li></ul>
+        </main></body></html>
+        """
+        response = MagicMock(status_code=200, text=html)
+        incomplete_snippet = "Our team has experience building software for global clients. " * 5
+        self.assertTrue(has_meaningful_job_details(incomplete_snippet))
+        with patch("job_crawler.requests.get", return_value=response) as get:
+            job = job_crawler.fetch_job_details({
+                "company": "Logica-IT",
+                "title": "מפתח Full Stack",
+                "url": "https://logica-it.com/jobs/21300/",
+                "requirements_text": incomplete_snippet,
+            })
+
+        get.assert_called_once()
+        self.assertIn("דרישות התפקיד", job["requirements_text"])
+        self.assertIn("לפחות 3 שנות ניסיון", job["requirements_text"])
+
     def test_upwind_researcher_requirements_are_rejected_by_experience_gate(self):
         requirements = (
             "5+ years of experience in threat research, including threat hunting, "
@@ -364,19 +402,26 @@ class JobLocationTests(unittest.TestCase):
             timeout=10000,
         )
 
-    def test_missing_job_details_are_flagged_for_ai_without_python_rejection(self):
+    def test_missing_job_details_cannot_be_approved_for_generic_title(self):
         response = {
             "candidates": [{
                 "content": {
                     "parts": [{
-                        "text": json.dumps({"evaluations": []})
+                        "text": json.dumps({"evaluations": [{
+                            "job_index": 1,
+                            "approved": True,
+                            "is_single_specific_job": True,
+                            "is_target_role": True,
+                            "is_matching_yoe": True,
+                            "is_matching_location": True,
+                        }]})
                     }]
                 }
             }]
         }
         boilerplate = "We build products and support our global teams. " * 35
         with patch("job_crawler.call_gemini_with_retries", return_value=response) as gemini_call:
-            batch_verify_jobs_with_ai([{
+            evaluations = batch_verify_jobs_with_ai([{
                 "company": "Example",
                 "title": "Threat Security Researcher",
                 "url": "https://example.com/jobs/threat-researcher",
@@ -385,9 +430,18 @@ class JobLocationTests(unittest.TestCase):
 
         prompt = gemini_call.call_args.args[0]["contents"][0]["parts"][0]["text"]
         self.assertIn("Job-specific details detected: no", prompt)
-        self.assertIn("Approve only when the title explicitly identifies an entry-level", prompt)
+        self.assertIn("ONLY approve when the job title explicitly", prompt)
         self.assertIn("Threat Security Researcher", prompt)
-        self.assertIn("absence of requirements is NOT evidence", prompt)
+        self.assertIn("Absence of requirements is NOT evidence", prompt)
+        for signal in (
+            "Junior", "ג'וניור", "Student", "סטודנט", "Graduate", "בוגר",
+            "Entry Level", "Intern", "ללא ניסיון",
+        ):
+            with self.subTest(signal=signal):
+                self.assertIn(signal, prompt)
+        self.assertIn("Python Developer", prompt)
+        self.assertFalse(evaluations[0]["approved"])
+        self.assertFalse(evaluations[0]["is_matching_yoe"])
 
     def test_title_filter_rejects_seniority_and_configured_excluded_roles(self):
         for title in ("Senior Backend Engineer", "Lead Software Engineer"):

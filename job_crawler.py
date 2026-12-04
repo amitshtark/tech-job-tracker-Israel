@@ -495,14 +495,32 @@ NON_ENGINEERING_POLICY_TITLE_REGEX = re.compile(
 )
 
 SENIORITY_TITLE_REGEX = re.compile(
-    r"\b(mid(?:[\s-]+level)?|senior|sr|lead|leader|principal|staff|architect|manager|director|vp|chief)\b|head\s+of|ראש צוות",
+    r"\b(mid(?:[\s-]+level)?|senior|sr|lead|leader|principal|staff|architect|manager|director|vp|chief)\b|head\s+of|ראש צוות|מנוסה",
+    re.IGNORECASE,
+)
+ENTRY_LEVEL_TITLE_REGEX = re.compile(
+    r"\b(?:junior|student|graduate|entry[\s-]*level|intern)\b|"
+    r"ג['׳]?וניור|סטודנט|בוגר|ללא\s+ניסיון",
+    re.IGNORECASE,
+)
+LOW_YOE_TITLE_REGEX = re.compile(
+    r"\b0\s*[-–]\s*2(?:\s*(?:years?|yrs?|yoe))?\b|0\s*[-–]\s*2\s*(?:שנים|שנות)",
     re.IGNORECASE,
 )
 
 
 def is_seniority_title(title, max_yoe=None):
     max_yoe = int(USER_CONFIG.get("max_yoe", 2) if max_yoe is None else max_yoe)
-    return max_yoe <= 2 and bool(SENIORITY_TITLE_REGEX.search(str(title or "")))
+    title = str(title or "")
+    return (
+        max_yoe <= 2
+        and bool(SENIORITY_TITLE_REGEX.search(title))
+        and not (ENTRY_LEVEL_TITLE_REGEX.search(title) or LOW_YOE_TITLE_REGEX.search(title))
+    )
+
+
+def has_explicit_entry_level_title(title):
+    return bool(ENTRY_LEVEL_TITLE_REGEX.search(str(title or "")))
 
 
 def is_excluded_role_title(title, cfg=None):
@@ -518,7 +536,7 @@ def has_excessive_min_yoe(text, max_allowed_yoe):
     """
     Checks if the job text explicitly requires a minimum number of years > max_allowed_yoe.
     - Allows ranges like '1-3 years' or '2-4 years' (because minimum is <= max_allowed_yoe).
-    - Rejects '3+ years', '3-5 years', 'at least 3 years', 'minimum 3 years', '4+ years of experience', etc.
+    - Rejects '3+ years', '3-5 years', 'at least 3 years', 'minimum 3 years', and Hebrew 'at least' forms.
     """
     if not text:
         return False
@@ -526,7 +544,8 @@ def has_excessive_min_yoe(text, max_allowed_yoe):
     pattern = re.compile(
         r"(?:at\s+least|minimum(?:\s+of)?|min\.?|לפחות)?\s*"
         r"(\d{1,2})\s*(?:\+|(?:\s*[-–—to]+\s*\d{1,2}))?\s*"
-        r"(?:years?|yrs?|שנים|שנות)\s*(?:of)?\s*(?:experience|industry|hands-on|ניסיון)?",
+        r"(?:years?|yrs?|שנים|שנות)\s*(?:of)?\s*(?:experience|industry|hands-on|ניסיון)?"
+        r"(?:\s*(?:at\s+least|לפחות))?",
         re.IGNORECASE
     )
 
@@ -1301,7 +1320,13 @@ def has_meaningful_job_details(text):
 
 
 def fetch_job_details(job):
-    if has_meaningful_job_details(job.get("requirements_text", "")):
+    current_text = str(job.get("requirements_text", ""))
+    has_year_count = bool(re.search(
+        r"\d{1,2}\s*(?:\+|(?:\s*[-–—to]+\s*\d{1,2}))?\s*(?:years?|yrs?|שנים|שנות)",
+        current_text,
+        re.IGNORECASE,
+    ))
+    if has_meaningful_job_details(current_text) and has_year_count:
         return job
 
     url = job["url"]
@@ -1318,7 +1343,17 @@ def fetch_job_details(job):
     except Exception:
         pass
 
-    job["requirements_text"] = extracted_text
+    extracted_has_year_count = bool(re.search(
+        r"\d{1,2}\s*(?:\+|(?:\s*[-–—to]+\s*\d{1,2}))?\s*(?:years?|yrs?|שנים|שנות)",
+        extracted_text,
+        re.IGNORECASE,
+    ))
+    if extracted_text and (
+        (extracted_has_year_count and not has_year_count)
+        or not has_meaningful_job_details(current_text)
+        or len(extracted_text) > len(current_text)
+    ):
+        job["requirements_text"] = extracted_text
     job["page_location"] = detected_loc
     return job
 
@@ -1436,10 +1471,12 @@ def batch_verify_jobs_with_ai(jobs_batch):
         f"   - MUST accept candidates within {min_yoe} to {max_yoe} years of experience ({student_clause}).\n"
         f"   - Ranges whose MINIMUM is <= {max_yoe} (such as '1-3 years' or '2-3 years') ARE ALLOWED.\n"
         f"   - STRICTLY REJECT any posting whose MINIMUM required experience is >= {max_yoe + 1} years (e.g. '3+ years', '3-5 years', 'at least 3 years', '4+ years', '5+ years').\n\n"
-        "   - If Job-specific details detected is no, the available text is incomplete or boilerplate; absence of requirements "
-        "is NOT evidence that the role accepts 0 YOE. Approve only when the title explicitly identifies an entry-level, "
-        "junior, graduate, student, or intern role (and all other criteria pass). Otherwise reject as unverified, "
-        "especially specialized titles such as Threat Security Researcher or Cloud Security Researcher. "
+        "   - If Job-specific details detected is no, OR the supplied text is empty, generic boilerplate, company copy, "
+        "or application instructions without actual job requirements/responsibilities, the available evidence is unverified. "
+        "Absence of requirements is NOT evidence that the role accepts 0 YOE. ONLY approve when the job title explicitly "
+        "signals entry-level using one of these terms: Junior, ג'וניור, Student, סטודנט, Graduate, בוגר, Entry Level, "
+        "Intern, or ללא ניסיון (and all other criteria pass). Reject generic titles such as Full Stack Developer, "
+        "Python Developer, Integration Developer, or COBOL Mainframe when requirements cannot be verified. "
         "Do not infer junior eligibility from a non-senior title alone.\n\n"
         f"{yoe_guidance}"
         f"4. Target Location (is_matching_location):\n"
@@ -1477,20 +1514,30 @@ def batch_verify_jobs_with_ai(jobs_batch):
     raw_text = data["candidates"][0]["content"]["parts"][0]["text"].strip()
     parsed = json.loads(raw_text)
     evaluations = parsed.get("evaluations", [])
-    if max_yoe <= 2:
-        for index, job in enumerate(jobs_batch, 1):
-            if not is_seniority_title(job.get("title", ""), max_yoe):
-                continue
-            evaluation = next(
-                (item for item in evaluations if item.get("job_index") == index),
-                None,
+    for index, job in enumerate(jobs_batch, 1):
+        evaluation = next(
+            (item for item in evaluations if item.get("job_index") == index),
+            None,
+        )
+        if evaluation is None:
+            continue
+        title = str(job.get("title", ""))
+        snippet = str(job.get("requirements_text", ""))
+        if (
+            not has_meaningful_job_details(snippet)
+            and not has_explicit_entry_level_title(title)
+        ):
+            evaluation["is_matching_yoe"] = False
+            evaluation["approved"] = False
+            evaluation["rejection_reason"] = (
+                "Job requirements could not be verified and the title is not explicitly entry-level"
             )
-            if evaluation is not None:
-                evaluation["is_matching_yoe"] = False
-                evaluation["approved"] = False
-                evaluation["rejection_reason"] = (
-                    "Title indicates seniority above the configured experience range"
-                )
+        elif max_yoe <= 2 and is_seniority_title(f"{title} {snippet[:600]}", max_yoe):
+            evaluation["is_matching_yoe"] = False
+            evaluation["approved"] = False
+            evaluation["rejection_reason"] = (
+                "Title or subtitle indicates seniority above the configured experience range"
+            )
     return evaluations
 
 
