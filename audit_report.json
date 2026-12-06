@@ -1,41 +1,46 @@
 {
   "last_run": {
-    "timestamp": "2026-12-06T11:03:53.677297+00:00",
+    "timestamp": "2026-12-06T14:38:02.360420+00:00",
     "status": "completed",
     "companies": {
       "total": 358,
-      "successful_scrapes": 299,
-      "failed_scrapes": 59,
+      "successful_scrapes": 296,
+      "failed_scrapes": 62,
       "scrape_methods": {
-        "ats_api": 24,
-        "html": 272,
-        "playwright": 3,
+        "ats_api": 21,
+        "html": 273,
+        "playwright": 2,
         "unknown": 0
       },
       "failure_breakdown": {
-        "403": 25,
+        "403": 24,
         "Network exception: ConnectionError": 5,
         "LinkedIn": 6,
-        "429": 6,
+        "429": 11,
         "Network exception: SSLError": 2,
         "SPA": 5,
         "HTTP error 247": 1,
-        "Timeout": 4,
+        "Timeout": 3,
         "HTTP error 400": 1,
         "HTTP error 520": 1,
         "HTTP error 491": 1,
-        "HTTP error 500": 1,
-        "HTTP error 502": 1
+        "HTTP error 502": 1,
+        "404": 1
       },
-      "broken_404": []
+      "broken_404": [
+        {
+          "name": "Materialspace",
+          "url": "https://materialspace.io/careers"
+        }
+      ]
     },
     "filtering": {
-      "candidate_links_found": 567,
-      "unseen_candidates": 472,
+      "candidate_links_found": 538,
+      "unseen_candidates": 446,
       "skipped_short_description": 0,
-      "rejected_excessive_min_yoe": 136,
-      "rejected_location_gate": 101,
-      "playwright_detail_fetch_cap_hits": 92
+      "rejected_excessive_min_yoe": 147,
+      "rejected_location_gate": 99,
+      "playwright_detail_fetch_cap_hits": 61
     },
     "location_rejected_sample": [
       {
@@ -71,6 +76,12 @@
     ],
     "yoe_rejected_sample": [
       {
+        "company": "AI21 Labs",
+        "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+        "matched_phrase": "3+ years",
+        "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
+      },
+      {
         "company": "Alice (Formerly ActiveFence)",
         "title": "GenAI Security Researcher (UK)",
         "matched_phrase": "3+ years of",
@@ -87,12 +98,6 @@
         "title": "AI Full-stack Engineer",
         "matched_phrase": "5+ years",
         "url": "https://alice.io/positions/position-fe_474"
-      },
-      {
-        "company": "AI21 Labs",
-        "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-        "matched_phrase": "3+ years",
-        "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
       },
       {
         "company": "AllCloud",
@@ -129,28 +134,28 @@
       }
     ],
     "ai": {
-      "batches_sent": 30,
+      "batches_sent": 25,
       "http_429_count": 0,
       "circuit_breaker_triggered": false,
       "approved_jobs": [
         {
-          "company": "intel",
-          "title": "Layout Student",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Haifa/Layout-Student_JR0289701",
-          "location": "Haifa",
-          "experience": "Student role requiring 1.5 years remaining until graduation.",
-          "text_snippet": "Job Details: Job Description: Who Are We? The P-Core Layout Team is part of Intel's Big Core organization, responsible for developing the physical implementation and layout of next-generation high-performance CPU cores. Our work enables industry-leading performance, power efficiency, and area optimization for processors that power millions of devices worldwide. What's In It For You? Work with some of the most advanced design and automation tools in the semiconductor industry. Contribute directly to the development of Intel's next-generation CPU cores. Collaborate with architecture, circuit des"
-        },
-        {
-          "company": "intel",
-          "title": "System Engineering student for Intel Kiryat Gat",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/System-Engineering-student-for-Intel-Kiryat-Gat_JR0289113",
-          "location": "Kiryat Gat",
-          "experience": "Student role requiring 3-4 semesters to graduation, combining software/data automation for manufacturing",
-          "text_snippet": "Job Details: Job Description: Key Responsibilities â¢ FAB Sustaining Operations: Support day-to-day manufacturing tasks, monitor equipment/process health, and investigate excursions to ensure continuous, high-quality output. â¢ Supports equipment troubleshooting, maintenance, and qualification activities. Collaborate with engineering teams to optimize process control methodologies and ensure production targets are met. â¢ Smart Automation: Identify manual bottlenecks in our reporting and engineering workflows and develop robust scripts to automate them. â¢ AI and Data Integration: Build an"
+          "company": "upwind",
+          "title": "Research Analyst Tel Aviv  ·  Full-time  ·  Entry-level",
+          "url": "https://www.upwind.io/careers/co/tel-aviv/3A.47F/research-analyst/all",
+          "location": "Tel Aviv",
+          "experience": "Entry-level research analyst role starting career",
+          "text_snippet": "Upwind is a next-generation Cloud Security Platform that leverages runtime context to identify and prioritize critical risks, providing precise insights for efficient cloud security management. Unlike traditional tools, Upwind uses runtime data proactively for risk prioritization and posture insights, ensuring teams focus on what truly matters. With industry-leading efficiency and eBPF-powered sensors, Upwind delivers comprehensive capabilities, including agentless cloud posture discovery, real-time threat protection, and integrated API security. From misconfigurations to malware defense, Upwi"
         }
       ],
       "rejected_sample": [
+        {
+          "company": "AI21 Labs",
+          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
+          "location": "Tel Aviv",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: 3+ years"
+        },
         {
           "company": "Alice (Formerly ActiveFence)",
           "title": "GenAI Security Researcher (UK)",
@@ -174,14 +179,6 @@
           "location": "Ramat Gan",
           "rejection_stage": "experience_gate",
           "reason": "Minimum YOE exceeds 2: 5+ years"
-        },
-        {
-          "company": "AI21 Labs",
-          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
-          "location": "Tel Aviv",
-          "rejection_stage": "experience_gate",
-          "reason": "Minimum YOE exceeds 2: 3+ years"
         },
         {
           "company": "AllCloud",
@@ -232,284 +229,43 @@
           "reason": "Explicit non-Israel location: Romania"
         }
       ],
-      "final_approved_count": 2
+      "final_approved_count": 0
     },
-    "demoted_false_positives": [],
-    "conclusions": "ריצת הזחילה סבלה מכשלים תפעוליות רבים (59 כישלונות סריקה, כולל 25 שגיאות 403 ו-5 כשלונות SPA) שמנעו איסוף רחב של משרות. למרות שחוקי הסינון וה-AI פעלו בצורה נכונה וסיננו משרות עם דרישות נסיון גבוהות או מיקום מחוץ לישראל, אחוז המשרות המאושרות הסופי נמוך מאוד (2 משרות בלבד מתוך 567 קישורים שנמצאו), בעיקר עקב הגבלת ניסיון מחמירה (max_yoe: 2) וחסם מיקום.",
+    "demoted_false_positives": [
+      {
+        "company": "upwind",
+        "title": "Research Analyst Tel Aviv  ·  Full-time  ·  Entry-level",
+        "url": "https://www.upwind.io/careers/co/tel-aviv/3A.47F/research-analyst/all",
+        "location": "Tel Aviv",
+        "experience": "Entry-level research analyst role starting career",
+        "text_snippet": "Upwind is a next-generation Cloud Security Platform that leverages runtime context to identify and prioritize critical risks, providing precise insights for efficient cloud security management. Unlike traditional tools, Upwind uses runtime data proactively for risk prioritization and posture insights, ensuring teams focus on what truly matters. With industry-leading efficiency and eBPF-powered sensors, Upwind delivers comprehensive capabilities, including agentless cloud posture discovery, real-time threat protection, and integrated API security. From misconfigurations to malware defense, Upwi",
+        "reason": "The role 'Research Analyst' in cloud security does not map to any of the configured target roles such as Software Development, Backend, Frontend, Fullstack, Mobile, AI/ML, Data Science, Algorithms, MLOps, or Software Automation.",
+        "failed_checks": [
+          "is_target_role"
+        ]
+      }
+    ],
+    "conclusions": "ריצת הזחילה סובלת מאחוז כישלונות גבוה יחסית בסקראפינג (62 מתוך 358 חברות נכשלו, בעיקר בשגיאות 403 ו-429), וכן מבעיות חמורות בדיוק של סינון המשרות על ידי ה-AI. משרה בודדת שאושרה בפועל ('Research Analyst') אינה תואמת את רשימת תפקידי היעד המוגדרים בקונפיגורציה (כגון פיתוח פולסטאק, בקאנד, פרונטאנד או דאטה סאיינס), מה שמעיד על זליגה של משרות שאינן בתחום הטכנולוגי המבוקש. בנוסף, ישנו אובדן פוטנציאל משמעותי עקב מגבלת עיבוד (61 פגיעות ב-Playwright detail fetch cap) ותקלות SPA.",
     "recommendations": [
-      "יש לשפר את מנגנוני ה-SPA והטיפול בשגיאות 403 (כגון שילוב פרוקסי או סיבוב User-Agents) כדי לצמצם את 59 כשלונות הסריקה שנמדדו.",
-      "מומלץ להרחיב את טווח שנות הניסיון או לשפר את זיהוי משרות הג'וניור האמיתיות, שכן נמדדו 136 דחיות בשלב סינון הניסיון (experience_gate) שמצמצמות משמעותית את תוצאות הקמפיין.",
-      "יש לבדוק את התנהגות מנגנון ה-SPA עבור אתרים כמו Elbit Systems ו-Ness שבהם לא נמצאו קישורים כלל לאחר רינדור."
+      "יש לעדכן את פרומפט ה-AI או את הלוגיקה של סינון תפקידי היעד כדי למנוע אישור משרות אנליסט (Research Analyst) שאינן נופלות תחת הגדרות הפיתוח או ה-AI/ML המוגדרות בקונפיגורציה.",
+      "יש לטפל בבעיות ה-403 ו-429 (למשל על ידי שילוב מנגנון הוספת פרוקסי, רוטציה או השהיות אדפטיביות) כדי להקטין את כמות כישלונות הסקראפינג העומדת על 62 חברות.",
+      "יש להגדיל את מגבלת ה-Playwright detail fetch cap (העומדת כרגע על 61 פגיעות) על מנת למנוע פספוס של משרות פוטנציאליות בדפי SPA מרוכבים.",
+      "יש לבחון מחדש את אתרי ה-SPA שנכשלו לחלוטין (כגון Elbit ו-Sheba) ולהתאים עבורם סלקטורים או מעקפים ייעודיים ב-Playwright."
     ],
     "second_judge": [
       {
         "job_index": 1,
         "is_single_specific_job": true,
-        "is_target_role": true,
+        "is_target_role": false,
         "is_matching_yoe": true,
         "is_matching_location": true,
-        "approved": true,
-        "reason": "Layout student role at Intel Haifa, matches student inclusion, 0-2 YOE range, and Israel location."
-      },
-      {
-        "job_index": 2,
-        "is_single_specific_job": true,
-        "is_target_role": true,
-        "is_matching_yoe": true,
-        "is_matching_location": true,
-        "approved": true,
-        "reason": "System Engineering student role at Intel Kiryat Gat, matches student inclusion, 0-2 YOE range, and Israel location."
+        "approved": false,
+        "reason": "The role 'Research Analyst' in cloud security does not map to any of the configured target roles such as Software Development, Backend, Frontend, Fullstack, Mobile, AI/ML, Data Science, Algorithms, MLOps, or Software Automation."
       }
     ],
     "audit_status": "completed"
   },
   "runs": [
-    {
-      "timestamp": "2026-12-05T14:38:33.737664+00:00",
-      "status": "completed",
-      "companies": {
-        "total": 358,
-        "successful_scrapes": 296,
-        "failed_scrapes": 62,
-        "scrape_methods": {
-          "ats_api": 21,
-          "html": 273,
-          "playwright": 2,
-          "unknown": 0
-        },
-        "failure_breakdown": {
-          "403": 24,
-          "Network exception: ConnectionError": 5,
-          "429": 11,
-          "LinkedIn": 6,
-          "Network exception: SSLError": 2,
-          "SPA": 5,
-          "HTTP error 247": 1,
-          "Timeout": 4,
-          "HTTP error 400": 1,
-          "HTTP error 520": 1,
-          "HTTP error 491": 1,
-          "HTTP error 502": 1
-        },
-        "broken_404": []
-      },
-      "filtering": {
-        "candidate_links_found": 549,
-        "unseen_candidates": 450,
-        "skipped_short_description": 0,
-        "rejected_excessive_min_yoe": 146,
-        "rejected_location_gate": 97,
-        "playwright_detail_fetch_cap_hits": 68
-      },
-      "location_rejected_sample": [
-        {
-          "company": "AllCloud",
-          "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
-          "page_location": "București, RO",
-          "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
-          "page_location": "Romania",
-          "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
-          "page_location": "București, RO",
-          "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "Forward Deployed Engineer Professional Services  ·  Full-time  ·  Intermediate",
-          "page_location": "Romania",
-          "url": "https://allcloud.io/careers/co/romania/ED.57F/forward-deployed-engineer/all"
-        },
-        {
-          "company": "EY ISRAEL",
-          "title": "Learn about AI-empowered career experiences at EY",
-          "page_location": "Select your locationLocal sites / Select your location",
-          "url": "https://www.ey.com/en_gl/careers/ai"
-        }
-      ],
-      "yoe_rejected_sample": [
-        {
-          "company": "AI21 Labs",
-          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-          "matched_phrase": "3+ years",
-          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
-        },
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "GenAI Security Researcher (UK)",
-          "matched_phrase": "3+ years of",
-          "url": "https://alice.io/positions/position-89_579"
-        },
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "Child Safety Researcher",
-          "matched_phrase": "Minimum 5 years of",
-          "url": "https://alice.io/positions/position-38_576"
-        },
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "AI Full-stack Engineer",
-          "matched_phrase": "5+ years",
-          "url": "https://alice.io/positions/position-fe_474"
-        },
-        {
-          "company": "AllCloud",
-          "title": "D&A - Generative AI Engineer Professional Services  ·  Full-time  ·  Intermediate",
-          "matched_phrase": "3+ years of experience",
-          "url": "https://allcloud.io/careers/co/israel/90.570/da-generative-ai-engineer/all"
-        }
-      ],
-      "spa_failures_sample": [
-        {
-          "company": "Elbit Systems Ltd",
-          "url": "https://elbitsystemscareer.com/jobs/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Haat",
-          "url": "https://careers.haat.delivery/open-positions",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Ness",
-          "url": "https://www.ness-tech.co.il/careers/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "SB0",
-          "url": "https://sb0.tech/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Sheba hospital",
-          "url": "https://www.sheba.co.il/89400",
-          "reason": "No job links found after rendering"
-        }
-      ],
-      "ai": {
-        "batches_sent": 26,
-        "http_429_count": 0,
-        "circuit_breaker_triggered": false,
-        "approved_jobs": [
-          {
-            "company": "Mobileye",
-            "title": "Build and maintain Python tools and data pipelines essential to the team's daily work on our Driver Monitoring System.",
-            "url": "https://jobs.eu.lever.co/mobileye/09f38c5b-52ba-4e6a-bfe2-876467756649/apply",
-            "location": "Haifa, Israel",
-            "experience": "Student role accepting candidates currently studying",
-            "text_snippet": "Mobileye - Software Engineering Student\nSoftware Engineering Student\nHaifa, Israel\nR&D – Software /\nStudent /\nHybrid\nSubmit your application\nLinkedIn profile\nLoading...\nApply with LinkedIn\nProfile added\nAuthorize sharing of selected\nLinkedIn profile details to\nauto-complete this form.\nLearn more\nResume/CV\nATTACH RESUME/CV\nCouldn't auto-read resume.\nAnalyzing resume...\nSuccess!\nFile exceeds the maximum upload size of\n100MB\n. Please try a smaller size.\nFull name\nEmail\nPhone\nCurrent location\nNo location found. Try entering a different location\nLoading\nCurrent company\nLinks\nLinkedIn URL\nGitHub URL"
-          }
-        ],
-        "rejected_sample": [
-          {
-            "company": "AI21 Labs",
-            "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-            "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
-            "location": "Tel Aviv",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 3+ years"
-          },
-          {
-            "company": "Alice (Formerly ActiveFence)",
-            "title": "GenAI Security Researcher (UK)",
-            "url": "https://alice.io/positions/position-89_579",
-            "location": "Ramat Gan",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 3+ years of"
-          },
-          {
-            "company": "Alice (Formerly ActiveFence)",
-            "title": "Child Safety Researcher",
-            "url": "https://alice.io/positions/position-38_576",
-            "location": "Ramat Gan",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: Minimum 5 years of"
-          },
-          {
-            "company": "Alice (Formerly ActiveFence)",
-            "title": "AI Full-stack Engineer",
-            "url": "https://alice.io/positions/position-fe_474",
-            "location": "Ramat Gan",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years"
-          },
-          {
-            "company": "AllCloud",
-            "title": "D&A - Generative AI Engineer Professional Services  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/israel/90.570/da-generative-ai-engineer/all",
-            "location": "Ra'anana, Israel",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 3+ years of experience"
-          },
-          {
-            "company": "AllCloud",
-            "title": "G&A - IT Specialist IT/IS  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/israel/3B.47E/ga-it-specialist/all",
-            "location": "Ra'anana, Israel",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
-          },
-          {
-            "company": "AllCloud",
-            "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all",
-            "location": "București, RO",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: București, RO"
-          },
-          {
-            "company": "AllCloud",
-            "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all",
-            "location": "Romania",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: Romania"
-          },
-          {
-            "company": "AllCloud",
-            "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
-            "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all",
-            "location": "București, RO",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: București, RO"
-          },
-          {
-            "company": "AllCloud",
-            "title": "Forward Deployed Engineer Professional Services  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/romania/ED.57F/forward-deployed-engineer/all",
-            "location": "Romania",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: Romania"
-          }
-        ],
-        "final_approved_count": 1
-      },
-      "demoted_false_positives": [],
-      "conclusions": "מהריצה עולה כי מערכת הסינון מתפקדת היטב בהרחקת משרות שאינן תואמות את טווח הניסיון או את המיקום (כגון משרות ברומניה), אך ישנם צווארי בקבוק משמעותיים בניהול דפי SPA וקצב כישלונות גישה (403, 429) הפוגעים בהיקף הסריקה.",
-      "recommendations": [
-        "יש לשפר את תמיכת ה-Playwright או להוסיף מנגנוני רינדור מתקדמים כדי לטפל ב-5 אתרי SPA שנכשלו לחלוטין בחילוץ קישורים.",
-        "מומלץ להוסיף מנגנון השהייה (rate limiting) ורוטציית כתובות IP כדי להפחית את שיעור שגיאות ה-403 (24 מקרים) וה-429 (11 מקרים).",
-        "כדאי לבחון מחדש את חסימות ה-Playwright detail fetch cap (68 פגיעות) על מנת להבטיח שמידע על משרות רלוונטיות אינו מפספס ניתוח מעמיק."
-      ],
-      "second_judge": [
-        {
-          "job_index": 1,
-          "is_single_specific_job": true,
-          "is_target_role": true,
-          "is_matching_yoe": true,
-          "is_matching_location": true,
-          "approved": true,
-          "reason": "The job is a specific Software Engineering Student role matching target roles, fits the 0-2 YOE range (student position), and is located in Haifa, Israel."
-        }
-      ],
-      "audit_status": "completed"
-    },
     {
       "timestamp": "2026-12-05T18:25:21.261403+00:00",
       "status": "completed",
@@ -1448,6 +1204,272 @@
           "is_matching_location": true,
           "approved": true,
           "reason": "System Engineering student role at Intel Kiryat Gat, matches student inclusion, 0-2 YOE range, and Israel location."
+        }
+      ],
+      "audit_status": "completed"
+    },
+    {
+      "timestamp": "2026-12-06T14:38:02.360420+00:00",
+      "status": "completed",
+      "companies": {
+        "total": 358,
+        "successful_scrapes": 296,
+        "failed_scrapes": 62,
+        "scrape_methods": {
+          "ats_api": 21,
+          "html": 273,
+          "playwright": 2,
+          "unknown": 0
+        },
+        "failure_breakdown": {
+          "403": 24,
+          "Network exception: ConnectionError": 5,
+          "LinkedIn": 6,
+          "429": 11,
+          "Network exception: SSLError": 2,
+          "SPA": 5,
+          "HTTP error 247": 1,
+          "Timeout": 3,
+          "HTTP error 400": 1,
+          "HTTP error 520": 1,
+          "HTTP error 491": 1,
+          "HTTP error 502": 1,
+          "404": 1
+        },
+        "broken_404": [
+          {
+            "name": "Materialspace",
+            "url": "https://materialspace.io/careers"
+          }
+        ]
+      },
+      "filtering": {
+        "candidate_links_found": 538,
+        "unseen_candidates": 446,
+        "skipped_short_description": 0,
+        "rejected_excessive_min_yoe": 147,
+        "rejected_location_gate": 99,
+        "playwright_detail_fetch_cap_hits": 61
+      },
+      "location_rejected_sample": [
+        {
+          "company": "AllCloud",
+          "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
+          "page_location": "București, RO",
+          "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all"
+        },
+        {
+          "company": "AllCloud",
+          "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
+          "page_location": "Romania",
+          "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all"
+        },
+        {
+          "company": "AllCloud",
+          "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
+          "page_location": "București, RO",
+          "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all"
+        },
+        {
+          "company": "AllCloud",
+          "title": "Forward Deployed Engineer Professional Services  ·  Full-time  ·  Intermediate",
+          "page_location": "Romania",
+          "url": "https://allcloud.io/careers/co/romania/ED.57F/forward-deployed-engineer/all"
+        },
+        {
+          "company": "EY ISRAEL",
+          "title": "Learn about AI-empowered career experiences at EY",
+          "page_location": "Select your locationLocal sites / Select your location",
+          "url": "https://www.ey.com/en_gl/careers/ai"
+        }
+      ],
+      "yoe_rejected_sample": [
+        {
+          "company": "AI21 Labs",
+          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+          "matched_phrase": "3+ years",
+          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "GenAI Security Researcher (UK)",
+          "matched_phrase": "3+ years of",
+          "url": "https://alice.io/positions/position-89_579"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "Child Safety Researcher",
+          "matched_phrase": "Minimum 5 years of",
+          "url": "https://alice.io/positions/position-38_576"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "AI Full-stack Engineer",
+          "matched_phrase": "5+ years",
+          "url": "https://alice.io/positions/position-fe_474"
+        },
+        {
+          "company": "AllCloud",
+          "title": "D&A - Generative AI Engineer Professional Services  ·  Full-time  ·  Intermediate",
+          "matched_phrase": "3+ years of experience",
+          "url": "https://allcloud.io/careers/co/israel/90.570/da-generative-ai-engineer/all"
+        }
+      ],
+      "spa_failures_sample": [
+        {
+          "company": "Elbit Systems Ltd",
+          "url": "https://elbitsystemscareer.com/jobs/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Haat",
+          "url": "https://careers.haat.delivery/open-positions",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Ness",
+          "url": "https://www.ness-tech.co.il/careers/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "SB0",
+          "url": "https://sb0.tech/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Sheba hospital",
+          "url": "https://www.sheba.co.il/89400",
+          "reason": "No job links found after rendering"
+        }
+      ],
+      "ai": {
+        "batches_sent": 25,
+        "http_429_count": 0,
+        "circuit_breaker_triggered": false,
+        "approved_jobs": [
+          {
+            "company": "upwind",
+            "title": "Research Analyst Tel Aviv  ·  Full-time  ·  Entry-level",
+            "url": "https://www.upwind.io/careers/co/tel-aviv/3A.47F/research-analyst/all",
+            "location": "Tel Aviv",
+            "experience": "Entry-level research analyst role starting career",
+            "text_snippet": "Upwind is a next-generation Cloud Security Platform that leverages runtime context to identify and prioritize critical risks, providing precise insights for efficient cloud security management. Unlike traditional tools, Upwind uses runtime data proactively for risk prioritization and posture insights, ensuring teams focus on what truly matters. With industry-leading efficiency and eBPF-powered sensors, Upwind delivers comprehensive capabilities, including agentless cloud posture discovery, real-time threat protection, and integrated API security. From misconfigurations to malware defense, Upwi"
+          }
+        ],
+        "rejected_sample": [
+          {
+            "company": "AI21 Labs",
+            "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+            "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
+            "location": "Tel Aviv",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "GenAI Security Researcher (UK)",
+            "url": "https://alice.io/positions/position-89_579",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years of"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "Child Safety Researcher",
+            "url": "https://alice.io/positions/position-38_576",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: Minimum 5 years of"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "AI Full-stack Engineer",
+            "url": "https://alice.io/positions/position-fe_474",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years"
+          },
+          {
+            "company": "AllCloud",
+            "title": "D&A - Generative AI Engineer Professional Services  ·  Full-time  ·  Intermediate",
+            "url": "https://allcloud.io/careers/co/israel/90.570/da-generative-ai-engineer/all",
+            "location": "Ra'anana, Israel",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years of experience"
+          },
+          {
+            "company": "AllCloud",
+            "title": "G&A - IT Specialist IT/IS  ·  Full-time  ·  Intermediate",
+            "url": "https://allcloud.io/careers/co/israel/3B.47E/ga-it-specialist/all",
+            "location": "Ra'anana, Israel",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
+          },
+          {
+            "company": "AllCloud",
+            "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
+            "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all",
+            "location": "București, RO",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: București, RO"
+          },
+          {
+            "company": "AllCloud",
+            "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
+            "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all",
+            "location": "Romania",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: Romania"
+          },
+          {
+            "company": "AllCloud",
+            "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
+            "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all",
+            "location": "București, RO",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: București, RO"
+          },
+          {
+            "company": "AllCloud",
+            "title": "Forward Deployed Engineer Professional Services  ·  Full-time  ·  Intermediate",
+            "url": "https://allcloud.io/careers/co/romania/ED.57F/forward-deployed-engineer/all",
+            "location": "Romania",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: Romania"
+          }
+        ],
+        "final_approved_count": 0
+      },
+      "demoted_false_positives": [
+        {
+          "company": "upwind",
+          "title": "Research Analyst Tel Aviv  ·  Full-time  ·  Entry-level",
+          "url": "https://www.upwind.io/careers/co/tel-aviv/3A.47F/research-analyst/all",
+          "location": "Tel Aviv",
+          "experience": "Entry-level research analyst role starting career",
+          "text_snippet": "Upwind is a next-generation Cloud Security Platform that leverages runtime context to identify and prioritize critical risks, providing precise insights for efficient cloud security management. Unlike traditional tools, Upwind uses runtime data proactively for risk prioritization and posture insights, ensuring teams focus on what truly matters. With industry-leading efficiency and eBPF-powered sensors, Upwind delivers comprehensive capabilities, including agentless cloud posture discovery, real-time threat protection, and integrated API security. From misconfigurations to malware defense, Upwi",
+          "reason": "The role 'Research Analyst' in cloud security does not map to any of the configured target roles such as Software Development, Backend, Frontend, Fullstack, Mobile, AI/ML, Data Science, Algorithms, MLOps, or Software Automation.",
+          "failed_checks": [
+            "is_target_role"
+          ]
+        }
+      ],
+      "conclusions": "ריצת הזחילה סובלת מאחוז כישלונות גבוה יחסית בסקראפינג (62 מתוך 358 חברות נכשלו, בעיקר בשגיאות 403 ו-429), וכן מבעיות חמורות בדיוק של סינון המשרות על ידי ה-AI. משרה בודדת שאושרה בפועל ('Research Analyst') אינה תואמת את רשימת תפקידי היעד המוגדרים בקונפיגורציה (כגון פיתוח פולסטאק, בקאנד, פרונטאנד או דאטה סאיינס), מה שמעיד על זליגה של משרות שאינן בתחום הטכנולוגי המבוקש. בנוסף, ישנו אובדן פוטנציאל משמעותי עקב מגבלת עיבוד (61 פגיעות ב-Playwright detail fetch cap) ותקלות SPA.",
+      "recommendations": [
+        "יש לעדכן את פרומפט ה-AI או את הלוגיקה של סינון תפקידי היעד כדי למנוע אישור משרות אנליסט (Research Analyst) שאינן נופלות תחת הגדרות הפיתוח או ה-AI/ML המוגדרות בקונפיגורציה.",
+        "יש לטפל בבעיות ה-403 ו-429 (למשל על ידי שילוב מנגנון הוספת פרוקסי, רוטציה או השהיות אדפטיביות) כדי להקטין את כמות כישלונות הסקראפינג העומדת על 62 חברות.",
+        "יש להגדיל את מגבלת ה-Playwright detail fetch cap (העומדת כרגע על 61 פגיעות) על מנת למנוע פספוס של משרות פוטנציאליות בדפי SPA מרוכבים.",
+        "יש לבחון מחדש את אתרי ה-SPA שנכשלו לחלוטין (כגון Elbit ו-Sheba) ולהתאים עבורם סלקטורים או מעקפים ייעודיים ב-Playwright."
+      ],
+      "second_judge": [
+        {
+          "job_index": 1,
+          "is_single_specific_job": true,
+          "is_target_role": false,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": false,
+          "reason": "The role 'Research Analyst' in cloud security does not map to any of the configured target roles such as Software Development, Backend, Frontend, Fullstack, Mobile, AI/ML, Data Science, Algorithms, MLOps, or Software Automation."
         }
       ],
       "audit_status": "completed"
