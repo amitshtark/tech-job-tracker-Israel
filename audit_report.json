@@ -1,26 +1,26 @@
 {
   "last_run": {
-    "timestamp": "2026-12-07T14:42:32.252856+00:00",
+    "timestamp": "2026-12-07T18:27:43.927029+00:00",
     "status": "completed",
     "companies": {
       "total": 358,
-      "successful_scrapes": 295,
-      "failed_scrapes": 63,
+      "successful_scrapes": 300,
+      "failed_scrapes": 58,
       "scrape_methods": {
-        "ats_api": 21,
-        "html": 272,
-        "playwright": 2,
+        "ats_api": 24,
+        "html": 273,
+        "playwright": 3,
         "unknown": 0
       },
       "failure_breakdown": {
         "403": 23,
         "Network exception: ConnectionError": 5,
         "LinkedIn": 6,
-        "429": 11,
+        "429": 7,
         "SPA": 5,
         "Network exception: SSLError": 2,
         "HTTP error 247": 1,
-        "Timeout": 5,
+        "Timeout": 4,
         "HTTP error 400": 1,
         "HTTP error 520": 1,
         "HTTP error 491": 1,
@@ -35,12 +35,12 @@
       ]
     },
     "filtering": {
-      "candidate_links_found": 534,
-      "unseen_candidates": 445,
+      "candidate_links_found": 556,
+      "unseen_candidates": 468,
       "skipped_short_description": 0,
-      "rejected_excessive_min_yoe": 155,
-      "rejected_location_gate": 99,
-      "playwright_detail_fetch_cap_hits": 46
+      "rejected_excessive_min_yoe": 156,
+      "rejected_location_gate": 97,
+      "playwright_detail_fetch_cap_hits": 86
     },
     "location_rejected_sample": [
       {
@@ -100,10 +100,10 @@
         "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
       },
       {
-        "company": "AllCloud",
-        "title": "D&A - Generative AI Engineer Professional Services  ·  Full-time  ·  Intermediate",
-        "matched_phrase": "3+ years of experience",
-        "url": "https://allcloud.io/careers/co/israel/90.570/da-generative-ai-engineer/all"
+        "company": "apple",
+        "title": "Firmware Bluetooth Engineer",
+        "matched_phrase": "5+ years of",
+        "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR"
       }
     ],
     "spa_failures_sample": [
@@ -134,10 +134,27 @@
       }
     ],
     "ai": {
-      "batches_sent": 24,
+      "batches_sent": 27,
       "http_429_count": 0,
       "circuit_breaker_triggered": false,
-      "approved_jobs": [],
+      "approved_jobs": [
+        {
+          "company": "high lander",
+          "title": "Software Engineer",
+          "url": "https://www.highlander.io/software-engineer",
+          "location": "Tel-Aviv, Israel",
+          "experience": "Multi level opening from junior to senior engineers",
+          "text_snippet": "Software Engineer | High Lander\ntop of page\nBook a Demo >\nSoftware Engineer\nLocation: Tel-Aviv (full-time, hybrid)\nAbout High Lander\nHigh Lander provides drone fleet and uncrewed traffic management software solutions to clients around the world. Our platforms empower people to take full advantage of drone technology while providing authorities with the tools they need to maintain safety in the sky.\nWe Are Hiring\nWe are hiring a Software Engineer, All Levels.\nThis is a multi level opening - from junior engineers to senior engineers.\nThis role is ideal for someone who can reason about complex sy"
+        },
+        {
+          "company": "intel",
+          "title": "CPU Physical Design Engineer",
+          "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Haifa/CPU-Physical-Design-Engineer_JR0289420",
+          "location": "Haifa, Israel",
+          "experience": "BSc or MSc in Electrical Engineering, no strict minimum years specified",
+          "text_snippet": "Job Details: Job Description: About the Team The group you will join is in charge of developing the Intel High Performance Processor (P-Core), a disruptive technology that enables a broad range of devices from entry PCs to high end servers. Our cores are among Intel's most strategic and sophisticated IPs, enabling products deployed at hyperscale and in hundreds of millions of systems worldwide. You will be part of a team, participating in the design of a future generation of high-performance Intel microprocessor. In this role you will: Focus on process and construction technology to build best"
+        }
+      ],
       "rejected_sample": [
         {
           "company": "Alice (Formerly ActiveFence)",
@@ -172,378 +189,112 @@
           "reason": "Minimum YOE exceeds 2: 3+ years"
         },
         {
-          "company": "AllCloud",
-          "title": "D&A - Generative AI Engineer Professional Services  ·  Full-time  ·  Intermediate",
-          "url": "https://allcloud.io/careers/co/israel/90.570/da-generative-ai-engineer/all",
-          "location": "Ra'anana, Israel",
+          "company": "apple",
+          "title": "Firmware Bluetooth Engineer",
+          "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR",
+          "location": "Haifa",
           "rejection_stage": "experience_gate",
-          "reason": "Minimum YOE exceeds 2: 3+ years of experience"
+          "reason": "Minimum YOE exceeds 2: 5+ years of"
         },
         {
-          "company": "AllCloud",
-          "title": "G&A - IT Specialist IT/IS  ·  Full-time  ·  Intermediate",
-          "url": "https://allcloud.io/careers/co/israel/3B.47E/ga-it-specialist/all",
-          "location": "Ra'anana, Israel",
+          "company": "apple",
+          "title": "ASIC Logic Design Engineer for Wireless Group",
+          "url": "https://jobs.apple.com/en-il/details/200697691-0865/asic-logic-design-engineer-for-wireless-group?team=HRDWR",
+          "location": "Herzliya",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
+        },
+        {
+          "company": "apple",
+          "title": "Q - Machine Learning Data Researcher",
+          "url": "https://jobs.apple.com/en-il/details/200665429-0865/q-machine-learning-data-researcher?team=MLAI",
+          "location": "Herzliya",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: 5+ years of industry"
+        },
+        {
+          "company": "apple",
+          "title": "BT MAC System Engineer",
+          "url": "https://jobs.apple.com/en-il/details/200697045-1451/bt-mac-system-engineer?team=HRDWR",
+          "location": "Haifa",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: 5+ years of"
+        },
+        {
+          "company": "apple",
+          "title": "BT MAC System Engineer",
+          "url": "https://jobs.apple.com/en-il/details/200697045-0865/bt-mac-system-engineer?team=HRDWR",
+          "location": "Herzliya",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: 5+ years of"
+        },
+        {
+          "company": "apple",
+          "title": "PHY Firmware Design & Development Engineer",
+          "url": "https://jobs.apple.com/en-il/details/200696454-0881/phy-firmware-design-development-engineer?team=HRDWR",
+          "location": "Israel",
           "rejection_stage": "experience_gate",
           "reason": "Minimum YOE exceeds 2: 5+ years of experience"
-        },
-        {
-          "company": "AllCloud",
-          "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
-          "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all",
-          "location": "București, RO",
-          "rejection_stage": "location_gate",
-          "reason": "Explicit non-Israel location: București, RO"
-        },
-        {
-          "company": "AllCloud",
-          "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
-          "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all",
-          "location": "Romania",
-          "rejection_stage": "location_gate",
-          "reason": "Explicit non-Israel location: Romania"
-        },
-        {
-          "company": "AllCloud",
-          "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
-          "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all",
-          "location": "București, RO",
-          "rejection_stage": "location_gate",
-          "reason": "Explicit non-Israel location: București, RO"
-        },
-        {
-          "company": "AllCloud",
-          "title": "Forward Deployed Engineer Professional Services  ·  Full-time  ·  Intermediate",
-          "url": "https://allcloud.io/careers/co/romania/ED.57F/forward-deployed-engineer/all",
-          "location": "Romania",
-          "rejection_stage": "location_gate",
-          "reason": "Explicit non-Israel location: Romania"
         }
       ],
       "final_approved_count": 0
     },
-    "demoted_false_positives": [],
-    "conclusions": "ריצת הזחילה הנוכחית לא אישרה שום משרה (final_approved_count: 0), בעיקר עקב חסימות מיקום (99 דחיות) ודרישות ניסיון גבוהות (155 דחיות), לצד 63 כשלונות גישה (בפרט שגיאות 403 ו-429) ובעיות עיבוד ב-5 עמודי SPA שבהם לא נמצאו קישורים למשרות.",
-    "recommendations": [
-      "יש לשפר את מנגנון הטיפול באתרים מבוססי SPA (כגון Elbit ו-Sheba) על ידי הארכת זמני המתנה לטעינת JavaScript או שימוש בכלי רינדור מתקדמים יותר.",
-      "מומלץ להוסיף מנגנון התמודדות עם שגיאות 403 ו-429 (כגון רוטציה של כתובות IP/Proxies והוספת השהיות אקראיות בין בקשות) כדי להקטין את כמות הכשלונות בסקריאפינג.",
-      "יש לבחון מחדש את סינון המיקום הקשיח, שכן נמצאו משרות בישראל שנדחו עקב מיון מיקום שגוי או זיהוי חלקי של מדינות אחרות באותו ספק."
+    "demoted_false_positives": [
+      {
+        "company": "high lander",
+        "title": "Software Engineer",
+        "url": "https://www.highlander.io/software-engineer",
+        "location": "Tel-Aviv, Israel",
+        "experience": "Multi level opening from junior to senior engineers",
+        "text_snippet": "Software Engineer | High Lander\ntop of page\nBook a Demo >\nSoftware Engineer\nLocation: Tel-Aviv (full-time, hybrid)\nAbout High Lander\nHigh Lander provides drone fleet and uncrewed traffic management software solutions to clients around the world. Our platforms empower people to take full advantage of drone technology while providing authorities with the tools they need to maintain safety in the sky.\nWe Are Hiring\nWe are hiring a Software Engineer, All Levels.\nThis is a multi level opening - from junior engineers to senior engineers.\nThis role is ideal for someone who can reason about complex sy",
+        "reason": "The posting states it is a multi-level opening ranging from junior to senior engineers, and config.max_yoe is 2, requiring strict rejection of titles or openings indicating senior seniority.",
+        "failed_checks": [
+          "is_matching_yoe"
+        ]
+      },
+      {
+        "company": "intel",
+        "title": "CPU Physical Design Engineer",
+        "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Haifa/CPU-Physical-Design-Engineer_JR0289420",
+        "location": "Haifa, Israel",
+        "experience": "BSc or MSc in Electrical Engineering, no strict minimum years specified",
+        "text_snippet": "Job Details: Job Description: About the Team The group you will join is in charge of developing the Intel High Performance Processor (P-Core), a disruptive technology that enables a broad range of devices from entry PCs to high end servers. Our cores are among Intel's most strategic and sophisticated IPs, enabling products deployed at hyperscale and in hundreds of millions of systems worldwide. You will be part of a team, participating in the design of a future generation of high-performance Intel microprocessor. In this role you will: Focus on process and construction technology to build best",
+        "reason": "The role is CPU Physical Design Engineer in Electrical Engineering, which falls under hardware/silicon design rather than the configured software and algorithmic target roles.",
+        "failed_checks": [
+          "is_target_role"
+        ]
+      }
     ],
-    "second_judge": [],
+    "conclusions": "ריצת הזחילה סובלת מכשלים משמעותיים בדיוק סיווג המשרות ובעבודה מול אתרי SPA. מאחר שהוגדרה תקרת ניסיון של עד שנתיים, אושרו בטעות משרות פתוחות המכילות רמות בכירות (כמו משרת Software Engineer שכוללת משרות בכירות) וכן משרות חומרה/סיליקון שאינן תואמות את תפקידי היעד התוכנתיים. בנוסף, קיימות נפילות זחילה רבות באתרי SPA וחסמים גאוגרפיים.",
+    "recommendations": [
+      "יש להחמיר את הסינון האוטומטי עבור משרות המוגדרות כרב-שלביות (Multi-level) כאשר מוגדרת תקרת ניסיון נמוכה (max_yoe: 2), על מנת למנוע הכללת משרות בכירות בטעות.",
+      "יש לעדכן את רשימת מילות המפתח או את סיווג ה-AI כך שיוחרגו משרות חומרה והנדסת פיסיקה (כגון CPU Physical Design Engineer) שאינן נכללות ביעדי התוכנה והאלגוריתמים המוגדרים ב-target_roles.",
+      "יש לשפר את מנגנון הרינדור באתרי SPA (כגון Playwright) בעקבות כישלונות נצפים באיסוף קישורים מחברות כמו Elbit Systems ו-Ness.",
+      "מומלץ לבחון מחדש את שער מיקום המשרה (location_gate) כדי לוודא שלא נדחות משרות רלוונטיות בארץ עקב שגיאות פורמט במיקום המופיע בעמוד."
+    ],
+    "second_judge": [
+      {
+        "job_index": 1,
+        "is_single_specific_job": true,
+        "is_target_role": true,
+        "is_matching_yoe": false,
+        "is_matching_location": true,
+        "approved": false,
+        "reason": "The posting states it is a multi-level opening ranging from junior to senior engineers, and config.max_yoe is 2, requiring strict rejection of titles or openings indicating senior seniority."
+      },
+      {
+        "job_index": 2,
+        "is_single_specific_job": true,
+        "is_target_role": false,
+        "is_matching_yoe": true,
+        "is_matching_location": true,
+        "approved": false,
+        "reason": "The role is CPU Physical Design Engineer in Electrical Engineering, which falls under hardware/silicon design rather than the configured software and algorithmic target roles."
+      }
+    ],
     "audit_status": "completed"
   },
   "runs": [
-    {
-      "timestamp": "2026-12-06T18:25:12.747164+00:00",
-      "status": "completed",
-      "companies": {
-        "total": 358,
-        "successful_scrapes": 295,
-        "failed_scrapes": 63,
-        "scrape_methods": {
-          "ats_api": 21,
-          "html": 272,
-          "playwright": 2,
-          "unknown": 0
-        },
-        "failure_breakdown": {
-          "403": 24,
-          "Network exception: ConnectionError": 5,
-          "429": 11,
-          "LinkedIn": 6,
-          "Network exception: SSLError": 2,
-          "SPA": 5,
-          "HTTP error 247": 1,
-          "Timeout": 4,
-          "HTTP error 400": 1,
-          "HTTP error 520": 1,
-          "HTTP error 491": 1,
-          "HTTP error 502": 1,
-          "404": 1
-        },
-        "broken_404": [
-          {
-            "name": "Materialspace",
-            "url": "https://materialspace.io/careers"
-          }
-        ]
-      },
-      "filtering": {
-        "candidate_links_found": 540,
-        "unseen_candidates": 448,
-        "skipped_short_description": 0,
-        "rejected_excessive_min_yoe": 146,
-        "rejected_location_gate": 99,
-        "playwright_detail_fetch_cap_hits": 59
-      },
-      "location_rejected_sample": [
-        {
-          "company": "AllCloud",
-          "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
-          "page_location": "București, RO",
-          "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
-          "page_location": "Romania",
-          "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
-          "page_location": "București, RO",
-          "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "Forward Deployed Engineer Professional Services  ·  Full-time  ·  Intermediate",
-          "page_location": "Romania",
-          "url": "https://allcloud.io/careers/co/romania/ED.57F/forward-deployed-engineer/all"
-        },
-        {
-          "company": "EY ISRAEL",
-          "title": "Learn about AI-empowered career experiences at EY",
-          "page_location": "Select your locationLocal sites / Select your location",
-          "url": "https://www.ey.com/en_gl/careers/ai"
-        }
-      ],
-      "yoe_rejected_sample": [
-        {
-          "company": "AI21 Labs",
-          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-          "matched_phrase": "3+ years",
-          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
-        },
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "GenAI Security Researcher (UK)",
-          "matched_phrase": "3+ years of",
-          "url": "https://alice.io/positions/position-89_579"
-        },
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "Child Safety Researcher",
-          "matched_phrase": "Minimum 5 years of",
-          "url": "https://alice.io/positions/position-38_576"
-        },
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "AI Full-stack Engineer",
-          "matched_phrase": "5+ years",
-          "url": "https://alice.io/positions/position-fe_474"
-        },
-        {
-          "company": "AllCloud",
-          "title": "D&A - Generative AI Engineer Professional Services  ·  Full-time  ·  Intermediate",
-          "matched_phrase": "3+ years of experience",
-          "url": "https://allcloud.io/careers/co/israel/90.570/da-generative-ai-engineer/all"
-        }
-      ],
-      "spa_failures_sample": [
-        {
-          "company": "Elbit Systems Ltd",
-          "url": "https://elbitsystemscareer.com/jobs/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Haat",
-          "url": "https://careers.haat.delivery/open-positions",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Ness",
-          "url": "https://www.ness-tech.co.il/careers/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "SB0",
-          "url": "https://sb0.tech/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Sheba hospital",
-          "url": "https://www.sheba.co.il/89400",
-          "reason": "No job links found after rendering"
-        }
-      ],
-      "ai": {
-        "batches_sent": 26,
-        "http_429_count": 0,
-        "circuit_breaker_triggered": false,
-        "approved_jobs": [
-          {
-            "company": "abra",
-            "title": "AI & Automation Implementer – Student Position",
-            "url": "https://www.abra-it.com/en/career/professional-services/ai-automation-implementer-student-position/",
-            "location": "Central Israel",
-            "experience": "Student position, no prior professional experience required",
-            "text_snippet": "AI & Automation Implementer – Student Position\nOpen menu\nHebrew\nEnglish\nSearch\nContact Us\nEasily find what you were looking for from our variety of results\nData & AI Solutions\nDevelopment Solutions\nBI Solutions\nNo search results\nData & AI Solutions\nDevelopment Solutions\nBI Solutions\nChoose a language\nPM & System Analyst\nAI & Automation Implementer – Student Position\nCenter\nOn-site, Part-time\nDescription\nabra professional services is seeking\nmotivated students to join an AI and Automation implementation project\n, working directly with business teams to identify opportunities for process improve"
-          },
-          {
-            "company": "Sygnia",
-            "title": "MXDR Analyst",
-            "url": "https://www.sygnia.co/careers/co/israel/07.F44/soc-analyst/all",
-            "location": "Tel Aviv, Israel",
-            "experience": "At least one year of experience in a SOC/MDR or Managed EDR service.",
-            "text_snippet": "Description\nSygnia is the foremost global cyber readiness and response team, applying creative approaches and battle-tested solutions to help organizations beat attackers and stay secure. With a team of deep digital combat, leading-edge, purpose-built technology, and enterprise security specialists, it enables companies to proactively build cyber resilience and defeat attacks within their networks. Sygnia is a trusted advisor and service provider of technology and security teams, executives and boards of leading organizations worldwide. Sygnia supports clients at each stage of their security j"
-          },
-          {
-            "company": "upwind",
-            "title": "Research Analyst Tel Aviv  ·  Full-time  ·  Entry-level",
-            "url": "https://www.upwind.io/careers/co/tel-aviv/3A.47F/research-analyst/all",
-            "location": "Tel Aviv, Israel",
-            "experience": "Entry-level role for a technical and curious Research Analyst at the start of their career.",
-            "text_snippet": "Upwind is a next-generation Cloud Security Platform that leverages runtime context to identify and prioritize critical risks, providing precise insights for efficient cloud security management. Unlike traditional tools, Upwind uses runtime data proactively for risk prioritization and posture insights, ensuring teams focus on what truly matters. With industry-leading efficiency and eBPF-powered sensors, Upwind delivers comprehensive capabilities, including agentless cloud posture discovery, real-time threat protection, and integrated API security. From misconfigurations to malware defense, Upwi"
-          }
-        ],
-        "rejected_sample": [
-          {
-            "company": "AI21 Labs",
-            "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-            "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
-            "location": "Tel Aviv",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 3+ years"
-          },
-          {
-            "company": "Alice (Formerly ActiveFence)",
-            "title": "GenAI Security Researcher (UK)",
-            "url": "https://alice.io/positions/position-89_579",
-            "location": "Ramat Gan",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 3+ years of"
-          },
-          {
-            "company": "Alice (Formerly ActiveFence)",
-            "title": "Child Safety Researcher",
-            "url": "https://alice.io/positions/position-38_576",
-            "location": "Ramat Gan",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: Minimum 5 years of"
-          },
-          {
-            "company": "Alice (Formerly ActiveFence)",
-            "title": "AI Full-stack Engineer",
-            "url": "https://alice.io/positions/position-fe_474",
-            "location": "Ramat Gan",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years"
-          },
-          {
-            "company": "AllCloud",
-            "title": "D&A - Generative AI Engineer Professional Services  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/israel/90.570/da-generative-ai-engineer/all",
-            "location": "Ra'anana, Israel",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 3+ years of experience"
-          },
-          {
-            "company": "AllCloud",
-            "title": "G&A - IT Specialist IT/IS  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/israel/3B.47E/ga-it-specialist/all",
-            "location": "Ra'anana, Israel",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
-          },
-          {
-            "company": "AllCloud",
-            "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all",
-            "location": "București, RO",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: București, RO"
-          },
-          {
-            "company": "AllCloud",
-            "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all",
-            "location": "Romania",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: Romania"
-          },
-          {
-            "company": "AllCloud",
-            "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
-            "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all",
-            "location": "București, RO",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: București, RO"
-          },
-          {
-            "company": "AllCloud",
-            "title": "Forward Deployed Engineer Professional Services  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/romania/ED.57F/forward-deployed-engineer/all",
-            "location": "Romania",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: Romania"
-          }
-        ],
-        "final_approved_count": 1
-      },
-      "demoted_false_positives": [
-        {
-          "company": "Sygnia",
-          "title": "MXDR Analyst",
-          "url": "https://www.sygnia.co/careers/co/israel/07.F44/soc-analyst/all",
-          "location": "Tel Aviv, Israel",
-          "experience": "At least one year of experience in a SOC/MDR or Managed EDR service.",
-          "text_snippet": "Description\nSygnia is the foremost global cyber readiness and response team, applying creative approaches and battle-tested solutions to help organizations beat attackers and stay secure. With a team of deep digital combat, leading-edge, purpose-built technology, and enterprise security specialists, it enables companies to proactively build cyber resilience and defeat attacks within their networks. Sygnia is a trusted advisor and service provider of technology and security teams, executives and boards of leading organizations worldwide. Sygnia supports clients at each stage of their security j",
-          "reason": "MXDR Analyst is a security operations (SOC/cyber) role, which does not match target software/development/data roles and falls under excluded operations/support categories.",
-          "failed_checks": [
-            "is_target_role"
-          ]
-        },
-        {
-          "company": "upwind",
-          "title": "Research Analyst Tel Aviv  ·  Full-time  ·  Entry-level",
-          "url": "https://www.upwind.io/careers/co/tel-aviv/3A.47F/research-analyst/all",
-          "location": "Tel Aviv, Israel",
-          "experience": "Entry-level role for a technical and curious Research Analyst at the start of their career.",
-          "text_snippet": "Upwind is a next-generation Cloud Security Platform that leverages runtime context to identify and prioritize critical risks, providing precise insights for efficient cloud security management. Unlike traditional tools, Upwind uses runtime data proactively for risk prioritization and posture insights, ensuring teams focus on what truly matters. With industry-leading efficiency and eBPF-powered sensors, Upwind delivers comprehensive capabilities, including agentless cloud posture discovery, real-time threat protection, and integrated API security. From misconfigurations to malware defense, Upwi",
-          "reason": "Research Analyst is not among the target software development, engineering, or data science roles listed in config.",
-          "failed_checks": [
-            "is_target_role"
-          ]
-        }
-      ],
-      "conclusions": "ריצת הזחילה סובלת מפער משמעותי בדיוק סינון התפקידים (Role Filtering) בשלב ה-AI, כאשר משרות אבטחה ומידע (כגון SOC/MXDR ו-Research Analyst) אושרו למרות שאינן נכללות ברשימת תפקידי היעד או שייכות לתחומים מוחרגים. בנוסף, ישנו אחוז נכשל גבוה של סריקות אתרים (63 כישלונות מתוך 358 חברות), בעיקר בשל חסימות 403, 429 ובעיות עיבוד ב-SPA.",
-      "recommendations": [
-        "יש להדק את ההנחיות למודל ה-AI עבור סינון התפקידים (target_roles ו-excluded_roles) כדי למנוע אישור שגוי של משרות אנליסט אבטחה ומחקר שאינן פיתוח תוכנה או דאטה.",
-        "יש לטפל ב-63 כשלונות הגישה לחברות, בדגש על 24 שגיאות 403 ו-11 שגיאות 429, באמצעות הוספת מנגנוני Rate Limiting והתאמת User-Agents.",
-        "יש לשפר את מנגנון הרינדור לאתרים מבוססי SPA (כפי שנצפה בדוגמאות כמו Elbit ו-Sheba) שבהם לא נמצאו קישורי משרות לאחר הטעינה."
-      ],
-      "second_judge": [
-        {
-          "job_index": 1,
-          "is_single_specific_job": true,
-          "is_target_role": true,
-          "is_matching_yoe": true,
-          "is_matching_location": true,
-          "approved": true,
-          "reason": "Student position with no prior experience required, located in Central Israel, matching target roles (AI/ML)."
-        },
-        {
-          "job_index": 2,
-          "is_single_specific_job": true,
-          "is_target_role": false,
-          "is_matching_yoe": true,
-          "is_matching_location": true,
-          "approved": false,
-          "reason": "MXDR Analyst is a security operations (SOC/cyber) role, which does not match target software/development/data roles and falls under excluded operations/support categories."
-        },
-        {
-          "job_index": 3,
-          "is_single_specific_job": true,
-          "is_target_role": false,
-          "is_matching_yoe": true,
-          "is_matching_location": true,
-          "approved": false,
-          "reason": "Research Analyst is not among the target software development, engineering, or data science roles listed in config."
-        }
-      ],
-      "audit_status": "completed"
-    },
     {
       "timestamp": "2026-12-07T00:24:00.054668+00:00",
       "status": "completed",
@@ -1508,6 +1259,301 @@
         "יש לבחון מחדש את סינון המיקום הקשיח, שכן נמצאו משרות בישראל שנדחו עקב מיון מיקום שגוי או זיהוי חלקי של מדינות אחרות באותו ספק."
       ],
       "second_judge": [],
+      "audit_status": "completed"
+    },
+    {
+      "timestamp": "2026-12-07T18:27:43.927029+00:00",
+      "status": "completed",
+      "companies": {
+        "total": 358,
+        "successful_scrapes": 300,
+        "failed_scrapes": 58,
+        "scrape_methods": {
+          "ats_api": 24,
+          "html": 273,
+          "playwright": 3,
+          "unknown": 0
+        },
+        "failure_breakdown": {
+          "403": 23,
+          "Network exception: ConnectionError": 5,
+          "LinkedIn": 6,
+          "429": 7,
+          "SPA": 5,
+          "Network exception: SSLError": 2,
+          "HTTP error 247": 1,
+          "Timeout": 4,
+          "HTTP error 400": 1,
+          "HTTP error 520": 1,
+          "HTTP error 491": 1,
+          "HTTP error 502": 1,
+          "404": 1
+        },
+        "broken_404": [
+          {
+            "name": "Materialspace",
+            "url": "https://materialspace.io/careers"
+          }
+        ]
+      },
+      "filtering": {
+        "candidate_links_found": 556,
+        "unseen_candidates": 468,
+        "skipped_short_description": 0,
+        "rejected_excessive_min_yoe": 156,
+        "rejected_location_gate": 97,
+        "playwright_detail_fetch_cap_hits": 86
+      },
+      "location_rejected_sample": [
+        {
+          "company": "AllCloud",
+          "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
+          "page_location": "București, RO",
+          "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all"
+        },
+        {
+          "company": "AllCloud",
+          "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
+          "page_location": "Romania",
+          "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all"
+        },
+        {
+          "company": "AllCloud",
+          "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
+          "page_location": "București, RO",
+          "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all"
+        },
+        {
+          "company": "AllCloud",
+          "title": "Forward Deployed Engineer Professional Services  ·  Full-time  ·  Intermediate",
+          "page_location": "Romania",
+          "url": "https://allcloud.io/careers/co/romania/ED.57F/forward-deployed-engineer/all"
+        },
+        {
+          "company": "AllCloud",
+          "title": "Cloud Engineer Other",
+          "page_location": "Remote, US",
+          "url": "https://allcloud.io/careers/co/united-states/73.674/cloud-engineer/all"
+        }
+      ],
+      "yoe_rejected_sample": [
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "GenAI Security Researcher (UK)",
+          "matched_phrase": "3+ years of",
+          "url": "https://alice.io/positions/position-89_579"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "Child Safety Researcher",
+          "matched_phrase": "Minimum 5 years of",
+          "url": "https://alice.io/positions/position-38_576"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "AI Full-stack Engineer",
+          "matched_phrase": "5+ years",
+          "url": "https://alice.io/positions/position-fe_474"
+        },
+        {
+          "company": "AI21 Labs",
+          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+          "matched_phrase": "3+ years",
+          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
+        },
+        {
+          "company": "apple",
+          "title": "Firmware Bluetooth Engineer",
+          "matched_phrase": "5+ years of",
+          "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR"
+        }
+      ],
+      "spa_failures_sample": [
+        {
+          "company": "Elbit Systems Ltd",
+          "url": "https://elbitsystemscareer.com/jobs/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Haat",
+          "url": "https://careers.haat.delivery/open-positions",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Ness",
+          "url": "https://www.ness-tech.co.il/careers/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "SB0",
+          "url": "https://sb0.tech/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Sheba hospital",
+          "url": "https://www.sheba.co.il/89400",
+          "reason": "No job links found after rendering"
+        }
+      ],
+      "ai": {
+        "batches_sent": 27,
+        "http_429_count": 0,
+        "circuit_breaker_triggered": false,
+        "approved_jobs": [
+          {
+            "company": "high lander",
+            "title": "Software Engineer",
+            "url": "https://www.highlander.io/software-engineer",
+            "location": "Tel-Aviv, Israel",
+            "experience": "Multi level opening from junior to senior engineers",
+            "text_snippet": "Software Engineer | High Lander\ntop of page\nBook a Demo >\nSoftware Engineer\nLocation: Tel-Aviv (full-time, hybrid)\nAbout High Lander\nHigh Lander provides drone fleet and uncrewed traffic management software solutions to clients around the world. Our platforms empower people to take full advantage of drone technology while providing authorities with the tools they need to maintain safety in the sky.\nWe Are Hiring\nWe are hiring a Software Engineer, All Levels.\nThis is a multi level opening - from junior engineers to senior engineers.\nThis role is ideal for someone who can reason about complex sy"
+          },
+          {
+            "company": "intel",
+            "title": "CPU Physical Design Engineer",
+            "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Haifa/CPU-Physical-Design-Engineer_JR0289420",
+            "location": "Haifa, Israel",
+            "experience": "BSc or MSc in Electrical Engineering, no strict minimum years specified",
+            "text_snippet": "Job Details: Job Description: About the Team The group you will join is in charge of developing the Intel High Performance Processor (P-Core), a disruptive technology that enables a broad range of devices from entry PCs to high end servers. Our cores are among Intel's most strategic and sophisticated IPs, enabling products deployed at hyperscale and in hundreds of millions of systems worldwide. You will be part of a team, participating in the design of a future generation of high-performance Intel microprocessor. In this role you will: Focus on process and construction technology to build best"
+          }
+        ],
+        "rejected_sample": [
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "GenAI Security Researcher (UK)",
+            "url": "https://alice.io/positions/position-89_579",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years of"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "Child Safety Researcher",
+            "url": "https://alice.io/positions/position-38_576",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: Minimum 5 years of"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "AI Full-stack Engineer",
+            "url": "https://alice.io/positions/position-fe_474",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years"
+          },
+          {
+            "company": "AI21 Labs",
+            "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+            "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
+            "location": "Tel Aviv",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years"
+          },
+          {
+            "company": "apple",
+            "title": "Firmware Bluetooth Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR",
+            "location": "Haifa",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          },
+          {
+            "company": "apple",
+            "title": "ASIC Logic Design Engineer for Wireless Group",
+            "url": "https://jobs.apple.com/en-il/details/200697691-0865/asic-logic-design-engineer-for-wireless-group?team=HRDWR",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
+          },
+          {
+            "company": "apple",
+            "title": "Q - Machine Learning Data Researcher",
+            "url": "https://jobs.apple.com/en-il/details/200665429-0865/q-machine-learning-data-researcher?team=MLAI",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of industry"
+          },
+          {
+            "company": "apple",
+            "title": "BT MAC System Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697045-1451/bt-mac-system-engineer?team=HRDWR",
+            "location": "Haifa",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          },
+          {
+            "company": "apple",
+            "title": "BT MAC System Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697045-0865/bt-mac-system-engineer?team=HRDWR",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          },
+          {
+            "company": "apple",
+            "title": "PHY Firmware Design & Development Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200696454-0881/phy-firmware-design-development-engineer?team=HRDWR",
+            "location": "Israel",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
+          }
+        ],
+        "final_approved_count": 0
+      },
+      "demoted_false_positives": [
+        {
+          "company": "high lander",
+          "title": "Software Engineer",
+          "url": "https://www.highlander.io/software-engineer",
+          "location": "Tel-Aviv, Israel",
+          "experience": "Multi level opening from junior to senior engineers",
+          "text_snippet": "Software Engineer | High Lander\ntop of page\nBook a Demo >\nSoftware Engineer\nLocation: Tel-Aviv (full-time, hybrid)\nAbout High Lander\nHigh Lander provides drone fleet and uncrewed traffic management software solutions to clients around the world. Our platforms empower people to take full advantage of drone technology while providing authorities with the tools they need to maintain safety in the sky.\nWe Are Hiring\nWe are hiring a Software Engineer, All Levels.\nThis is a multi level opening - from junior engineers to senior engineers.\nThis role is ideal for someone who can reason about complex sy",
+          "reason": "The posting states it is a multi-level opening ranging from junior to senior engineers, and config.max_yoe is 2, requiring strict rejection of titles or openings indicating senior seniority.",
+          "failed_checks": [
+            "is_matching_yoe"
+          ]
+        },
+        {
+          "company": "intel",
+          "title": "CPU Physical Design Engineer",
+          "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Haifa/CPU-Physical-Design-Engineer_JR0289420",
+          "location": "Haifa, Israel",
+          "experience": "BSc or MSc in Electrical Engineering, no strict minimum years specified",
+          "text_snippet": "Job Details: Job Description: About the Team The group you will join is in charge of developing the Intel High Performance Processor (P-Core), a disruptive technology that enables a broad range of devices from entry PCs to high end servers. Our cores are among Intel's most strategic and sophisticated IPs, enabling products deployed at hyperscale and in hundreds of millions of systems worldwide. You will be part of a team, participating in the design of a future generation of high-performance Intel microprocessor. In this role you will: Focus on process and construction technology to build best",
+          "reason": "The role is CPU Physical Design Engineer in Electrical Engineering, which falls under hardware/silicon design rather than the configured software and algorithmic target roles.",
+          "failed_checks": [
+            "is_target_role"
+          ]
+        }
+      ],
+      "conclusions": "ריצת הזחילה סובלת מכשלים משמעותיים בדיוק סיווג המשרות ובעבודה מול אתרי SPA. מאחר שהוגדרה תקרת ניסיון של עד שנתיים, אושרו בטעות משרות פתוחות המכילות רמות בכירות (כמו משרת Software Engineer שכוללת משרות בכירות) וכן משרות חומרה/סיליקון שאינן תואמות את תפקידי היעד התוכנתיים. בנוסף, קיימות נפילות זחילה רבות באתרי SPA וחסמים גאוגרפיים.",
+      "recommendations": [
+        "יש להחמיר את הסינון האוטומטי עבור משרות המוגדרות כרב-שלביות (Multi-level) כאשר מוגדרת תקרת ניסיון נמוכה (max_yoe: 2), על מנת למנוע הכללת משרות בכירות בטעות.",
+        "יש לעדכן את רשימת מילות המפתח או את סיווג ה-AI כך שיוחרגו משרות חומרה והנדסת פיסיקה (כגון CPU Physical Design Engineer) שאינן נכללות ביעדי התוכנה והאלגוריתמים המוגדרים ב-target_roles.",
+        "יש לשפר את מנגנון הרינדור באתרי SPA (כגון Playwright) בעקבות כישלונות נצפים באיסוף קישורים מחברות כמו Elbit Systems ו-Ness.",
+        "מומלץ לבחון מחדש את שער מיקום המשרה (location_gate) כדי לוודא שלא נדחות משרות רלוונטיות בארץ עקב שגיאות פורמט במיקום המופיע בעמוד."
+      ],
+      "second_judge": [
+        {
+          "job_index": 1,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": false,
+          "is_matching_location": true,
+          "approved": false,
+          "reason": "The posting states it is a multi-level opening ranging from junior to senior engineers, and config.max_yoe is 2, requiring strict rejection of titles or openings indicating senior seniority."
+        },
+        {
+          "job_index": 2,
+          "is_single_specific_job": true,
+          "is_target_role": false,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": false,
+          "reason": "The role is CPU Physical Design Engineer in Electrical Engineering, which falls under hardware/silicon design rather than the configured software and algorithmic target roles."
+        }
+      ],
       "audit_status": "completed"
     }
   ]
