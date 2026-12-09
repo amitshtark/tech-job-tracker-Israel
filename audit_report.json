@@ -1,31 +1,29 @@
 {
   "last_run": {
-    "timestamp": "2026-12-08T18:31:10.643292+00:00",
+    "timestamp": "2026-12-09T04:07:49.301128+00:00",
     "status": "completed",
     "companies": {
       "total": 358,
-      "successful_scrapes": 299,
-      "failed_scrapes": 59,
+      "successful_scrapes": 296,
+      "failed_scrapes": 62,
       "scrape_methods": {
-        "ats_api": 24,
-        "html": 273,
-        "playwright": 2,
+        "ats_api": 21,
+        "html": 272,
+        "playwright": 3,
         "unknown": 0
       },
       "failure_breakdown": {
         "403": 23,
         "Network exception: ConnectionError": 5,
+        "SPA": 6,
         "LinkedIn": 6,
-        "429": 7,
+        "429": 10,
         "Network exception: SSLError": 2,
-        "SPA": 4,
         "HTTP error 247": 1,
         "Timeout": 4,
         "HTTP error 400": 1,
         "HTTP error 520": 1,
-        "HTTP error 500": 1,
         "HTTP error 491": 1,
-        "Network exception: ChunkedEncodingError": 1,
         "HTTP error 502": 1,
         "404": 1
       },
@@ -37,12 +35,12 @@
       ]
     },
     "filtering": {
-      "candidate_links_found": 544,
-      "unseen_candidates": 456,
+      "candidate_links_found": 545,
+      "unseen_candidates": 459,
       "skipped_short_description": 0,
-      "rejected_excessive_min_yoe": 127,
-      "rejected_location_gate": 104,
-      "playwright_detail_fetch_cap_hits": 85
+      "rejected_excessive_min_yoe": 143,
+      "rejected_location_gate": 103,
+      "playwright_detail_fetch_cap_hits": 75
     },
     "location_rejected_sample": [
       {
@@ -78,6 +76,12 @@
     ],
     "yoe_rejected_sample": [
       {
+        "company": "AI21 Labs",
+        "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+        "matched_phrase": "3+ years",
+        "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
+      },
+      {
         "company": "Alice (Formerly ActiveFence)",
         "title": "GenAI Security Researcher (UK)",
         "matched_phrase": "3+ years of",
@@ -96,12 +100,6 @@
         "url": "https://alice.io/positions/position-fe_474"
       },
       {
-        "company": "AI21 Labs",
-        "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-        "matched_phrase": "3+ years",
-        "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
-      },
-      {
         "company": "AllCloud",
         "title": "D&A - Generative AI Engineer Professional Services  ·  Full-time  ·  Intermediate",
         "matched_phrase": "3+ years of experience",
@@ -110,13 +108,18 @@
     ],
     "spa_failures_sample": [
       {
-        "company": "Haat",
-        "url": "https://careers.haat.delivery/open-positions",
+        "company": "Amazon",
+        "url": "https://www.amazon.jobs/en/search?base_query=&loc_query=Israel&country=ISR",
         "reason": "No job links found after rendering"
       },
       {
         "company": "Elbit Systems Ltd",
         "url": "https://elbitsystemscareer.com/jobs/",
+        "reason": "No job links found after rendering"
+      },
+      {
+        "company": "Haat",
+        "url": "https://careers.haat.delivery/open-positions",
         "reason": "No job links found after rendering"
       },
       {
@@ -131,28 +134,28 @@
       }
     ],
     "ai": {
-      "batches_sent": 29,
+      "batches_sent": 27,
       "http_429_count": 0,
       "circuit_breaker_triggered": false,
       "approved_jobs": [
         {
-          "company": "Marvell Israel",
-          "title": "Signal Integrity Intern",
-          "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Yokneam/Signal-Integrity-Intern_2604465",
-          "location": "Yokneam, Israel",
-          "experience": "Student position requiring third year + student towards BSc in Electrical Engineering or Physics",
-          "text_snippet": "About Marvell\nMarvell’s semiconductor solutions are the essential building blocks of the data infrastructure that connects our world. Across enterprise, cloud and AI, and carrier architectures, our innovative technology is enabling new possibilities.\nAt Marvell, you can affect the arc of individual lives, lift the trajectory of entire industries, and fuel the transformative potential of tomorrow. For those looking to make their mark on purposeful and enduring innovation, above and beyond fleeting trends, Marvell is a place to thrive, learn, and lead.\nYour Team, Your Impact\nThe Signal Integrity"
-        },
-        {
-          "company": "Marvell Israel",
-          "title": "Physical Design Intern",
-          "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Yokneam/Physical-Design-Intern_2604557",
-          "location": "Yokneam, Israel",
-          "experience": "Intern position for 2027 Calendar Year",
-          "text_snippet": "About Marvell\nMarvell’s semiconductor solutions are the essential building blocks of the data infrastructure that connects our world. Across enterprise, cloud and AI, and carrier architectures, our innovative technology is enabling new possibilities.\nAt Marvell, you can affect the arc of individual lives, lift the trajectory of entire industries, and fuel the transformative potential of tomorrow. For those looking to make their mark on purposeful and enduring innovation, above and beyond fleeting trends, Marvell is a place to thrive, learn, and lead.\nYour Team, Your Impact\n[Manager to Provide]"
+          "company": "Mobileye",
+          "title": "Take part in the design, development, deployment, and maintenance of Mobileye's main cloud systems and GenAI Cloud Infrastructure",
+          "url": "https://jobs.eu.lever.co/mobileye/81fb47f0-20eb-4195-be9d-c311dad5ddfa/apply",
+          "location": "Jerusalem",
+          "experience": "No minimum YOE specified for this technical developer role",
+          "text_snippet": "Mobileye - Cloud Full Stack Developer\nDismiss\nPrivacy Notice\nThis website uses cookies to improve your web experience. By using the site, you agree to the use of cookies.\nCookie Policy\nDismiss\nCloud Full Stack Developer\nJerusalem, Israel\nR&D – Cloud /\nOn-site\nSubmit your application\nLinkedIn profile\nLoading...\nApply with LinkedIn\nProfile added\nAuthorize sharing of selected\nLinkedIn profile details to\nauto-complete this form.\nLearn more\nResume/CV\nATTACH RESUME/CV\nCouldn't auto-read resume.\nAnalyzing resume...\nSuccess!\nFile exceeds the maximum upload size of\n100MB\n. Please try a smaller size.\nFu"
         }
       ],
       "rejected_sample": [
+        {
+          "company": "AI21 Labs",
+          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
+          "location": "Tel Aviv",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: 3+ years"
+        },
         {
           "company": "Alice (Formerly ActiveFence)",
           "title": "GenAI Security Researcher (UK)",
@@ -176,14 +179,6 @@
           "location": "Ramat Gan",
           "rejection_stage": "experience_gate",
           "reason": "Minimum YOE exceeds 2: 5+ years"
-        },
-        {
-          "company": "AI21 Labs",
-          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
-          "location": "Tel Aviv",
-          "rejection_stage": "experience_gate",
-          "reason": "Minimum YOE exceeds 2: 3+ years"
         },
         {
           "company": "AllCloud",
@@ -234,15 +229,14 @@
           "reason": "Explicit non-Israel location: Romania"
         }
       ],
-      "final_approved_count": 2
+      "final_approved_count": 1
     },
     "demoted_false_positives": [],
-    "conclusions": "ריצת הזחילה הפעילה בהצלחה 299 סריקות מתוך 358 חברות, אך סבלה מ-59 כישלונות (בעיקר שגיאות 403, 429 ובעיות חיבור) וכן מבעיות עיבוד ב-4 אתרי SPA שבהם לא נמצאו קישורים למשרות. בנוסף, מנגנון סינון המיקום ודרישות הניסיון פסלו מספר משרות בישראל עקב תיוג שגוי או דרישות מעל לטווח שהוגדר. נמצאו רק 2 משרות מאושרות בסוף התהליך, דבר המצביע על צוואר בקבוק משמעותי באיתור משרות ג'וניור/סטודנטים תואמות.",
+    "conclusions": "ריצת הזחילה הצליחה לחלץ משרה אחת בלבד שעברה את כל המסננים, תוך התמודדות עם שיעור כישלונות משמעותי בסקראפינג (62 מתוך 358 חברות נכשלו, מתוכן 23 שגיאות 403 ו-6 תקלות SPA). כמו כן, קיימת בעיה באינדוקס כותרות המשרות המאושרות, שכן הכותרת שנשמרה היא תיאור ארוך במקום שם המשרה המדויק.",
     "recommendations": [
-      "יש לשפר את הטיפול באתרים המבוססים על SPA (כגון Elbit ו-Ness) באמצעות הפעלת Playwright באופן גורף או התאמת מנגנון החילוץ, שכן דווחו 4 כשלונות מסוג 'No job links found after rendering'.",
-      "מומלץ להוסיף מנגנון טיפול חכם בשגיאות HTTP 403 ו-429 (שגרמו לחלק ניכר מ-59 כישלונות הסריקה), הכולל השהיות אקראיות (Rate Limiting) והחלפת User-Agents.",
-      "יש לבצע בקרת איכות על מסנני ה-YOE והמיקום, מאחר שנצפו דחיות של משרות רלוונטיות או קשיי זיהוי מיקום שפגעו בכמות המשרות הסופית שמאושרות למרות פוטנציאל ההתאמה שלהן.",
-      "כדאי להגדיל את מכסת פלטפורמות ה-Playwright (דווחו 85 פגיעות בתקרת ה-fetch) כדי למנוע החמצת משרות באתרים דינמיים."
+      "יש לשפר את מנגנוני ה-SPA והטיפול בשגיאות 403 (כגון שימוש ברוטציה מתקדמת של פרוקסי וסוכני משתמש) כדי להקטין את 62 כישלונות הסקראפינג שנצפו.",
+      "יש לתקן את חילוץ שמות המשרות כך ששדה ה-title ישקף את שם המשרה המדויק (למשל 'Cloud Full Stack Developer') ולא פסקאות טקסט מתוך עמוד הגשת המועמדות.",
+      "מומלץ להרחיב את יכולות הניתוח של משרות ללא דרישת ניסיון מינימלי מפורשת, כדי לוודא שאינן נדחות בטעות במסנן שנות הניסיון."
     ],
     "second_judge": [
       {
@@ -252,254 +246,12 @@
         "is_matching_yoe": true,
         "is_matching_location": true,
         "approved": true,
-        "reason": "Student position in Electrical Engineering matching 0-2 YOE and located in Yokneam, Israel."
-      },
-      {
-        "job_index": 2,
-        "is_single_specific_job": true,
-        "is_target_role": true,
-        "is_matching_yoe": true,
-        "is_matching_location": true,
-        "approved": true,
-        "reason": "Intern position matching 0-2 YOE and located in Yokneam, Israel."
+        "reason": "The job is a specific Cloud Full Stack Developer position at Mobileye located in Jerusalem, Israel, matching the target roles, meeting the 0-2 YOE requirement as no minimum experience is specified for this entry/non-senior technical role, and located in Israel."
       }
     ],
     "audit_status": "completed"
   },
   "runs": [
-    {
-      "timestamp": "2026-12-07T14:42:32.252856+00:00",
-      "status": "completed",
-      "companies": {
-        "total": 358,
-        "successful_scrapes": 295,
-        "failed_scrapes": 63,
-        "scrape_methods": {
-          "ats_api": 21,
-          "html": 272,
-          "playwright": 2,
-          "unknown": 0
-        },
-        "failure_breakdown": {
-          "403": 23,
-          "Network exception: ConnectionError": 5,
-          "LinkedIn": 6,
-          "429": 11,
-          "SPA": 5,
-          "Network exception: SSLError": 2,
-          "HTTP error 247": 1,
-          "Timeout": 5,
-          "HTTP error 400": 1,
-          "HTTP error 520": 1,
-          "HTTP error 491": 1,
-          "HTTP error 502": 1,
-          "404": 1
-        },
-        "broken_404": [
-          {
-            "name": "Materialspace",
-            "url": "https://materialspace.io/careers"
-          }
-        ]
-      },
-      "filtering": {
-        "candidate_links_found": 534,
-        "unseen_candidates": 445,
-        "skipped_short_description": 0,
-        "rejected_excessive_min_yoe": 155,
-        "rejected_location_gate": 99,
-        "playwright_detail_fetch_cap_hits": 46
-      },
-      "location_rejected_sample": [
-        {
-          "company": "AllCloud",
-          "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
-          "page_location": "București, RO",
-          "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
-          "page_location": "Romania",
-          "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
-          "page_location": "București, RO",
-          "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "Forward Deployed Engineer Professional Services  ·  Full-time  ·  Intermediate",
-          "page_location": "Romania",
-          "url": "https://allcloud.io/careers/co/romania/ED.57F/forward-deployed-engineer/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "Cloud Engineer Other",
-          "page_location": "Remote, US",
-          "url": "https://allcloud.io/careers/co/united-states/73.674/cloud-engineer/all"
-        }
-      ],
-      "yoe_rejected_sample": [
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "GenAI Security Researcher (UK)",
-          "matched_phrase": "3+ years of",
-          "url": "https://alice.io/positions/position-89_579"
-        },
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "Child Safety Researcher",
-          "matched_phrase": "Minimum 5 years of",
-          "url": "https://alice.io/positions/position-38_576"
-        },
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "AI Full-stack Engineer",
-          "matched_phrase": "5+ years",
-          "url": "https://alice.io/positions/position-fe_474"
-        },
-        {
-          "company": "AI21 Labs",
-          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-          "matched_phrase": "3+ years",
-          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
-        },
-        {
-          "company": "AllCloud",
-          "title": "D&A - Generative AI Engineer Professional Services  ·  Full-time  ·  Intermediate",
-          "matched_phrase": "3+ years of experience",
-          "url": "https://allcloud.io/careers/co/israel/90.570/da-generative-ai-engineer/all"
-        }
-      ],
-      "spa_failures_sample": [
-        {
-          "company": "Elbit Systems Ltd",
-          "url": "https://elbitsystemscareer.com/jobs/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Haat",
-          "url": "https://careers.haat.delivery/open-positions",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Ness",
-          "url": "https://www.ness-tech.co.il/careers/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "SB0",
-          "url": "https://sb0.tech/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Sheba hospital",
-          "url": "https://www.sheba.co.il/89400",
-          "reason": "No job links found after rendering"
-        }
-      ],
-      "ai": {
-        "batches_sent": 24,
-        "http_429_count": 0,
-        "circuit_breaker_triggered": false,
-        "approved_jobs": [],
-        "rejected_sample": [
-          {
-            "company": "Alice (Formerly ActiveFence)",
-            "title": "GenAI Security Researcher (UK)",
-            "url": "https://alice.io/positions/position-89_579",
-            "location": "Ramat Gan",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 3+ years of"
-          },
-          {
-            "company": "Alice (Formerly ActiveFence)",
-            "title": "Child Safety Researcher",
-            "url": "https://alice.io/positions/position-38_576",
-            "location": "Ramat Gan",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: Minimum 5 years of"
-          },
-          {
-            "company": "Alice (Formerly ActiveFence)",
-            "title": "AI Full-stack Engineer",
-            "url": "https://alice.io/positions/position-fe_474",
-            "location": "Ramat Gan",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years"
-          },
-          {
-            "company": "AI21 Labs",
-            "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-            "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
-            "location": "Tel Aviv",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 3+ years"
-          },
-          {
-            "company": "AllCloud",
-            "title": "D&A - Generative AI Engineer Professional Services  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/israel/90.570/da-generative-ai-engineer/all",
-            "location": "Ra'anana, Israel",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 3+ years of experience"
-          },
-          {
-            "company": "AllCloud",
-            "title": "G&A - IT Specialist IT/IS  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/israel/3B.47E/ga-it-specialist/all",
-            "location": "Ra'anana, Israel",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
-          },
-          {
-            "company": "AllCloud",
-            "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all",
-            "location": "București, RO",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: București, RO"
-          },
-          {
-            "company": "AllCloud",
-            "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all",
-            "location": "Romania",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: Romania"
-          },
-          {
-            "company": "AllCloud",
-            "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
-            "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all",
-            "location": "București, RO",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: București, RO"
-          },
-          {
-            "company": "AllCloud",
-            "title": "Forward Deployed Engineer Professional Services  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/romania/ED.57F/forward-deployed-engineer/all",
-            "location": "Romania",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: Romania"
-          }
-        ],
-        "final_approved_count": 0
-      },
-      "demoted_false_positives": [],
-      "conclusions": "ריצת הזחילה הנוכחית לא אישרה שום משרה (final_approved_count: 0), בעיקר עקב חסימות מיקום (99 דחיות) ודרישות ניסיון גבוהות (155 דחיות), לצד 63 כשלונות גישה (בפרט שגיאות 403 ו-429) ובעיות עיבוד ב-5 עמודי SPA שבהם לא נמצאו קישורים למשרות.",
-      "recommendations": [
-        "יש לשפר את מנגנון הטיפול באתרים מבוססי SPA (כגון Elbit ו-Sheba) על ידי הארכת זמני המתנה לטעינת JavaScript או שימוש בכלי רינדור מתקדמים יותר.",
-        "מומלץ להוסיף מנגנון התמודדות עם שגיאות 403 ו-429 (כגון רוטציה של כתובות IP/Proxies והוספת השהיות אקראיות בין בקשות) כדי להקטין את כמות הכשלונות בסקריאפינג.",
-        "יש לבחון מחדש את סינון המיקום הקשיח, שכן נמצאו משרות בישראל שנדחו עקב מיון מיקום שגוי או זיהוי חלקי של מדינות אחרות באותו ספק."
-      ],
-      "second_judge": [],
-      "audit_status": "completed"
-    },
     {
       "timestamp": "2026-12-07T18:27:43.927029+00:00",
       "status": "completed",
@@ -1608,6 +1360,258 @@
           "is_matching_location": true,
           "approved": true,
           "reason": "Intern position matching 0-2 YOE and located in Yokneam, Israel."
+        }
+      ],
+      "audit_status": "completed"
+    },
+    {
+      "timestamp": "2026-12-09T04:07:49.301128+00:00",
+      "status": "completed",
+      "companies": {
+        "total": 358,
+        "successful_scrapes": 296,
+        "failed_scrapes": 62,
+        "scrape_methods": {
+          "ats_api": 21,
+          "html": 272,
+          "playwright": 3,
+          "unknown": 0
+        },
+        "failure_breakdown": {
+          "403": 23,
+          "Network exception: ConnectionError": 5,
+          "SPA": 6,
+          "LinkedIn": 6,
+          "429": 10,
+          "Network exception: SSLError": 2,
+          "HTTP error 247": 1,
+          "Timeout": 4,
+          "HTTP error 400": 1,
+          "HTTP error 520": 1,
+          "HTTP error 491": 1,
+          "HTTP error 502": 1,
+          "404": 1
+        },
+        "broken_404": [
+          {
+            "name": "Materialspace",
+            "url": "https://materialspace.io/careers"
+          }
+        ]
+      },
+      "filtering": {
+        "candidate_links_found": 545,
+        "unseen_candidates": 459,
+        "skipped_short_description": 0,
+        "rejected_excessive_min_yoe": 143,
+        "rejected_location_gate": 103,
+        "playwright_detail_fetch_cap_hits": 75
+      },
+      "location_rejected_sample": [
+        {
+          "company": "AllCloud",
+          "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
+          "page_location": "București, RO",
+          "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all"
+        },
+        {
+          "company": "AllCloud",
+          "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
+          "page_location": "Romania",
+          "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all"
+        },
+        {
+          "company": "AllCloud",
+          "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
+          "page_location": "București, RO",
+          "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all"
+        },
+        {
+          "company": "AllCloud",
+          "title": "Forward Deployed Engineer Professional Services  ·  Full-time  ·  Intermediate",
+          "page_location": "Romania",
+          "url": "https://allcloud.io/careers/co/romania/ED.57F/forward-deployed-engineer/all"
+        },
+        {
+          "company": "AllCloud",
+          "title": "Cloud Engineer Other",
+          "page_location": "Remote, US",
+          "url": "https://allcloud.io/careers/co/united-states/73.674/cloud-engineer/all"
+        }
+      ],
+      "yoe_rejected_sample": [
+        {
+          "company": "AI21 Labs",
+          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+          "matched_phrase": "3+ years",
+          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "GenAI Security Researcher (UK)",
+          "matched_phrase": "3+ years of",
+          "url": "https://alice.io/positions/position-89_579"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "AI Child Safety Researcher",
+          "matched_phrase": "Minimum 5 years of",
+          "url": "https://alice.io/positions/position-38_576"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "AI Full-stack Engineer",
+          "matched_phrase": "5+ years",
+          "url": "https://alice.io/positions/position-fe_474"
+        },
+        {
+          "company": "AllCloud",
+          "title": "D&A - Generative AI Engineer Professional Services  ·  Full-time  ·  Intermediate",
+          "matched_phrase": "3+ years of experience",
+          "url": "https://allcloud.io/careers/co/israel/90.570/da-generative-ai-engineer/all"
+        }
+      ],
+      "spa_failures_sample": [
+        {
+          "company": "Amazon",
+          "url": "https://www.amazon.jobs/en/search?base_query=&loc_query=Israel&country=ISR",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Elbit Systems Ltd",
+          "url": "https://elbitsystemscareer.com/jobs/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Haat",
+          "url": "https://careers.haat.delivery/open-positions",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Ness",
+          "url": "https://www.ness-tech.co.il/careers/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "SB0",
+          "url": "https://sb0.tech/",
+          "reason": "No job links found after rendering"
+        }
+      ],
+      "ai": {
+        "batches_sent": 27,
+        "http_429_count": 0,
+        "circuit_breaker_triggered": false,
+        "approved_jobs": [
+          {
+            "company": "Mobileye",
+            "title": "Take part in the design, development, deployment, and maintenance of Mobileye's main cloud systems and GenAI Cloud Infrastructure",
+            "url": "https://jobs.eu.lever.co/mobileye/81fb47f0-20eb-4195-be9d-c311dad5ddfa/apply",
+            "location": "Jerusalem",
+            "experience": "No minimum YOE specified for this technical developer role",
+            "text_snippet": "Mobileye - Cloud Full Stack Developer\nDismiss\nPrivacy Notice\nThis website uses cookies to improve your web experience. By using the site, you agree to the use of cookies.\nCookie Policy\nDismiss\nCloud Full Stack Developer\nJerusalem, Israel\nR&D – Cloud /\nOn-site\nSubmit your application\nLinkedIn profile\nLoading...\nApply with LinkedIn\nProfile added\nAuthorize sharing of selected\nLinkedIn profile details to\nauto-complete this form.\nLearn more\nResume/CV\nATTACH RESUME/CV\nCouldn't auto-read resume.\nAnalyzing resume...\nSuccess!\nFile exceeds the maximum upload size of\n100MB\n. Please try a smaller size.\nFu"
+          }
+        ],
+        "rejected_sample": [
+          {
+            "company": "AI21 Labs",
+            "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+            "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
+            "location": "Tel Aviv",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "GenAI Security Researcher (UK)",
+            "url": "https://alice.io/positions/position-89_579",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years of"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "AI Child Safety Researcher",
+            "url": "https://alice.io/positions/position-38_576",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: Minimum 5 years of"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "AI Full-stack Engineer",
+            "url": "https://alice.io/positions/position-fe_474",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years"
+          },
+          {
+            "company": "AllCloud",
+            "title": "D&A - Generative AI Engineer Professional Services  ·  Full-time  ·  Intermediate",
+            "url": "https://allcloud.io/careers/co/israel/90.570/da-generative-ai-engineer/all",
+            "location": "Ra'anana, Israel",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years of experience"
+          },
+          {
+            "company": "AllCloud",
+            "title": "G&A - IT Specialist IT/IS  ·  Full-time  ·  Intermediate",
+            "url": "https://allcloud.io/careers/co/israel/3B.47E/ga-it-specialist/all",
+            "location": "Ra'anana, Israel",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
+          },
+          {
+            "company": "AllCloud",
+            "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
+            "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all",
+            "location": "București, RO",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: București, RO"
+          },
+          {
+            "company": "AllCloud",
+            "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
+            "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all",
+            "location": "Romania",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: Romania"
+          },
+          {
+            "company": "AllCloud",
+            "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
+            "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all",
+            "location": "București, RO",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: București, RO"
+          },
+          {
+            "company": "AllCloud",
+            "title": "Forward Deployed Engineer Professional Services  ·  Full-time  ·  Intermediate",
+            "url": "https://allcloud.io/careers/co/romania/ED.57F/forward-deployed-engineer/all",
+            "location": "Romania",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: Romania"
+          }
+        ],
+        "final_approved_count": 1
+      },
+      "demoted_false_positives": [],
+      "conclusions": "ריצת הזחילה הצליחה לחלץ משרה אחת בלבד שעברה את כל המסננים, תוך התמודדות עם שיעור כישלונות משמעותי בסקראפינג (62 מתוך 358 חברות נכשלו, מתוכן 23 שגיאות 403 ו-6 תקלות SPA). כמו כן, קיימת בעיה באינדוקס כותרות המשרות המאושרות, שכן הכותרת שנשמרה היא תיאור ארוך במקום שם המשרה המדויק.",
+      "recommendations": [
+        "יש לשפר את מנגנוני ה-SPA והטיפול בשגיאות 403 (כגון שימוש ברוטציה מתקדמת של פרוקסי וסוכני משתמש) כדי להקטין את 62 כישלונות הסקראפינג שנצפו.",
+        "יש לתקן את חילוץ שמות המשרות כך ששדה ה-title ישקף את שם המשרה המדויק (למשל 'Cloud Full Stack Developer') ולא פסקאות טקסט מתוך עמוד הגשת המועמדות.",
+        "מומלץ להרחיב את יכולות הניתוח של משרות ללא דרישת ניסיון מינימלי מפורשת, כדי לוודא שאינן נדחות בטעות במסנן שנות הניסיון."
+      ],
+      "second_judge": [
+        {
+          "job_index": 1,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "The job is a specific Cloud Full Stack Developer position at Mobileye located in Jerusalem, Israel, matching the target roles, meeting the 0-2 YOE requirement as no minimum experience is specified for this entry/non-senior technical role, and located in Israel."
         }
       ],
       "audit_status": "completed"
