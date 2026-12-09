@@ -1,30 +1,29 @@
 {
   "last_run": {
-    "timestamp": "2026-12-09T14:42:02.603218+00:00",
+    "timestamp": "2026-12-09T18:27:54.834664+00:00",
     "status": "completed",
     "companies": {
       "total": 358,
-      "successful_scrapes": 298,
-      "failed_scrapes": 60,
+      "successful_scrapes": 295,
+      "failed_scrapes": 63,
       "scrape_methods": {
         "ats_api": 22,
-        "html": 270,
-        "playwright": 6,
+        "html": 272,
+        "playwright": 1,
         "unknown": 0
       },
       "failure_breakdown": {
-        "403": 24,
+        "403": 23,
         "Network exception: ConnectionError": 5,
-        "SPA": 6,
-        "429": 5,
+        "SPA": 7,
         "LinkedIn": 6,
+        "429": 10,
         "Network exception: SSLError": 2,
         "HTTP error 247": 1,
         "Timeout": 4,
         "HTTP error 400": 1,
         "HTTP error 520": 1,
         "HTTP error 491": 1,
-        "HTTP error 500": 2,
         "HTTP error 502": 1,
         "404": 1
       },
@@ -36,12 +35,12 @@
       ]
     },
     "filtering": {
-      "candidate_links_found": 563,
-      "unseen_candidates": 474,
+      "candidate_links_found": 542,
+      "unseen_candidates": 457,
       "skipped_short_description": 0,
-      "rejected_excessive_min_yoe": 149,
-      "rejected_location_gate": 104,
-      "playwright_detail_fetch_cap_hits": 84
+      "rejected_excessive_min_yoe": 152,
+      "rejected_location_gate": 102,
+      "playwright_detail_fetch_cap_hits": 62
     },
     "location_rejected_sample": [
       {
@@ -58,6 +57,12 @@
       },
       {
         "company": "AllCloud",
+        "title": "CloudOps Engineer Other  ·  Full-time  ·  Intermediate",
+        "page_location": "București, RO",
+        "url": "https://allcloud.io/careers/co/romania/0A.57B/cloudops-engineer/all"
+      },
+      {
+        "company": "AllCloud",
         "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
         "page_location": "București, RO",
         "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all"
@@ -67,15 +72,15 @@
         "title": "Forward Deployed Engineer Professional Services  ·  Full-time  ·  Intermediate",
         "page_location": "Romania",
         "url": "https://allcloud.io/careers/co/romania/ED.57F/forward-deployed-engineer/all"
-      },
-      {
-        "company": "AllCloud",
-        "title": "Cloud Engineer Other",
-        "page_location": "Remote, US",
-        "url": "https://allcloud.io/careers/co/united-states/73.674/cloud-engineer/all"
       }
     ],
     "yoe_rejected_sample": [
+      {
+        "company": "AI21 Labs",
+        "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+        "matched_phrase": "3+ years",
+        "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
+      },
       {
         "company": "Alice (Formerly ActiveFence)",
         "title": "GenAI Security Researcher (UK)",
@@ -95,16 +100,10 @@
         "url": "https://alice.io/positions/position-fe_474"
       },
       {
-        "company": "AI21 Labs",
-        "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-        "matched_phrase": "3+ years",
-        "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
-      },
-      {
-        "company": "AllCloud",
-        "title": "D&A - Generative AI Engineer Professional Services  ·  Full-time  ·  Intermediate",
-        "matched_phrase": "3+ years of experience",
-        "url": "https://allcloud.io/careers/co/israel/90.570/da-generative-ai-engineer/all"
+        "company": "apple",
+        "title": "Firmware Bluetooth Engineer",
+        "matched_phrase": "5+ years of",
+        "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR"
       }
     ],
     "spa_failures_sample": [
@@ -124,22 +123,47 @@
         "reason": "No job links found after rendering"
       },
       {
-        "company": "Ness",
-        "url": "https://www.ness-tech.co.il/careers/",
+        "company": "IBM",
+        "url": "https://www.ibm.com/careers/search?q=israel",
         "reason": "No job links found after rendering"
       },
       {
-        "company": "SB0",
-        "url": "https://sb0.tech/",
+        "company": "Ness",
+        "url": "https://www.ness-tech.co.il/careers/",
         "reason": "No job links found after rendering"
       }
     ],
     "ai": {
-      "batches_sent": 28,
+      "batches_sent": 26,
       "http_429_count": 0,
       "circuit_breaker_triggered": false,
-      "approved_jobs": [],
+      "approved_jobs": [
+        {
+          "company": "Pagaya",
+          "title": "Production Analyst Auto Credit IL, Tel Aviv",
+          "url": "https://job-boards.greenhouse.io/pagayais/jobs/8198803003",
+          "location": "Tel Aviv",
+          "experience": "2 years of proven track record",
+          "text_snippet": "Job Application for Production Analyst at Pagaya Israel\nProduction Analyst\nTel Aviv, Israel\nApply\nAbout Pagaya\nPagaya is a global technology company making life-changing financial products and services available to more people nationwide, as it reshapes the financial services ecosystem. By using machine learning, a vast data network and a sophisticated AI-driven approach, Pagaya provides comprehensive consumer credit and residential real estate solutions for its partners, their customers, and investors. Its proprietary API and capital solutions integrate into its network of partners to deliver"
+        },
+        {
+          "company": "Pagaya",
+          "title": "Production Analyst",
+          "url": "https://job-boards.greenhouse.io/pagayais/jobs/8198803003",
+          "location": "Tel Aviv",
+          "experience": "2 years of proven track record",
+          "text_snippet": "Job Application for Production Analyst at Pagaya Israel\nProduction Analyst\nTel Aviv, Israel\nApply\nAbout Pagaya\nPagaya is a global technology company making life-changing financial products and services available to more people nationwide, as it reshapes the financial services ecosystem. By using machine learning, a vast data network and a sophisticated AI-driven approach, Pagaya provides comprehensive consumer credit and residential real estate solutions for its partners, their customers, and investors. Its proprietary API and capital solutions integrate into its network of partners to deliver"
+        }
+      ],
       "rejected_sample": [
+        {
+          "company": "AI21 Labs",
+          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
+          "location": "Tel Aviv",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: 3+ years"
+        },
         {
           "company": "Alice (Formerly ActiveFence)",
           "title": "GenAI Security Researcher (UK)",
@@ -165,342 +189,112 @@
           "reason": "Minimum YOE exceeds 2: 5+ years"
         },
         {
-          "company": "AI21 Labs",
-          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
-          "location": "Tel Aviv",
+          "company": "apple",
+          "title": "Firmware Bluetooth Engineer",
+          "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR",
+          "location": "Haifa",
           "rejection_stage": "experience_gate",
-          "reason": "Minimum YOE exceeds 2: 3+ years"
+          "reason": "Minimum YOE exceeds 2: 5+ years of"
         },
         {
-          "company": "AllCloud",
-          "title": "D&A - Generative AI Engineer Professional Services  ·  Full-time  ·  Intermediate",
-          "url": "https://allcloud.io/careers/co/israel/90.570/da-generative-ai-engineer/all",
-          "location": "Ra'anana, Israel",
+          "company": "apple",
+          "title": "ASIC Logic Design Engineer for Wireless Group",
+          "url": "https://jobs.apple.com/en-il/details/200697691-0865/asic-logic-design-engineer-for-wireless-group?team=HRDWR",
+          "location": "Herzliya",
           "rejection_stage": "experience_gate",
-          "reason": "Minimum YOE exceeds 2: 3+ years of experience"
+          "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
         },
         {
-          "company": "AllCloud",
-          "title": "G&A - IT Specialist IT/IS  ·  Full-time  ·  Intermediate",
-          "url": "https://allcloud.io/careers/co/israel/3B.47E/ga-it-specialist/all",
-          "location": "Ra'anana, Israel",
+          "company": "apple",
+          "title": "Q - Machine Learning Data Researcher",
+          "url": "https://jobs.apple.com/en-il/details/200665429-0865/q-machine-learning-data-researcher?team=MLAI",
+          "location": "Herzliya",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: 5+ years of industry"
+        },
+        {
+          "company": "apple",
+          "title": "BT MAC System Engineer",
+          "url": "https://jobs.apple.com/en-il/details/200697045-1451/bt-mac-system-engineer?team=HRDWR",
+          "location": "Haifa",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: 5+ years of"
+        },
+        {
+          "company": "apple",
+          "title": "BT MAC System Engineer",
+          "url": "https://jobs.apple.com/en-il/details/200697045-0865/bt-mac-system-engineer?team=HRDWR",
+          "location": "Herzliya",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: 5+ years of"
+        },
+        {
+          "company": "apple",
+          "title": "PHY Firmware Design & Development Engineer",
+          "url": "https://jobs.apple.com/en-il/details/200696454-0881/phy-firmware-design-development-engineer?team=HRDWR",
+          "location": "Israel",
           "rejection_stage": "experience_gate",
           "reason": "Minimum YOE exceeds 2: 5+ years of experience"
-        },
-        {
-          "company": "AllCloud",
-          "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
-          "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all",
-          "location": "București, RO",
-          "rejection_stage": "location_gate",
-          "reason": "Explicit non-Israel location: București, RO"
-        },
-        {
-          "company": "AllCloud",
-          "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
-          "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all",
-          "location": "Romania",
-          "rejection_stage": "location_gate",
-          "reason": "Explicit non-Israel location: Romania"
-        },
-        {
-          "company": "AllCloud",
-          "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
-          "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all",
-          "location": "București, RO",
-          "rejection_stage": "location_gate",
-          "reason": "Explicit non-Israel location: București, RO"
-        },
-        {
-          "company": "AllCloud",
-          "title": "Forward Deployed Engineer Professional Services  ·  Full-time  ·  Intermediate",
-          "url": "https://allcloud.io/careers/co/romania/ED.57F/forward-deployed-engineer/all",
-          "location": "Romania",
-          "rejection_stage": "location_gate",
-          "reason": "Explicit non-Israel location: Romania"
         }
       ],
       "final_approved_count": 0
     },
-    "demoted_false_positives": [],
-    "conclusions": "הרן פעל תקין בסינון המשרות אך לא אישר אף משרה (0 משרות מאושרות), בין היתר עקב חסימות גישה (כגון שגיאות 403 ובעיות SPA באתרים מרכזיים כמו אמזון ואלביט) וכן עקב דרישות ניסיון מינימליות גבוהות (max_yoe: 2) שפסלו רבות מהמשרות הפתוחות בשוק.",
-    "recommendations": [
-      "יש לשפר את מנגנון הרינדור (Playwright) עבור אתרים המבוססים על SPA (כגון Amazon ו-Elbit) שבהם לא נמצאו קישורים למשרות.",
-      "לשפר את ניהול שגיאות ה-HTTP (כגון 60 כשלים בסה\"כ, מתוכם 24 שגיאות 403 ו-5 שגיאות 429) באמצעות מנגנון השהיה או החלפת פרוקסי.",
-      "לבחון מחדש את הגבלת ה-YOE (מקסימום 2 שנות ניסיון) מול היצע המשרות בפועל בשוק, שכן מדיניות זו פוסלת חלק ניכר מהמשרות הזמינות (149 משרות נדחו בשל מדד זה)."
+    "demoted_false_positives": [
+      {
+        "company": "Pagaya",
+        "title": "Production Analyst Auto Credit IL, Tel Aviv",
+        "url": "https://job-boards.greenhouse.io/pagayais/jobs/8198803003",
+        "location": "Tel Aviv",
+        "experience": "2 years of proven track record",
+        "text_snippet": "Job Application for Production Analyst at Pagaya Israel\nProduction Analyst\nTel Aviv, Israel\nApply\nAbout Pagaya\nPagaya is a global technology company making life-changing financial products and services available to more people nationwide, as it reshapes the financial services ecosystem. By using machine learning, a vast data network and a sophisticated AI-driven approach, Pagaya provides comprehensive consumer credit and residential real estate solutions for its partners, their customers, and investors. Its proprietary API and capital solutions integrate into its network of partners to deliver",
+        "reason": "The role 'Production Analyst' is an operations/analytics role, which does not match target roles such as Software Development, Backend, Frontend, Fullstack, Mobile, AI/ML, Data Science, Algorithms, MLOps, or Software Automation.",
+        "failed_checks": [
+          "is_target_role"
+        ]
+      },
+      {
+        "company": "Pagaya",
+        "title": "Production Analyst",
+        "url": "https://job-boards.greenhouse.io/pagayais/jobs/8198803003",
+        "location": "Tel Aviv",
+        "experience": "2 years of proven track record",
+        "text_snippet": "Job Application for Production Analyst at Pagaya Israel\nProduction Analyst\nTel Aviv, Israel\nApply\nAbout Pagaya\nPagaya is a global technology company making life-changing financial products and services available to more people nationwide, as it reshapes the financial services ecosystem. By using machine learning, a vast data network and a sophisticated AI-driven approach, Pagaya provides comprehensive consumer credit and residential real estate solutions for its partners, their customers, and investors. Its proprietary API and capital solutions integrate into its network of partners to deliver",
+        "reason": "Duplicate entry of job 1 ('Production Analyst'), and the role does not map to any target roles in config.",
+        "failed_checks": [
+          "is_target_role"
+        ]
+      }
     ],
-    "second_judge": [],
+    "conclusions": "ריצת הזחילה מציגה שיעור הצלחה טוב בגישה לאתרים (295 מתוך 358 חברות), אך ישנו צוואר בקבוק משמעותי בדפי SPA (כגון Amazon, IBM, Elbit) ובמספר שגיאות 403 ו-429. בנוסף, נמצאו כשלים חמורים בסינון התפקידים: משרות מאושרות (Production Analyst) אינן תואמות את תפקידי היעד שהוגדרו (כגון פיתוח, דאטה סיינס או אלגוריתמים), אלא נופלות תחת ניתוח ותפעול שאינם ברשימת ה-target_roles.",
+    "recommendations": [
+      "יש לשפר את מנגנון ה-AI והסינון המקדים כדי למנוע אישור של משרות מסוג Production Analyst שאינן שייכות לתפקידי היעד (target_roles).",
+      "יש להוסיף תמיכת Playwright או מנגנון רינדור מתקדם עבור אתרי SPA מרכזיים שנכשלו (כגון Amazon, IBM ו-Elbit) כדי להגדיל את חשיפת מועמדי ה-IT.",
+      "מומלץ לטפל בשגיאות ה-403 וה-429 (הורדת תדירות הבקשות או שימוש בפרוקסי) כדי לצמצם את 33 כשלונות הגישה הנובעים מחסימות שרת."
+    ],
+    "second_judge": [
+      {
+        "job_index": 1,
+        "is_single_specific_job": true,
+        "is_target_role": false,
+        "is_matching_yoe": true,
+        "is_matching_location": true,
+        "approved": false,
+        "reason": "The role 'Production Analyst' is an operations/analytics role, which does not match target roles such as Software Development, Backend, Frontend, Fullstack, Mobile, AI/ML, Data Science, Algorithms, MLOps, or Software Automation."
+      },
+      {
+        "job_index": 2,
+        "is_single_specific_junior": true,
+        "is_single_specific_job": true,
+        "is_target_role": false,
+        "is_matching_yoe": true,
+        "is_matching_location": true,
+        "approved": false,
+        "reason": "Duplicate entry of job 1 ('Production Analyst'), and the role does not map to any target roles in config."
+      }
+    ],
     "audit_status": "completed"
   },
   "runs": [
-    {
-      "timestamp": "2026-12-08T18:31:10.643292+00:00",
-      "status": "completed",
-      "companies": {
-        "total": 358,
-        "successful_scrapes": 299,
-        "failed_scrapes": 59,
-        "scrape_methods": {
-          "ats_api": 24,
-          "html": 273,
-          "playwright": 2,
-          "unknown": 0
-        },
-        "failure_breakdown": {
-          "403": 23,
-          "Network exception: ConnectionError": 5,
-          "LinkedIn": 6,
-          "429": 7,
-          "Network exception: SSLError": 2,
-          "SPA": 4,
-          "HTTP error 247": 1,
-          "Timeout": 4,
-          "HTTP error 400": 1,
-          "HTTP error 520": 1,
-          "HTTP error 500": 1,
-          "HTTP error 491": 1,
-          "Network exception: ChunkedEncodingError": 1,
-          "HTTP error 502": 1,
-          "404": 1
-        },
-        "broken_404": [
-          {
-            "name": "Materialspace",
-            "url": "https://materialspace.io/careers"
-          }
-        ]
-      },
-      "filtering": {
-        "candidate_links_found": 544,
-        "unseen_candidates": 456,
-        "skipped_short_description": 0,
-        "rejected_excessive_min_yoe": 127,
-        "rejected_location_gate": 104,
-        "playwright_detail_fetch_cap_hits": 85
-      },
-      "location_rejected_sample": [
-        {
-          "company": "AllCloud",
-          "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
-          "page_location": "București, RO",
-          "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
-          "page_location": "Romania",
-          "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
-          "page_location": "București, RO",
-          "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "Forward Deployed Engineer Professional Services  ·  Full-time  ·  Intermediate",
-          "page_location": "Romania",
-          "url": "https://allcloud.io/careers/co/romania/ED.57F/forward-deployed-engineer/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "Cloud Engineer Other",
-          "page_location": "Remote, US",
-          "url": "https://allcloud.io/careers/co/united-states/73.674/cloud-engineer/all"
-        }
-      ],
-      "yoe_rejected_sample": [
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "GenAI Security Researcher (UK)",
-          "matched_phrase": "3+ years of",
-          "url": "https://alice.io/positions/position-89_579"
-        },
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "AI Child Safety Researcher",
-          "matched_phrase": "Minimum 5 years of",
-          "url": "https://alice.io/positions/position-38_576"
-        },
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "AI Full-stack Engineer",
-          "matched_phrase": "5+ years",
-          "url": "https://alice.io/positions/position-fe_474"
-        },
-        {
-          "company": "AI21 Labs",
-          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-          "matched_phrase": "3+ years",
-          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
-        },
-        {
-          "company": "AllCloud",
-          "title": "D&A - Generative AI Engineer Professional Services  ·  Full-time  ·  Intermediate",
-          "matched_phrase": "3+ years of experience",
-          "url": "https://allcloud.io/careers/co/israel/90.570/da-generative-ai-engineer/all"
-        }
-      ],
-      "spa_failures_sample": [
-        {
-          "company": "Haat",
-          "url": "https://careers.haat.delivery/open-positions",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Elbit Systems Ltd",
-          "url": "https://elbitsystemscareer.com/jobs/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Ness",
-          "url": "https://www.ness-tech.co.il/careers/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "SB0",
-          "url": "https://sb0.tech/",
-          "reason": "No job links found after rendering"
-        }
-      ],
-      "ai": {
-        "batches_sent": 29,
-        "http_429_count": 0,
-        "circuit_breaker_triggered": false,
-        "approved_jobs": [
-          {
-            "company": "Marvell Israel",
-            "title": "Signal Integrity Intern",
-            "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Yokneam/Signal-Integrity-Intern_2604465",
-            "location": "Yokneam, Israel",
-            "experience": "Student position requiring third year + student towards BSc in Electrical Engineering or Physics",
-            "text_snippet": "About Marvell\nMarvell’s semiconductor solutions are the essential building blocks of the data infrastructure that connects our world. Across enterprise, cloud and AI, and carrier architectures, our innovative technology is enabling new possibilities.\nAt Marvell, you can affect the arc of individual lives, lift the trajectory of entire industries, and fuel the transformative potential of tomorrow. For those looking to make their mark on purposeful and enduring innovation, above and beyond fleeting trends, Marvell is a place to thrive, learn, and lead.\nYour Team, Your Impact\nThe Signal Integrity"
-          },
-          {
-            "company": "Marvell Israel",
-            "title": "Physical Design Intern",
-            "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Yokneam/Physical-Design-Intern_2604557",
-            "location": "Yokneam, Israel",
-            "experience": "Intern position for 2027 Calendar Year",
-            "text_snippet": "About Marvell\nMarvell’s semiconductor solutions are the essential building blocks of the data infrastructure that connects our world. Across enterprise, cloud and AI, and carrier architectures, our innovative technology is enabling new possibilities.\nAt Marvell, you can affect the arc of individual lives, lift the trajectory of entire industries, and fuel the transformative potential of tomorrow. For those looking to make their mark on purposeful and enduring innovation, above and beyond fleeting trends, Marvell is a place to thrive, learn, and lead.\nYour Team, Your Impact\n[Manager to Provide]"
-          }
-        ],
-        "rejected_sample": [
-          {
-            "company": "Alice (Formerly ActiveFence)",
-            "title": "GenAI Security Researcher (UK)",
-            "url": "https://alice.io/positions/position-89_579",
-            "location": "Ramat Gan",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 3+ years of"
-          },
-          {
-            "company": "Alice (Formerly ActiveFence)",
-            "title": "AI Child Safety Researcher",
-            "url": "https://alice.io/positions/position-38_576",
-            "location": "Ramat Gan",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: Minimum 5 years of"
-          },
-          {
-            "company": "Alice (Formerly ActiveFence)",
-            "title": "AI Full-stack Engineer",
-            "url": "https://alice.io/positions/position-fe_474",
-            "location": "Ramat Gan",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years"
-          },
-          {
-            "company": "AI21 Labs",
-            "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-            "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
-            "location": "Tel Aviv",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 3+ years"
-          },
-          {
-            "company": "AllCloud",
-            "title": "D&A - Generative AI Engineer Professional Services  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/israel/90.570/da-generative-ai-engineer/all",
-            "location": "Ra'anana, Israel",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 3+ years of experience"
-          },
-          {
-            "company": "AllCloud",
-            "title": "G&A - IT Specialist IT/IS  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/israel/3B.47E/ga-it-specialist/all",
-            "location": "Ra'anana, Israel",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
-          },
-          {
-            "company": "AllCloud",
-            "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all",
-            "location": "București, RO",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: București, RO"
-          },
-          {
-            "company": "AllCloud",
-            "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all",
-            "location": "Romania",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: Romania"
-          },
-          {
-            "company": "AllCloud",
-            "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
-            "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all",
-            "location": "București, RO",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: București, RO"
-          },
-          {
-            "company": "AllCloud",
-            "title": "Forward Deployed Engineer Professional Services  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/romania/ED.57F/forward-deployed-engineer/all",
-            "location": "Romania",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: Romania"
-          }
-        ],
-        "final_approved_count": 2
-      },
-      "demoted_false_positives": [],
-      "conclusions": "ריצת הזחילה הפעילה בהצלחה 299 סריקות מתוך 358 חברות, אך סבלה מ-59 כישלונות (בעיקר שגיאות 403, 429 ובעיות חיבור) וכן מבעיות עיבוד ב-4 אתרי SPA שבהם לא נמצאו קישורים למשרות. בנוסף, מנגנון סינון המיקום ודרישות הניסיון פסלו מספר משרות בישראל עקב תיוג שגוי או דרישות מעל לטווח שהוגדר. נמצאו רק 2 משרות מאושרות בסוף התהליך, דבר המצביע על צוואר בקבוק משמעותי באיתור משרות ג'וניור/סטודנטים תואמות.",
-      "recommendations": [
-        "יש לשפר את הטיפול באתרים המבוססים על SPA (כגון Elbit ו-Ness) באמצעות הפעלת Playwright באופן גורף או התאמת מנגנון החילוץ, שכן דווחו 4 כשלונות מסוג 'No job links found after rendering'.",
-        "מומלץ להוסיף מנגנון טיפול חכם בשגיאות HTTP 403 ו-429 (שגרמו לחלק ניכר מ-59 כישלונות הסריקה), הכולל השהיות אקראיות (Rate Limiting) והחלפת User-Agents.",
-        "יש לבצע בקרת איכות על מסנני ה-YOE והמיקום, מאחר שנצפו דחיות של משרות רלוונטיות או קשיי זיהוי מיקום שפגעו בכמות המשרות הסופית שמאושרות למרות פוטנציאל ההתאמה שלהן.",
-        "כדאי להגדיל את מכסת פלטפורמות ה-Playwright (דווחו 85 פגיעות בתקרת ה-fetch) כדי למנוע החמצת משרות באתרים דינמיים."
-      ],
-      "second_judge": [
-        {
-          "job_index": 1,
-          "is_single_specific_job": true,
-          "is_target_role": true,
-          "is_matching_yoe": true,
-          "is_matching_location": true,
-          "approved": true,
-          "reason": "Student position in Electrical Engineering matching 0-2 YOE and located in Yokneam, Israel."
-        },
-        {
-          "job_index": 2,
-          "is_single_specific_job": true,
-          "is_target_role": true,
-          "is_matching_yoe": true,
-          "is_matching_location": true,
-          "approved": true,
-          "reason": "Intern position matching 0-2 YOE and located in Yokneam, Israel."
-        }
-      ],
-      "audit_status": "completed"
-    },
     {
       "timestamp": "2026-12-09T04:07:49.301128+00:00",
       "status": "completed",
@@ -1571,6 +1365,301 @@
         "לבחון מחדש את הגבלת ה-YOE (מקסימום 2 שנות ניסיון) מול היצע המשרות בפועל בשוק, שכן מדיניות זו פוסלת חלק ניכר מהמשרות הזמינות (149 משרות נדחו בשל מדד זה)."
       ],
       "second_judge": [],
+      "audit_status": "completed"
+    },
+    {
+      "timestamp": "2026-12-09T18:27:54.834664+00:00",
+      "status": "completed",
+      "companies": {
+        "total": 358,
+        "successful_scrapes": 295,
+        "failed_scrapes": 63,
+        "scrape_methods": {
+          "ats_api": 22,
+          "html": 272,
+          "playwright": 1,
+          "unknown": 0
+        },
+        "failure_breakdown": {
+          "403": 23,
+          "Network exception: ConnectionError": 5,
+          "SPA": 7,
+          "LinkedIn": 6,
+          "429": 10,
+          "Network exception: SSLError": 2,
+          "HTTP error 247": 1,
+          "Timeout": 4,
+          "HTTP error 400": 1,
+          "HTTP error 520": 1,
+          "HTTP error 491": 1,
+          "HTTP error 502": 1,
+          "404": 1
+        },
+        "broken_404": [
+          {
+            "name": "Materialspace",
+            "url": "https://materialspace.io/careers"
+          }
+        ]
+      },
+      "filtering": {
+        "candidate_links_found": 542,
+        "unseen_candidates": 457,
+        "skipped_short_description": 0,
+        "rejected_excessive_min_yoe": 152,
+        "rejected_location_gate": 102,
+        "playwright_detail_fetch_cap_hits": 62
+      },
+      "location_rejected_sample": [
+        {
+          "company": "AllCloud",
+          "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
+          "page_location": "București, RO",
+          "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all"
+        },
+        {
+          "company": "AllCloud",
+          "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
+          "page_location": "Romania",
+          "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all"
+        },
+        {
+          "company": "AllCloud",
+          "title": "CloudOps Engineer Other  ·  Full-time  ·  Intermediate",
+          "page_location": "București, RO",
+          "url": "https://allcloud.io/careers/co/romania/0A.57B/cloudops-engineer/all"
+        },
+        {
+          "company": "AllCloud",
+          "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
+          "page_location": "București, RO",
+          "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all"
+        },
+        {
+          "company": "AllCloud",
+          "title": "Forward Deployed Engineer Professional Services  ·  Full-time  ·  Intermediate",
+          "page_location": "Romania",
+          "url": "https://allcloud.io/careers/co/romania/ED.57F/forward-deployed-engineer/all"
+        }
+      ],
+      "yoe_rejected_sample": [
+        {
+          "company": "AI21 Labs",
+          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+          "matched_phrase": "3+ years",
+          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "GenAI Security Researcher (UK)",
+          "matched_phrase": "3+ years of",
+          "url": "https://alice.io/positions/position-89_579"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "AI Child Safety Researcher",
+          "matched_phrase": "Minimum 5 years of",
+          "url": "https://alice.io/positions/position-38_576"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "AI Full-stack Engineer",
+          "matched_phrase": "5+ years",
+          "url": "https://alice.io/positions/position-fe_474"
+        },
+        {
+          "company": "apple",
+          "title": "Firmware Bluetooth Engineer",
+          "matched_phrase": "5+ years of",
+          "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR"
+        }
+      ],
+      "spa_failures_sample": [
+        {
+          "company": "Amazon",
+          "url": "https://www.amazon.jobs/en/search?base_query=&loc_query=Israel&country=ISR",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Elbit Systems Ltd",
+          "url": "https://elbitsystemscareer.com/jobs/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Haat",
+          "url": "https://careers.haat.delivery/open-positions",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "IBM",
+          "url": "https://www.ibm.com/careers/search?q=israel",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Ness",
+          "url": "https://www.ness-tech.co.il/careers/",
+          "reason": "No job links found after rendering"
+        }
+      ],
+      "ai": {
+        "batches_sent": 26,
+        "http_429_count": 0,
+        "circuit_breaker_triggered": false,
+        "approved_jobs": [
+          {
+            "company": "Pagaya",
+            "title": "Production Analyst Auto Credit IL, Tel Aviv",
+            "url": "https://job-boards.greenhouse.io/pagayais/jobs/8198803003",
+            "location": "Tel Aviv",
+            "experience": "2 years of proven track record",
+            "text_snippet": "Job Application for Production Analyst at Pagaya Israel\nProduction Analyst\nTel Aviv, Israel\nApply\nAbout Pagaya\nPagaya is a global technology company making life-changing financial products and services available to more people nationwide, as it reshapes the financial services ecosystem. By using machine learning, a vast data network and a sophisticated AI-driven approach, Pagaya provides comprehensive consumer credit and residential real estate solutions for its partners, their customers, and investors. Its proprietary API and capital solutions integrate into its network of partners to deliver"
+          },
+          {
+            "company": "Pagaya",
+            "title": "Production Analyst",
+            "url": "https://job-boards.greenhouse.io/pagayais/jobs/8198803003",
+            "location": "Tel Aviv",
+            "experience": "2 years of proven track record",
+            "text_snippet": "Job Application for Production Analyst at Pagaya Israel\nProduction Analyst\nTel Aviv, Israel\nApply\nAbout Pagaya\nPagaya is a global technology company making life-changing financial products and services available to more people nationwide, as it reshapes the financial services ecosystem. By using machine learning, a vast data network and a sophisticated AI-driven approach, Pagaya provides comprehensive consumer credit and residential real estate solutions for its partners, their customers, and investors. Its proprietary API and capital solutions integrate into its network of partners to deliver"
+          }
+        ],
+        "rejected_sample": [
+          {
+            "company": "AI21 Labs",
+            "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+            "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
+            "location": "Tel Aviv",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "GenAI Security Researcher (UK)",
+            "url": "https://alice.io/positions/position-89_579",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years of"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "AI Child Safety Researcher",
+            "url": "https://alice.io/positions/position-38_576",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: Minimum 5 years of"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "AI Full-stack Engineer",
+            "url": "https://alice.io/positions/position-fe_474",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years"
+          },
+          {
+            "company": "apple",
+            "title": "Firmware Bluetooth Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR",
+            "location": "Haifa",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          },
+          {
+            "company": "apple",
+            "title": "ASIC Logic Design Engineer for Wireless Group",
+            "url": "https://jobs.apple.com/en-il/details/200697691-0865/asic-logic-design-engineer-for-wireless-group?team=HRDWR",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
+          },
+          {
+            "company": "apple",
+            "title": "Q - Machine Learning Data Researcher",
+            "url": "https://jobs.apple.com/en-il/details/200665429-0865/q-machine-learning-data-researcher?team=MLAI",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of industry"
+          },
+          {
+            "company": "apple",
+            "title": "BT MAC System Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697045-1451/bt-mac-system-engineer?team=HRDWR",
+            "location": "Haifa",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          },
+          {
+            "company": "apple",
+            "title": "BT MAC System Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697045-0865/bt-mac-system-engineer?team=HRDWR",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          },
+          {
+            "company": "apple",
+            "title": "PHY Firmware Design & Development Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200696454-0881/phy-firmware-design-development-engineer?team=HRDWR",
+            "location": "Israel",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
+          }
+        ],
+        "final_approved_count": 0
+      },
+      "demoted_false_positives": [
+        {
+          "company": "Pagaya",
+          "title": "Production Analyst Auto Credit IL, Tel Aviv",
+          "url": "https://job-boards.greenhouse.io/pagayais/jobs/8198803003",
+          "location": "Tel Aviv",
+          "experience": "2 years of proven track record",
+          "text_snippet": "Job Application for Production Analyst at Pagaya Israel\nProduction Analyst\nTel Aviv, Israel\nApply\nAbout Pagaya\nPagaya is a global technology company making life-changing financial products and services available to more people nationwide, as it reshapes the financial services ecosystem. By using machine learning, a vast data network and a sophisticated AI-driven approach, Pagaya provides comprehensive consumer credit and residential real estate solutions for its partners, their customers, and investors. Its proprietary API and capital solutions integrate into its network of partners to deliver",
+          "reason": "The role 'Production Analyst' is an operations/analytics role, which does not match target roles such as Software Development, Backend, Frontend, Fullstack, Mobile, AI/ML, Data Science, Algorithms, MLOps, or Software Automation.",
+          "failed_checks": [
+            "is_target_role"
+          ]
+        },
+        {
+          "company": "Pagaya",
+          "title": "Production Analyst",
+          "url": "https://job-boards.greenhouse.io/pagayais/jobs/8198803003",
+          "location": "Tel Aviv",
+          "experience": "2 years of proven track record",
+          "text_snippet": "Job Application for Production Analyst at Pagaya Israel\nProduction Analyst\nTel Aviv, Israel\nApply\nAbout Pagaya\nPagaya is a global technology company making life-changing financial products and services available to more people nationwide, as it reshapes the financial services ecosystem. By using machine learning, a vast data network and a sophisticated AI-driven approach, Pagaya provides comprehensive consumer credit and residential real estate solutions for its partners, their customers, and investors. Its proprietary API and capital solutions integrate into its network of partners to deliver",
+          "reason": "Duplicate entry of job 1 ('Production Analyst'), and the role does not map to any target roles in config.",
+          "failed_checks": [
+            "is_target_role"
+          ]
+        }
+      ],
+      "conclusions": "ריצת הזחילה מציגה שיעור הצלחה טוב בגישה לאתרים (295 מתוך 358 חברות), אך ישנו צוואר בקבוק משמעותי בדפי SPA (כגון Amazon, IBM, Elbit) ובמספר שגיאות 403 ו-429. בנוסף, נמצאו כשלים חמורים בסינון התפקידים: משרות מאושרות (Production Analyst) אינן תואמות את תפקידי היעד שהוגדרו (כגון פיתוח, דאטה סיינס או אלגוריתמים), אלא נופלות תחת ניתוח ותפעול שאינם ברשימת ה-target_roles.",
+      "recommendations": [
+        "יש לשפר את מנגנון ה-AI והסינון המקדים כדי למנוע אישור של משרות מסוג Production Analyst שאינן שייכות לתפקידי היעד (target_roles).",
+        "יש להוסיף תמיכת Playwright או מנגנון רינדור מתקדם עבור אתרי SPA מרכזיים שנכשלו (כגון Amazon, IBM ו-Elbit) כדי להגדיל את חשיפת מועמדי ה-IT.",
+        "מומלץ לטפל בשגיאות ה-403 וה-429 (הורדת תדירות הבקשות או שימוש בפרוקסי) כדי לצמצם את 33 כשלונות הגישה הנובעים מחסימות שרת."
+      ],
+      "second_judge": [
+        {
+          "job_index": 1,
+          "is_single_specific_job": true,
+          "is_target_role": false,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": false,
+          "reason": "The role 'Production Analyst' is an operations/analytics role, which does not match target roles such as Software Development, Backend, Frontend, Fullstack, Mobile, AI/ML, Data Science, Algorithms, MLOps, or Software Automation."
+        },
+        {
+          "job_index": 2,
+          "is_single_specific_junior": true,
+          "is_single_specific_job": true,
+          "is_target_role": false,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": false,
+          "reason": "Duplicate entry of job 1 ('Production Analyst'), and the role does not map to any target roles in config."
+        }
+      ],
       "audit_status": "completed"
     }
   ]
