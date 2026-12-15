@@ -1,29 +1,30 @@
 {
   "last_run": {
-    "timestamp": "2026-12-14T18:24:24.225857+00:00",
+    "timestamp": "2026-12-15T01:52:47.533167+00:00",
     "status": "completed",
     "companies": {
       "total": 358,
-      "successful_scrapes": 295,
-      "failed_scrapes": 63,
+      "successful_scrapes": 296,
+      "failed_scrapes": 62,
       "scrape_methods": {
-        "ats_api": 22,
-        "html": 269,
-        "playwright": 4,
+        "ats_api": 23,
+        "html": 270,
+        "playwright": 3,
         "unknown": 0
       },
       "failure_breakdown": {
         "403": 23,
-        "SPA": 8,
         "Network exception: ConnectionError": 5,
+        "SPA": 8,
         "LinkedIn": 6,
-        "429": 9,
+        "429": 8,
         "Network exception: SSLError": 2,
         "HTTP error 247": 1,
-        "Timeout": 4,
         "HTTP error 400": 1,
+        "Timeout": 3,
         "HTTP error 520": 1,
         "HTTP error 491": 1,
+        "HTTP error 500": 1,
         "HTTP error 502": 1,
         "404": 1
       },
@@ -35,11 +36,11 @@
       ]
     },
     "filtering": {
-      "candidate_links_found": 466,
-      "unseen_candidates": 403,
+      "candidate_links_found": 473,
+      "unseen_candidates": 406,
       "skipped_short_description": 0,
-      "rejected_excessive_min_yoe": 194,
-      "rejected_location_gate": 96,
+      "rejected_excessive_min_yoe": 193,
+      "rejected_location_gate": 101,
       "rejected_closed_posting": 2,
       "playwright_detail_fetch_cap_hits": 0
     },
@@ -101,10 +102,10 @@
         "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
       },
       {
-        "company": "apple",
-        "title": "Firmware Bluetooth Engineer",
-        "matched_phrase": "5+ years of",
-        "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR"
+        "company": "AllCloud",
+        "title": "D&A - Generative AI Engineer Professional Services  ·  Full-time  ·  Intermediate",
+        "matched_phrase": "3+ years of experience",
+        "url": "https://allcloud.io/careers/co/israel/90.570/da-generative-ai-engineer/all"
       }
     ],
     "spa_failures_sample": [
@@ -141,41 +142,9 @@
       "approved_jobs": [
         {
           "company": "Mobileye",
-          "title": "AI Algorithm Engineer - Vision Localization Group",
-          "url": "https://jobs.eu.lever.co/mobileye/0786ba33-80e3-4c34-a25f-44b4c5d49723",
-          "location": "Jerusalem",
-          "experience": "2+ years of practical experience",
-          "text_snippet": "Our vision Localization group is responsible for accurately localizing the vehicle on a high-definition 3D map with centimeter-level precision using surround camera systems to enable autonomous driving. Our work combines advanced geometric reasoning, scene understanding, and large-scale mapping to solve one of the core challenges of autonomous vehicles in complex real-world environments.\nThe role involves developing algorithmic and deep learning solutions that integrate mathematical optimization, computer vision, and 3D geometry. We work with modern neural network architectures including Trans"
-        },
-        {
-          "company": "Mobileye",
-          "title": "AI Algorithm Engineer - Vision Localization Group",
-          "url": "https://jobs.eu.lever.co/mobileye/d85072cf-3d47-4c42-a760-2c691af6093b",
-          "location": "Ramat Gan",
-          "experience": "2+ years of practical experience",
-          "text_snippet": "Our vision Localization group is responsible for accurately localizing the vehicle on a high-definition 3D map with centimeter-level precision using surround camera systems to enable autonomous driving. Our work combines advanced geometric reasoning, scene understanding, and large-scale mapping to solve one of the core challenges of autonomous vehicles in complex real-world environments.\nThe role involves developing algorithmic and deep learning solutions that integrate mathematical optimization, computer vision, and 3D geometry. We work with modern neural network architectures including Trans"
-        },
-        {
-          "company": "Mobileye",
-          "title": "Algorithm Developer for Radar/Lidar Group",
-          "url": "https://jobs.eu.lever.co/mobileye/331ce77a-8179-444a-924c-189f131afd50",
-          "location": "Haifa",
-          "experience": "M.Sc. or Ph.D., no minimum YOE specified for degree holders",
-          "text_snippet": "Mobileye is looking for an Algorithm Developer who will be challenged to solve real-world problems using Computer Vision and Signal Processing techniques. Our mission in the Algorithms department has a significant impact on autonomous driving technologies and on saving lives.\nIn this position, you will combine classic programming and algorithm development in Python and C++, and be responsible for maintaining the product and developing new features. As an Algorithm Developer, you will learn and develop new algorithms that can address new problems and challenges as they arise.\nThe work in Mobile"
-        },
-        {
-          "company": "Mobileye",
-          "title": "Algorithm Developer for Radar/Lidar Group",
-          "url": "https://jobs.eu.lever.co/mobileye/c14fbc4f-8047-421b-968f-a3b5bd2c5146",
-          "location": "Jerusalem",
-          "experience": "M.Sc. in Mathematics, Physics, or Computer Science, no minimum YOE specified",
-          "text_snippet": "Mobileye is looking for an Algorithm Developer, who will be challenged by solving problems from the real world using Computer Vision and Signal Processing. Our mission in the Algorithms department has a significant impact on autonomous driving technologies and on saving lives.\nIn this position, you will combine classic programming and algorithm development in Python/C++, you will be responsible for both maintaining the product and developing new features. As an Algorithm Developer, you will learn and develop new algorithms which can address new problems and challenges to solve as they arise.\nT"
-        },
-        {
-          "company": "Mobileye",
           "title": "ASIC Design CAD Engineer",
           "url": "https://jobs.eu.lever.co/mobileye/d7f78946-7b47-439b-92b7-a18eb2545982",
-          "location": "Haifa",
+          "location": "Haifa, Israel",
           "experience": "2 years of experience required",
           "text_snippet": "We are looking for a talented energetic customer-obsessed team player, with knowledge of Logic design environment, scripting experience, and strong self-motivation to develop Tools and Scripts and perform Logic Design flows as part of an ASIC Design CAD Engineer role developing next-generation autonomous vehicles EYQ chips. \n\nWhat will your job look like:\nDevelop and implement design automation tools and scripts.\nPerform logic design flows from high-level design to synthesis and power analysis.\nEvaluate and explore new automation technologies and advocate for efficiency improvements.\nEvaluate "
         }
@@ -214,361 +183,90 @@
           "reason": "Minimum YOE exceeds 2: 3+ years"
         },
         {
-          "company": "apple",
-          "title": "Firmware Bluetooth Engineer",
-          "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR",
-          "location": "Haifa",
+          "company": "AllCloud",
+          "title": "D&A - Generative AI Engineer Professional Services  ·  Full-time  ·  Intermediate",
+          "url": "https://allcloud.io/careers/co/israel/90.570/da-generative-ai-engineer/all",
+          "location": "Ra'anana, Israel",
           "rejection_stage": "experience_gate",
-          "reason": "Minimum YOE exceeds 2: 5+ years of"
+          "reason": "Minimum YOE exceeds 2: 3+ years of experience"
         },
         {
-          "company": "apple",
-          "title": "ASIC Logic Design Engineer for Wireless Group",
-          "url": "https://jobs.apple.com/en-il/details/200697691-0865/asic-logic-design-engineer-for-wireless-group?team=HRDWR",
-          "location": "Herzliya",
-          "rejection_stage": "experience_gate",
-          "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
-        },
-        {
-          "company": "apple",
-          "title": "Q - Machine Learning Data Researcher",
-          "url": "https://jobs.apple.com/en-il/details/200665429-0865/q-machine-learning-data-researcher?team=MLAI",
-          "location": "Herzliya",
-          "rejection_stage": "experience_gate",
-          "reason": "Minimum YOE exceeds 2: 5+ years of industry"
-        },
-        {
-          "company": "apple",
-          "title": "BT MAC System Engineer",
-          "url": "https://jobs.apple.com/en-il/details/200697045-1451/bt-mac-system-engineer?team=HRDWR",
-          "location": "Haifa",
-          "rejection_stage": "experience_gate",
-          "reason": "Minimum YOE exceeds 2: 5+ years of"
-        },
-        {
-          "company": "apple",
-          "title": "BT MAC System Engineer",
-          "url": "https://jobs.apple.com/en-il/details/200697045-0865/bt-mac-system-engineer?team=HRDWR",
-          "location": "Herzliya",
-          "rejection_stage": "experience_gate",
-          "reason": "Minimum YOE exceeds 2: 5+ years of"
-        },
-        {
-          "company": "apple",
-          "title": "PHY Firmware Design & Development Engineer",
-          "url": "https://jobs.apple.com/en-il/details/200696454-0881/phy-firmware-design-development-engineer?team=HRDWR",
-          "location": "Israel",
+          "company": "AllCloud",
+          "title": "G&A - IT Specialist IT/IS  ·  Full-time  ·  Intermediate",
+          "url": "https://allcloud.io/careers/co/israel/3B.47E/ga-it-specialist/all",
+          "location": "Ra'anana, Israel",
           "rejection_stage": "experience_gate",
           "reason": "Minimum YOE exceeds 2: 5+ years of experience"
+        },
+        {
+          "company": "AllCloud",
+          "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
+          "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all",
+          "location": "București, RO",
+          "rejection_stage": "location_gate",
+          "reason": "Explicit non-Israel location: București, RO"
+        },
+        {
+          "company": "AllCloud",
+          "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
+          "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all",
+          "location": "Romania",
+          "rejection_stage": "location_gate",
+          "reason": "Explicit non-Israel location: Romania"
+        },
+        {
+          "company": "AllCloud",
+          "title": "CloudOps Engineer Other  ·  Full-time  ·  Intermediate",
+          "url": "https://allcloud.io/careers/co/romania/0A.57B/cloudops-engineer/all",
+          "location": "București, RO",
+          "rejection_stage": "location_gate",
+          "reason": "Explicit non-Israel location: București, RO"
+        },
+        {
+          "company": "AllCloud",
+          "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
+          "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all",
+          "location": "București, RO",
+          "rejection_stage": "location_gate",
+          "reason": "Explicit non-Israel location: București, RO"
         }
       ],
-      "final_approved_count": 4
+      "final_approved_count": 0
     },
     "demoted_false_positives": [
       {
         "company": "Mobileye",
         "title": "ASIC Design CAD Engineer",
         "url": "https://jobs.eu.lever.co/mobileye/d7f78946-7b47-439b-92b7-a18eb2545982",
-        "location": "Haifa",
+        "location": "Haifa, Israel",
         "experience": "2 years of experience required",
         "text_snippet": "We are looking for a talented energetic customer-obsessed team player, with knowledge of Logic design environment, scripting experience, and strong self-motivation to develop Tools and Scripts and perform Logic Design flows as part of an ASIC Design CAD Engineer role developing next-generation autonomous vehicles EYQ chips. \n\nWhat will your job look like:\nDevelop and implement design automation tools and scripts.\nPerform logic design flows from high-level design to synthesis and power analysis.\nEvaluate and explore new automation technologies and advocate for efficiency improvements.\nEvaluate ",
-        "reason": "Role is ASIC Design CAD Engineer, which falls under hardware/chip design and is not among the target software/AI roles.",
+        "reason": "The role 'ASIC Design CAD Engineer' focuses on hardware design automation/CAD tools, which does not fall under the target software development, AI/ML, or data roles specified in the configuration.",
         "failed_checks": [
           "is_target_role"
         ]
       }
     ],
-    "conclusions": "מהניתוח עולה כי מנגנון הסינון עובד היטב ומצליח לאתר משרות רלוונטיות, אך ישנם צווארי בקבוק משמעותיים: 63 כשלונות זחילה (בפרט שגיאות 403 ובעיות SPA) פוגעים בכיסוי החברות. בנוסף, חסימות מיקום (כגון פסילת משרות בחו\"ל כמו AllCloud) ודרישות ניסיון גבוהות (194 פסילות YOE) מצביעות על כך ששוק המשרות ללא ניסיון או עם 0-2 שנות ניסיון בישראל מצומצם מאוד.",
+    "conclusions": "ריצת הזחילה מציגה צוואר בקבוק משמעותי ביכולת העיבוד של אתרי SPA (כגון Amazon ו-Elbit) ובחסמי מיקום וניסיון (193 משרות נדחו עקב דרישת ניסיון גבוהה ו-101 עקב מיקום). משרת ה-Approved היחידה שנמצאה נפסלה בסופו של דבר בשל אי-התאמה לתפקידי היעד (חומרת ASIC/CAD במקום פיתוח תוכנה).",
     "recommendations": [
-      "יש לשפר את מנגנון הרינדור (Playwright) עבור אתרי SPA כדי לטפל ב-8 תקריות ה-SPA ובשגיאות ה-403 (23 מקרים) המונעות איסוף משרות מחברות מרכזיות כמו Amazon ו-Elbit.",
-      "מומלץ להוסיף בקרת איכות על סיווג התפקידים כדי למנוע הכללה שגויה של משרות חומרה/ASIC (כגון משרת ה-ASIC CAD שהועלתה בטעות) תחת תפקידי פיתוח תוכנה או אלגוריתמים.",
-      "כדי לצמצם פסילות מיקום שגויות, יש לוודא שחילוץ המיקום מתבסס אך ורק על שדה ה-location בגוף המשרה ולא מתוך מטא-דאטה חיצוני או שמות חברות."
+      "יש לשפר את מנגנון הרינדור לאתרי SPA (כגון Amazon ו-Elbit) המציגים כישלונות חוזרים ולא מחזירים קישורים למשרות.",
+      "מומלץ לעדכן את מילות המפתח וסינון ה-AI כך שדרישות תפקיד כמו חומרת ASIC/CAD ייסננו מראש ולא יגיעו לרשימת המשרות המאושרות.",
+      "יש לבחון את תצורת הסינון של שער ה-YOE והמיקום כדי לוודא שלא מתפספסות משרות רלוונטיות לתפקידי פיתוח ג'וניור בישראל."
     ],
     "second_judge": [
       {
         "job_index": 1,
         "is_single_specific_job": true,
-        "is_target_role": true,
-        "is_matching_yoe": true,
-        "is_matching_location": true,
-        "approved": true,
-        "reason": "Meets all criteria: target role (AI/ML), matches YOE (2+ years, within 0-2 max limit), location is Jerusalem (Israel), single specific vacancy."
-      },
-      {
-        "job_index": 2,
-        "is_single_specific_job": true,
-        "is_target_role": true,
-        "is_matching_yoe": true,
-        "is_matching_location": true,
-        "approved": true,
-        "reason": "Meets all criteria: target role (AI/ML), matches YOE (2+ years, within 0-2 max limit), location is Ramat Gan (Israel), single specific vacancy."
-      },
-      {
-        "job_index": 3,
-        "is_single_specific_job": true,
-        "is_target_role": true,
-        "is_matching_yoe": true,
-        "is_matching_location": true,
-        "approved": true,
-        "reason": "Meets all criteria: target role (Algorithms), matches YOE (M.Sc./Ph.D. with no minimum YOE), location is Haifa (Israel), single specific vacancy."
-      },
-      {
-        "job_index": 4,
-        "is_single_specific_job": true,
-        "is_target_role": true,
-        "is_matching_yoe": true,
-        "is_matching_location": true,
-        "approved": true,
-        "reason": "Meets all criteria: target role (Algorithms), matches YOE (M.Sc., no minimum YOE), location is Jerusalem (Israel), single specific vacancy."
-      },
-      {
-        "job_index": 5,
-        "is_single_specific_job": true,
         "is_target_role": false,
         "is_matching_yoe": true,
         "is_matching_location": true,
         "approved": false,
-        "reason": "Role is ASIC Design CAD Engineer, which falls under hardware/chip design and is not among the target software/AI roles."
+        "reason": "The role 'ASIC Design CAD Engineer' focuses on hardware design automation/CAD tools, which does not fall under the target software development, AI/ML, or data roles specified in the configuration."
       }
     ],
     "audit_status": "completed"
   },
   "runs": [
-    {
-      "timestamp": "2026-12-13T21:48:53.139034+00:00",
-      "status": "completed",
-      "companies": {
-        "total": 358,
-        "successful_scrapes": 296,
-        "failed_scrapes": 62,
-        "scrape_methods": {
-          "ats_api": 24,
-          "html": 268,
-          "playwright": 4,
-          "unknown": 0
-        },
-        "failure_breakdown": {
-          "403": 24,
-          "Network exception: ConnectionError": 5,
-          "SPA": 6,
-          "LinkedIn": 6,
-          "429": 5,
-          "Network exception: SSLError": 2,
-          "Timeout": 7,
-          "HTTP error 247": 1,
-          "HTTP error 400": 1,
-          "HTTP error 520": 1,
-          "HTTP error 500": 1,
-          "HTTP error 491": 1,
-          "HTTP error 502": 1,
-          "404": 1
-        },
-        "broken_404": [
-          {
-            "name": "Materialspace",
-            "url": "https://materialspace.io/careers"
-          }
-        ]
-      },
-      "filtering": {
-        "candidate_links_found": 548,
-        "unseen_candidates": 462,
-        "skipped_short_description": 0,
-        "rejected_excessive_min_yoe": 140,
-        "rejected_location_gate": 106,
-        "playwright_detail_fetch_cap_hits": 78
-      },
-      "location_rejected_sample": [
-        {
-          "company": "AllCloud",
-          "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
-          "page_location": "București, RO",
-          "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
-          "page_location": "Romania",
-          "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "CloudOps Engineer Other  ·  Full-time  ·  Intermediate",
-          "page_location": "București, RO",
-          "url": "https://allcloud.io/careers/co/romania/0A.57B/cloudops-engineer/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
-          "page_location": "București, RO",
-          "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "Forward Deployed Engineer Professional Services  ·  Full-time  ·  Intermediate",
-          "page_location": "Romania",
-          "url": "https://allcloud.io/careers/co/romania/ED.57F/forward-deployed-engineer/all"
-        }
-      ],
-      "yoe_rejected_sample": [
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "GenAI Security Researcher (UK)",
-          "matched_phrase": "3+ years of",
-          "url": "https://alice.io/positions/position-89_579"
-        },
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "AI Child Safety Researcher",
-          "matched_phrase": "Minimum 5 years of",
-          "url": "https://alice.io/positions/position-38_576"
-        },
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "AI Full-stack Engineer",
-          "matched_phrase": "5+ years",
-          "url": "https://alice.io/positions/position-fe_474"
-        },
-        {
-          "company": "AI21 Labs",
-          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-          "matched_phrase": "3+ years",
-          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
-        },
-        {
-          "company": "AllCloud",
-          "title": "D&A - Generative AI Engineer Professional Services  ·  Full-time  ·  Intermediate",
-          "matched_phrase": "3+ years of experience",
-          "url": "https://allcloud.io/careers/co/israel/90.570/da-generative-ai-engineer/all"
-        }
-      ],
-      "spa_failures_sample": [
-        {
-          "company": "Amazon",
-          "url": "https://www.amazon.jobs/en/search?base_query=&loc_query=Israel&country=ISR",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Elbit Systems Ltd",
-          "url": "https://elbitsystemscareer.com/jobs/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Haat",
-          "url": "https://careers.haat.delivery/open-positions",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Gavish",
-          "url": "https://gavish.com/careers/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Ness",
-          "url": "https://www.ness-tech.co.il/careers/",
-          "reason": "No job links found after rendering"
-        }
-      ],
-      "ai": {
-        "batches_sent": 27,
-        "http_429_count": 0,
-        "circuit_breaker_triggered": false,
-        "approved_jobs": [],
-        "rejected_sample": [
-          {
-            "company": "Alice (Formerly ActiveFence)",
-            "title": "GenAI Security Researcher (UK)",
-            "url": "https://alice.io/positions/position-89_579",
-            "location": "Ramat Gan",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 3+ years of"
-          },
-          {
-            "company": "Alice (Formerly ActiveFence)",
-            "title": "AI Child Safety Researcher",
-            "url": "https://alice.io/positions/position-38_576",
-            "location": "Ramat Gan",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: Minimum 5 years of"
-          },
-          {
-            "company": "Alice (Formerly ActiveFence)",
-            "title": "AI Full-stack Engineer",
-            "url": "https://alice.io/positions/position-fe_474",
-            "location": "Ramat Gan",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years"
-          },
-          {
-            "company": "AI21 Labs",
-            "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-            "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
-            "location": "Tel Aviv",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 3+ years"
-          },
-          {
-            "company": "AllCloud",
-            "title": "D&A - Generative AI Engineer Professional Services  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/israel/90.570/da-generative-ai-engineer/all",
-            "location": "Ra'anana, Israel",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 3+ years of experience"
-          },
-          {
-            "company": "AllCloud",
-            "title": "G&A - IT Specialist IT/IS  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/israel/3B.47E/ga-it-specialist/all",
-            "location": "Ra'anana, Israel",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
-          },
-          {
-            "company": "AllCloud",
-            "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all",
-            "location": "București, RO",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: București, RO"
-          },
-          {
-            "company": "AllCloud",
-            "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all",
-            "location": "Romania",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: Romania"
-          },
-          {
-            "company": "AllCloud",
-            "title": "CloudOps Engineer Other  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/romania/0A.57B/cloudops-engineer/all",
-            "location": "București, RO",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: București, RO"
-          },
-          {
-            "company": "AllCloud",
-            "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
-            "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all",
-            "location": "București, RO",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: București, RO"
-          }
-        ],
-        "final_approved_count": 0
-      },
-      "demoted_false_positives": [],
-      "conclusions": "ריצת הזחילה הנוכחית לא אישרה אף משרה (0 משרות מאושרות), כפי שעולה מתוך השדה final_approved_count. הסיבות המרכזיות לסינון הן דרישות ניסיון מינימליות גבוהות מדי ביחס להגדרת התצורה (max_yoe: 2), אשר פסלו 140 משרות בשלב שער הניסיון, וכן סינון של 106 משרות עקב אי התאמה למיקום (ישראל). בנוסף, קיימות 78 פגיעות בתקרת שליפת הפרטים ב-Playwright ו-62 כישלונות בסריקת אתרים (מתוכם 24 שגיאות 403 ו-6 אתרי SPA שלא החזירו קישורים), מה שמעיד על צווארי בקבוק טכניים משמעותיים באיתור ועיבוד המשרות.",
-      "recommendations": [
-        "יש לטפל ב-24 שגיאות ה-403 וב-6 אתרי ה-SPA שנכשלו (כדון Amazon ו-Elbit) על ידי הוספת מנגנוני עקיפה (Headless Browsing מתקדם או User Agents מעודכנים) כדי להגדיל את כמות המשרות הגולמיות הנאספות.",
-        "מומלץ לבחון מחדש את מדיניות סינון ה-YOE או את רף הניסיון המקסימלי (max_yoe), שכן 140 משרות נפסלו בשער הניסיון, מה שמצמצם דרסטית את מאגר המשרות המתאימות למועמדים מתחילים.",
-        "יש לשפר את מנגנון חילוץ המיקום בדפי הקריירה כדי למנוע פסילה שגויה של משרות רלוונטיות בישראל ולבדוק את 78 החריגים של מגבלת השליפה ב-Playwright (cap hits).",
-        "כדאי להרחיב את מדגמי הבדיקה של משרות ה-AI המרוסקות כדי לוודא שאין משרות ג'וניור תחת הגדרות ניסיון מעורפלות שנופלות בטעות בסינון האוטומטי."
-      ],
-      "second_judge": [],
-      "audit_status": "completed"
-    },
     {
       "timestamp": "2026-12-14T06:53:04.135019+00:00",
       "status": "completed",
@@ -1796,6 +1494,273 @@
           "is_matching_location": true,
           "approved": false,
           "reason": "Role is ASIC Design CAD Engineer, which falls under hardware/chip design and is not among the target software/AI roles."
+        }
+      ],
+      "audit_status": "completed"
+    },
+    {
+      "timestamp": "2026-12-15T01:52:47.533167+00:00",
+      "status": "completed",
+      "companies": {
+        "total": 358,
+        "successful_scrapes": 296,
+        "failed_scrapes": 62,
+        "scrape_methods": {
+          "ats_api": 23,
+          "html": 270,
+          "playwright": 3,
+          "unknown": 0
+        },
+        "failure_breakdown": {
+          "403": 23,
+          "Network exception: ConnectionError": 5,
+          "SPA": 8,
+          "LinkedIn": 6,
+          "429": 8,
+          "Network exception: SSLError": 2,
+          "HTTP error 247": 1,
+          "HTTP error 400": 1,
+          "Timeout": 3,
+          "HTTP error 520": 1,
+          "HTTP error 491": 1,
+          "HTTP error 500": 1,
+          "HTTP error 502": 1,
+          "404": 1
+        },
+        "broken_404": [
+          {
+            "name": "Materialspace",
+            "url": "https://materialspace.io/careers"
+          }
+        ]
+      },
+      "filtering": {
+        "candidate_links_found": 473,
+        "unseen_candidates": 406,
+        "skipped_short_description": 0,
+        "rejected_excessive_min_yoe": 193,
+        "rejected_location_gate": 101,
+        "rejected_closed_posting": 2,
+        "playwright_detail_fetch_cap_hits": 0
+      },
+      "location_rejected_sample": [
+        {
+          "company": "AllCloud",
+          "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
+          "page_location": "București, RO",
+          "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all"
+        },
+        {
+          "company": "AllCloud",
+          "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
+          "page_location": "Romania",
+          "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all"
+        },
+        {
+          "company": "AllCloud",
+          "title": "CloudOps Engineer Other  ·  Full-time  ·  Intermediate",
+          "page_location": "București, RO",
+          "url": "https://allcloud.io/careers/co/romania/0A.57B/cloudops-engineer/all"
+        },
+        {
+          "company": "AllCloud",
+          "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
+          "page_location": "București, RO",
+          "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all"
+        },
+        {
+          "company": "AllCloud",
+          "title": "Forward Deployed Engineer Professional Services  ·  Full-time  ·  Intermediate",
+          "page_location": "Romania",
+          "url": "https://allcloud.io/careers/co/romania/ED.57F/forward-deployed-engineer/all"
+        }
+      ],
+      "yoe_rejected_sample": [
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "GenAI Security Researcher (UK)",
+          "matched_phrase": "3+ years of",
+          "url": "https://alice.io/positions/position-89_579"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "AI Child Safety Researcher",
+          "matched_phrase": "Minimum 5 years of",
+          "url": "https://alice.io/positions/position-38_576"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "AI Full-stack Engineer",
+          "matched_phrase": "5+ years",
+          "url": "https://alice.io/positions/position-fe_474"
+        },
+        {
+          "company": "AI21 Labs",
+          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+          "matched_phrase": "3+ years",
+          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
+        },
+        {
+          "company": "AllCloud",
+          "title": "D&A - Generative AI Engineer Professional Services  ·  Full-time  ·  Intermediate",
+          "matched_phrase": "3+ years of experience",
+          "url": "https://allcloud.io/careers/co/israel/90.570/da-generative-ai-engineer/all"
+        }
+      ],
+      "spa_failures_sample": [
+        {
+          "company": "Amazon",
+          "url": "https://www.amazon.jobs/en/search?base_query=&loc_query=Israel&country=ISR",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Elbit Systems Ltd",
+          "url": "https://elbitsystemscareer.com/jobs/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Haat",
+          "url": "https://careers.haat.delivery/open-positions",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Gavish",
+          "url": "https://gavish.com/careers/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Kendago",
+          "url": "https://www.kendago.com/career/",
+          "reason": "No job links found after rendering"
+        }
+      ],
+      "ai": {
+        "batches_sent": 14,
+        "http_429_count": 0,
+        "circuit_breaker_triggered": false,
+        "approved_jobs": [
+          {
+            "company": "Mobileye",
+            "title": "ASIC Design CAD Engineer",
+            "url": "https://jobs.eu.lever.co/mobileye/d7f78946-7b47-439b-92b7-a18eb2545982",
+            "location": "Haifa, Israel",
+            "experience": "2 years of experience required",
+            "text_snippet": "We are looking for a talented energetic customer-obsessed team player, with knowledge of Logic design environment, scripting experience, and strong self-motivation to develop Tools and Scripts and perform Logic Design flows as part of an ASIC Design CAD Engineer role developing next-generation autonomous vehicles EYQ chips. \n\nWhat will your job look like:\nDevelop and implement design automation tools and scripts.\nPerform logic design flows from high-level design to synthesis and power analysis.\nEvaluate and explore new automation technologies and advocate for efficiency improvements.\nEvaluate "
+          }
+        ],
+        "rejected_sample": [
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "GenAI Security Researcher (UK)",
+            "url": "https://alice.io/positions/position-89_579",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years of"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "AI Child Safety Researcher",
+            "url": "https://alice.io/positions/position-38_576",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: Minimum 5 years of"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "AI Full-stack Engineer",
+            "url": "https://alice.io/positions/position-fe_474",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years"
+          },
+          {
+            "company": "AI21 Labs",
+            "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+            "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
+            "location": "Tel Aviv",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years"
+          },
+          {
+            "company": "AllCloud",
+            "title": "D&A - Generative AI Engineer Professional Services  ·  Full-time  ·  Intermediate",
+            "url": "https://allcloud.io/careers/co/israel/90.570/da-generative-ai-engineer/all",
+            "location": "Ra'anana, Israel",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years of experience"
+          },
+          {
+            "company": "AllCloud",
+            "title": "G&A - IT Specialist IT/IS  ·  Full-time  ·  Intermediate",
+            "url": "https://allcloud.io/careers/co/israel/3B.47E/ga-it-specialist/all",
+            "location": "Ra'anana, Israel",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
+          },
+          {
+            "company": "AllCloud",
+            "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
+            "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all",
+            "location": "București, RO",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: București, RO"
+          },
+          {
+            "company": "AllCloud",
+            "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
+            "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all",
+            "location": "Romania",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: Romania"
+          },
+          {
+            "company": "AllCloud",
+            "title": "CloudOps Engineer Other  ·  Full-time  ·  Intermediate",
+            "url": "https://allcloud.io/careers/co/romania/0A.57B/cloudops-engineer/all",
+            "location": "București, RO",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: București, RO"
+          },
+          {
+            "company": "AllCloud",
+            "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
+            "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all",
+            "location": "București, RO",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: București, RO"
+          }
+        ],
+        "final_approved_count": 0
+      },
+      "demoted_false_positives": [
+        {
+          "company": "Mobileye",
+          "title": "ASIC Design CAD Engineer",
+          "url": "https://jobs.eu.lever.co/mobileye/d7f78946-7b47-439b-92b7-a18eb2545982",
+          "location": "Haifa, Israel",
+          "experience": "2 years of experience required",
+          "text_snippet": "We are looking for a talented energetic customer-obsessed team player, with knowledge of Logic design environment, scripting experience, and strong self-motivation to develop Tools and Scripts and perform Logic Design flows as part of an ASIC Design CAD Engineer role developing next-generation autonomous vehicles EYQ chips. \n\nWhat will your job look like:\nDevelop and implement design automation tools and scripts.\nPerform logic design flows from high-level design to synthesis and power analysis.\nEvaluate and explore new automation technologies and advocate for efficiency improvements.\nEvaluate ",
+          "reason": "The role 'ASIC Design CAD Engineer' focuses on hardware design automation/CAD tools, which does not fall under the target software development, AI/ML, or data roles specified in the configuration.",
+          "failed_checks": [
+            "is_target_role"
+          ]
+        }
+      ],
+      "conclusions": "ריצת הזחילה מציגה צוואר בקבוק משמעותי ביכולת העיבוד של אתרי SPA (כגון Amazon ו-Elbit) ובחסמי מיקום וניסיון (193 משרות נדחו עקב דרישת ניסיון גבוהה ו-101 עקב מיקום). משרת ה-Approved היחידה שנמצאה נפסלה בסופו של דבר בשל אי-התאמה לתפקידי היעד (חומרת ASIC/CAD במקום פיתוח תוכנה).",
+      "recommendations": [
+        "יש לשפר את מנגנון הרינדור לאתרי SPA (כגון Amazon ו-Elbit) המציגים כישלונות חוזרים ולא מחזירים קישורים למשרות.",
+        "מומלץ לעדכן את מילות המפתח וסינון ה-AI כך שדרישות תפקיד כמו חומרת ASIC/CAD ייסננו מראש ולא יגיעו לרשימת המשרות המאושרות.",
+        "יש לבחון את תצורת הסינון של שער ה-YOE והמיקום כדי לוודא שלא מתפספסות משרות רלוונטיות לתפקידי פיתוח ג'וניור בישראל."
+      ],
+      "second_judge": [
+        {
+          "job_index": 1,
+          "is_single_specific_job": true,
+          "is_target_role": false,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": false,
+          "reason": "The role 'ASIC Design CAD Engineer' focuses on hardware design automation/CAD tools, which does not fall under the target software development, AI/ML, or data roles specified in the configuration."
         }
       ],
       "audit_status": "completed"
