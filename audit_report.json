@@ -1,39 +1,38 @@
 {
   "last_run": {
-    "timestamp": "2026-12-16T14:42:05.377890+00:00",
+    "timestamp": "2026-12-16T17:27:35.800466+00:00",
     "status": "completed",
     "companies": {
       "total": 358,
-      "successful_scrapes": 297,
-      "failed_scrapes": 61,
+      "successful_scrapes": 301,
+      "failed_scrapes": 57,
       "scrape_methods": {
-        "ats_api": 22,
-        "html": 272,
+        "ats_api": 25,
+        "html": 273,
         "playwright": 3,
         "unknown": 0
       },
       "failure_breakdown": {
         "403": 22,
+        "SPA": 8,
         "Network exception: ConnectionError": 5,
-        "SPA": 7,
         "LinkedIn": 6,
-        "429": 10,
+        "429": 7,
         "Network exception: SSLError": 2,
         "HTTP error 247": 1,
-        "HTTP error 202": 1,
         "HTTP error 400": 1,
-        "Timeout": 4,
+        "Timeout": 3,
         "HTTP error 491": 1,
         "HTTP error 502": 1
       },
       "broken_404": []
     },
     "filtering": {
-      "candidate_links_found": 503,
-      "unseen_candidates": 436,
+      "candidate_links_found": 518,
+      "unseen_candidates": 446,
       "skipped_short_description": 0,
-      "rejected_excessive_min_yoe": 199,
-      "rejected_location_gate": 96,
+      "rejected_excessive_min_yoe": 205,
+      "rejected_location_gate": 97,
       "rejected_closed_posting": 2,
       "playwright_detail_fetch_cap_hits": 0
     },
@@ -71,6 +70,12 @@
     ],
     "yoe_rejected_sample": [
       {
+        "company": "AI21 Labs",
+        "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+        "matched_phrase": "3+ years",
+        "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
+      },
+      {
         "company": "Alice (Formerly ActiveFence)",
         "title": "GenAI Security Researcher (UK)",
         "matched_phrase": "3+ years of",
@@ -87,12 +92,6 @@
         "title": "AI Full-stack Engineer",
         "matched_phrase": "5+ years",
         "url": "https://alice.io/positions/position-fe_474"
-      },
-      {
-        "company": "AI21 Labs",
-        "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-        "matched_phrase": "3+ years",
-        "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
       },
       {
         "company": "apple",
@@ -113,6 +112,11 @@
         "reason": "No job links found after rendering"
       },
       {
+        "company": "Gavish",
+        "url": "https://gavish.com/careers/",
+        "reason": "No job links found after rendering"
+      },
+      {
         "company": "Haat",
         "url": "https://careers.haat.delivery/open-positions",
         "reason": "No job links found after rendering"
@@ -121,52 +125,22 @@
         "company": "Kendago",
         "url": "https://www.kendago.com/career/",
         "reason": "No job links found after rendering"
-      },
-      {
-        "company": "Ness",
-        "url": "https://www.ness-tech.co.il/careers/",
-        "reason": "No job links found after rendering"
       }
     ],
     "ai": {
       "batches_sent": 18,
       "http_429_count": 0,
       "circuit_breaker_triggered": false,
-      "approved_jobs": [
-        {
-          "company": "Mobileye",
-          "title": "Experienced Deep Learning Algorithm Developer – Object Perception Group",
-          "url": "https://jobs.eu.lever.co/mobileye/de4739b8-eda9-4262-ae5b-c3ee15d86a3c",
-          "location": "Jerusalem",
-          "experience": "Requires at least 2 years of industry experience.",
-          "text_snippet": "We are looking for an experienced Deep Learning Algorithm Developer to join one of our teams developing perception technologies for autonomous driving.\nOur group tackles diverse challenges — from object detection and scene understanding to 3D perception — using large-scale, real-world in-house datasets and state-of-the-art deep learning models.\n\nWhat will your job look like:\nDevelop and train neural networks\nfor complex perception tasks in real-world driving environments.\nDesign\nand analyze deep learning pipelines\n, from data to deployment.\nCollaborate\nwith algorithm, software, and data expert"
-        },
-        {
-          "company": "Mobileye",
-          "title": "Junior DFT Engineer",
-          "url": "https://jobs.eu.lever.co/mobileye/618a3df6-c072-4688-b518-bd9bef588a88",
-          "location": "Haifa",
-          "experience": "Junior role, requires at least 2 years of experience.",
-          "text_snippet": "Mobileye's Automated Driving group in Haifa is looking for a Junior DFT Engineer. \nThis is an exciting opportunity to join a team of highly talented engineers, working on one of the most cutting edge technologies - Autonomous Vehicle (AV) SoC.\n \nAt Mobileye's Automated Driving group, we know that the idea of a fully autonomous car is no longer science fiction, but a reality that we are creating! \nWe have spent more than 15 years developing the world's most Advanced Driver Assistance Systems (ADAS) and we are now leading the computer vision and machine learning domain, reaching fully automated "
-        },
-        {
-          "company": "Mobileye",
-          "title": "Machine Learning Algorithm Engineer | Learned-Policy Group",
-          "url": "https://jobs.eu.lever.co/mobileye/01a16cde-2ce4-4c80-a6df-fe56bc223816",
-          "location": "Jerusalem",
-          "experience": "Requires 2+ years of hands-on industry experience.",
-          "text_snippet": "Build the algorithms that teach an autonomous vehicle how to drive.\nThe Learned-Policy Group develops machine learning algorithms that guide an autonomous vehicle through complex, interactive driving scenarios—deciding how to navigate, respond to other road users, and make safe, natural progress.\nThis is a rare opportunity to work on one of the most challenging real-world applications of machine learning. The distance between an idea, a trained model, and a vehicle driving based on your work is exceptionally short: you will analyze data, improve models, evaluate their behavior in closed-loop s"
-        },
-        {
-          "company": "Logica-it",
-          "title": "מפתח/ת תוכנה",
-          "url": "https://logica-it.com/jobs/22148308/",
-          "location": "Jerusalem, Israel",
-          "experience": "Accepts students from 2nd year onwards or equivalent technical training without strict multi-year experience minimum",
-          "text_snippet": "הזדמנות להצטרף לתפקיד מפתח תוכנה העוסק בפיתוח ובפתרונות מידע ונתונים.\nמה בתפקיד?\nפיתוח תוכנה ויישום פתרונות בתחום מערכות המידע.\nעבודה עם נתונים, דוחות וכלי BI.\nתכנון ובנייה של תהליכי ETL ומודלים אנליטיים.\nדרישות חובה\nניסיון עדכני בתפקיד מפתח תוכנה, מהנדס/ת תוכנה, מתכנת/ת, מפתח/ת אפליקציות או תוכניתן/ית.\nלימודים אקדמיים לתואר ראשון במדעי המחשב או בהנדסת תוכנה, החל משנה ב׳ ומעלה, או הכשרה טכנולוגית שקולה.\nאפשרות להכרה גם בתואר רלוונטי אחר, הנדסאות מחשבים או טכנולוגיה, קורסים מתקדמים במערכות מידע או ניסיון טכנולוגי ביחידה טכנולוגית.\nיתרון משמעותי\nניסיון בכתיבת שאילתות SQL ובאופטימיזציית ביצועים.\n"
-        }
-      ],
+      "approved_jobs": [],
       "rejected_sample": [
+        {
+          "company": "AI21 Labs",
+          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
+          "location": "Tel Aviv",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: 3+ years"
+        },
         {
           "company": "Alice (Formerly ActiveFence)",
           "title": "GenAI Security Researcher (UK)",
@@ -190,14 +164,6 @@
           "location": "Ramat Gan",
           "rejection_stage": "experience_gate",
           "reason": "Minimum YOE exceeds 2: 5+ years"
-        },
-        {
-          "company": "AI21 Labs",
-          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
-          "location": "Tel Aviv",
-          "rejection_stage": "experience_gate",
-          "reason": "Minimum YOE exceeds 2: 3+ years"
         },
         {
           "company": "apple",
@@ -248,318 +214,19 @@
           "reason": "Minimum YOE exceeds 2: 5+ years of experience"
         }
       ],
-      "final_approved_count": 4
+      "final_approved_count": 0
     },
     "demoted_false_positives": [],
-    "conclusions": "ריצת הזחילה מציגה שיעור הצלחה גבוה בגירוד אתרים (297 מתוך 358 חברות), אך סובלת מצווארי בקבוק משמעותיים: 61 כישלונות גרוד (בעיקר שגיאות 403 וחסמי SPA) וכן סינון יתר חמור בשער המיקום (96 משרות נדחו עקב זיהוי מיקום שגוי, כגון AllCloud ברומניה) ובשער הניסיון (199 משרות).",
+    "conclusions": "הרן פעל בצורה תקינה בסך הכל והקפיד על סינון משרות שאינן עומדות בדרישות הניסיון (Max YOE: 2) או המיקום (ישראל). עם זאת, קיימת בעיית צוואר בקבוק משמעותית בערוצי ה-SPA (כגון אמזון ואלביט) שבהם לא נמצאו קישורים למשרות כלל, וכן כשלים בגישת אתרים (שגיאות 403 ו-429) שמנעו סריקה של כ-57 חברות.",
     "recommendations": [
-      "יש לשפר את מנגנון זיהוי ה-SPA ואת הטיפול בשגיאות 403 (כגון שילוב פרוקסי או Playwright אוטומטי), לאור 61 כישלונות גירוד ו-7 כשלונות SPA שנמדדו.",
-      "יש לתקן את שער מיון המיקום (Location Gate) כדי למנוע דחייה שגויה של משרות רלוונטיות או הכללת משרות מחוץ לישראל (כפי שנצפה בדגימת AllCloud ברומניה).",
-      "מומלץ להרחיב את טווח שער הניסיון (YOE) או לשפר את ניתוח הטקסט של המשרות, שכן 199 משרות נדחו בשלב זה, מה שמצמצם משמעותית את כמות המשרות המאושרות.",
-      "יש להוסיף מנגנון התמודדות עם חסימות קצב (Rate Limiting / HTTP 429) ומניעת כשלונות חיבור (ConnectionError) שפגעו ب-17 חברות בסך הכל."
+      "יש לשפר את מנגנון הרינדור והחלצת הקישורים עבור אתרי SPA (כגון Amazon ו-Elbit) שבהם התקבלו שגיאות 'No job links found after rendering'.",
+      "מומלץ להוסיף מנגנון התמודדות עם חסימות (Anti-bot / Rate Limiting) כדי לצמצם את מספר שגיאות ה-403 וה-429 שמנעו סריקה מוצלחת של 57 חברות.",
+      "יש לבחון את מדיניות סינון המיקום במקרים שבהם חברות כמו AllCloud מציגות משרות מחוץ לישראל (רומניה), כדי לוודא ששער הסינון עובד بكفاءة מוקדמת ככל האפשר."
     ],
-    "second_judge": [
-      {
-        "job_index": 1,
-        "is_single_specific_job": true,
-        "is_target_role": true,
-        "is_matching_yoe": true,
-        "is_matching_location": true,
-        "approved": true,
-        "reason": "Meets all criteria: target role AI/ML, location Jerusalem (Israel), 2 years experience matches max_yoe=2."
-      },
-      {
-        "job_index": 2,
-        "is_single_specific_job": true,
-        "is_target_role": true,
-        "is_matching_yoe": true,
-        "is_matching_location": true,
-        "approved": true,
-        "reason": "Meets all criteria: junior role in target role, location Haifa (Israel), 2 years experience matches max_yoe=2."
-      },
-      {
-        "job_index": 3,
-        "is_single_specific_job": true,
-        "is_target_role": true,
-        "is_matching_yoe": true,
-        "is_matching_location": true,
-        "approved": true,
-        "reason": "Meets all criteria: target role AI/ML, location Jerusalem (Israel), 2+ years experience matches range."
-      },
-      {
-        "job_index": 4,
-        "is_single_specific_job": true,
-        "is_target_role": true,
-        "is_matching_yoe": true,
-        "is_matching_location": true,
-        "approved": true,
-        "reason": "Meets all criteria: target role Software Development, location Jerusalem, Israel, accepts students/juniors."
-      }
-    ],
+    "second_judge": [],
     "audit_status": "completed"
   },
   "runs": [
-    {
-      "timestamp": "2026-12-15T18:24:36.181742+00:00",
-      "status": "completed",
-      "companies": {
-        "total": 358,
-        "successful_scrapes": 275,
-        "failed_scrapes": 83,
-        "scrape_methods": {
-          "ats_api": 23,
-          "html": 249,
-          "playwright": 3,
-          "unknown": 0
-        },
-        "failure_breakdown": {
-          "403": 25,
-          "SPA": 23,
-          "Network exception: ConnectionError": 5,
-          "HTTP error 405": 1,
-          "429": 11,
-          "LinkedIn": 6,
-          "Timeout": 6,
-          "HTTP error 247": 1,
-          "HTTP error 400": 1,
-          "Network exception: SSLError": 2,
-          "HTTP error 491": 1,
-          "HTTP error 202": 1
-        },
-        "broken_404": []
-      },
-      "filtering": {
-        "candidate_links_found": 442,
-        "unseen_candidates": 372,
-        "skipped_short_description": 0,
-        "rejected_excessive_min_yoe": 182,
-        "rejected_location_gate": 90,
-        "rejected_closed_posting": 1,
-        "playwright_detail_fetch_cap_hits": 0
-      },
-      "location_rejected_sample": [
-        {
-          "company": "AllCloud",
-          "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
-          "page_location": "București, RO",
-          "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
-          "page_location": "Romania",
-          "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "CloudOps Engineer Other  ·  Full-time  ·  Intermediate",
-          "page_location": "București, RO",
-          "url": "https://allcloud.io/careers/co/romania/0A.57B/cloudops-engineer/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
-          "page_location": "București, RO",
-          "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "Forward Deployed Engineer Professional Services  ·  Full-time  ·  Intermediate",
-          "page_location": "Romania",
-          "url": "https://allcloud.io/careers/co/romania/ED.57F/forward-deployed-engineer/all"
-        }
-      ],
-      "yoe_rejected_sample": [
-        {
-          "company": "AI21 Labs",
-          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-          "matched_phrase": "3+ years",
-          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
-        },
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "GenAI Security Researcher (UK)",
-          "matched_phrase": "3+ years of",
-          "url": "https://alice.io/positions/position-89_579"
-        },
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "AI Child Safety Researcher",
-          "matched_phrase": "Minimum 5 years of",
-          "url": "https://alice.io/positions/position-38_576"
-        },
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "AI Full-stack Engineer",
-          "matched_phrase": "5+ years",
-          "url": "https://alice.io/positions/position-fe_474"
-        },
-        {
-          "company": "apple",
-          "title": "Firmware Bluetooth Engineer",
-          "matched_phrase": "5+ years of",
-          "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR"
-        }
-      ],
-      "spa_failures_sample": [
-        {
-          "company": "Amazon",
-          "url": "https://www.amazon.jobs/en/search?base_query=&loc_query=Israel&country=ISR",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Amarel",
-          "url": "https://www.amarel.net/careers1/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "abra",
-          "url": "https://www.abra-it.com/en/career/",
-          "reason": "Error: Page.goto: net::ERR_ABORTED at https://www.abra-it.com/en/career/\nCall log:\n  - navigating to \"https://www.abra-it.com/en/career/\", waiting until \"domcontentloaded\"\n"
-        },
-        {
-          "company": "Bringup",
-          "url": "https://bringup.io/come-work-with-us/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Cato Networks",
-          "url": "https://www.catonetworks.com/careers/",
-          "reason": "No job links found after rendering"
-        }
-      ],
-      "ai": {
-        "batches_sent": 13,
-        "http_429_count": 0,
-        "circuit_breaker_triggered": false,
-        "approved_jobs": [
-          {
-            "company": "Mobileye",
-            "title": "Experienced Deep Learning Algorithm Developer – Object Perception Group",
-            "url": "https://jobs.eu.lever.co/mobileye/de4739b8-eda9-4262-ae5b-c3ee15d86a3c",
-            "location": "Jerusalem, Israel",
-            "experience": "Requires at least 2 years of industry experience.",
-            "text_snippet": "We are looking for an experienced Deep Learning Algorithm Developer to join one of our teams developing perception technologies for autonomous driving.\nOur group tackles diverse challenges — from object detection and scene understanding to 3D perception — using large-scale, real-world in-house datasets and state-of-the-art deep learning models.\n\nWhat will your job look like:\nDevelop and train neural networks\nfor complex perception tasks in real-world driving environments.\nDesign\nand analyze deep learning pipelines\n, from data to deployment.\nCollaborate\nwith algorithm, software, and data expert"
-          }
-        ],
-        "rejected_sample": [
-          {
-            "company": "AI21 Labs",
-            "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-            "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
-            "location": "Tel Aviv",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 3+ years"
-          },
-          {
-            "company": "Alice (Formerly ActiveFence)",
-            "title": "GenAI Security Researcher (UK)",
-            "url": "https://alice.io/positions/position-89_579",
-            "location": "Ramat Gan",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 3+ years of"
-          },
-          {
-            "company": "Alice (Formerly ActiveFence)",
-            "title": "AI Child Safety Researcher",
-            "url": "https://alice.io/positions/position-38_576",
-            "location": "Ramat Gan",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: Minimum 5 years of"
-          },
-          {
-            "company": "Alice (Formerly ActiveFence)",
-            "title": "AI Full-stack Engineer",
-            "url": "https://alice.io/positions/position-fe_474",
-            "location": "Ramat Gan",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years"
-          },
-          {
-            "company": "apple",
-            "title": "Firmware Bluetooth Engineer",
-            "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR",
-            "location": "Haifa",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of"
-          },
-          {
-            "company": "apple",
-            "title": "ASIC Logic Design Engineer for Wireless Group",
-            "url": "https://jobs.apple.com/en-il/details/200697691-0865/asic-logic-design-engineer-for-wireless-group?team=HRDWR",
-            "location": "Herzliya",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
-          },
-          {
-            "company": "apple",
-            "title": "Q - Machine Learning Data Researcher",
-            "url": "https://jobs.apple.com/en-il/details/200665429-0865/q-machine-learning-data-researcher?team=MLAI",
-            "location": "Herzliya",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of industry"
-          },
-          {
-            "company": "apple",
-            "title": "BT MAC System Engineer",
-            "url": "https://jobs.apple.com/en-il/details/200697045-1451/bt-mac-system-engineer?team=HRDWR",
-            "location": "Haifa",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of"
-          },
-          {
-            "company": "apple",
-            "title": "BT MAC System Engineer",
-            "url": "https://jobs.apple.com/en-il/details/200697045-0865/bt-mac-system-engineer?team=HRDWR",
-            "location": "Herzliya",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of"
-          },
-          {
-            "company": "apple",
-            "title": "PHY Firmware Design & Development Engineer",
-            "url": "https://jobs.apple.com/en-il/details/200696454-0881/phy-firmware-design-development-engineer?team=HRDWR",
-            "location": "Israel",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
-          }
-        ],
-        "final_approved_count": 0
-      },
-      "demoted_false_positives": [
-        {
-          "company": "Mobileye",
-          "title": "Experienced Deep Learning Algorithm Developer – Object Perception Group",
-          "url": "https://jobs.eu.lever.co/mobileye/de4739b8-eda9-4262-ae5b-c3ee15d86a3c",
-          "location": "Jerusalem, Israel",
-          "experience": "Requires at least 2 years of industry experience.",
-          "text_snippet": "We are looking for an experienced Deep Learning Algorithm Developer to join one of our teams developing perception technologies for autonomous driving.\nOur group tackles diverse challenges — from object detection and scene understanding to 3D perception — using large-scale, real-world in-house datasets and state-of-the-art deep learning models.\n\nWhat will your job look like:\nDevelop and train neural networks\nfor complex perception tasks in real-world driving environments.\nDesign\nand analyze deep learning pipelines\n, from data to deployment.\nCollaborate\nwith algorithm, software, and data expert",
-          "reason": "The job title contains 'Experienced' and the text specifies 2 years of experience, but the config max_yoe is 2 and the title explicitly denotes a non-entry/seniority level with 'Experienced Deep Learning Algorithm Developer', violating the strict seniority restriction for max_yoe <= 2.",
-          "failed_checks": [
-            "is_matching_yoe"
-          ]
-        }
-      ],
-      "conclusions": "בדיקת ה-funnel מעידה על בעיות מרכזיות בזיהוי משרות וסינון: משרה אחת שאושרה על ידי ה-AI נפסלת בשל מילות בכירות בתפקיד למרות דרישת ניסיון גבולית (2 שנים), וקיימת נפילה משמעותית בקידוד עמודים דינמיים (SPA failures) ובחסימות אתרים (כגון 403 ו-429). בנוסף, משרות רבות נפסלות בגלל דרישות ניסיון מינימליות מעבר לטווח שהוגדר.",
-      "recommendations": [
-        "יש לעדכן את מנגנון הסינון כך שידחה באופן אוטומטי משרות הכוללות מילות בכירות (כגון Experienced, Senior) כאשר מוגדר max_yoe נמוך מ-2, כדי למנוע טעויות אישור של ה-AI.",
-        "נדרש לשפר את מנגנון הרינדור עבור אתרי SPA (כגון Amazon ו-Cato Networks) שנכשלו באיסוף המשרות, מאחר ונמדדו 23 כישלונות מסוג זה.",
-        "מומלץ לטפל בחסימות ה-HTTP (כגון קודי 403 ו-429 המונים יחד 36 שגיאות) באמצעות הוספת השהיות (throttling) וסבב כתובות IP או פרוקסי.",
-        "לבדוק את תקינות הגדרות ה-Location Gate, שכן 90 משרות נפסלו בגינו, ולהבטיח שמיקומים בישראל אינם נדחים בשוגג."
-      ],
-      "second_judge": [
-        {
-          "job_index": 1,
-          "is_single_specific_job": true,
-          "is_target_role": true,
-          "is_matching_yoe": false,
-          "is_matching_location": true,
-          "approved": false,
-          "reason": "The job title contains 'Experienced' and the text specifies 2 years of experience, but the config max_yoe is 2 and the title explicitly denotes a non-entry/seniority level with 'Experienced Deep Learning Algorithm Developer', violating the strict seniority restriction for max_yoe <= 2."
-        }
-      ],
-      "audit_status": "completed"
-    },
     {
       "timestamp": "2026-12-16T02:29:41.062210+00:00",
       "status": "completed",
@@ -1587,6 +1254,233 @@
           "reason": "Meets all criteria: target role Software Development, location Jerusalem, Israel, accepts students/juniors."
         }
       ],
+      "audit_status": "completed"
+    },
+    {
+      "timestamp": "2026-12-16T17:27:35.800466+00:00",
+      "status": "completed",
+      "companies": {
+        "total": 358,
+        "successful_scrapes": 301,
+        "failed_scrapes": 57,
+        "scrape_methods": {
+          "ats_api": 25,
+          "html": 273,
+          "playwright": 3,
+          "unknown": 0
+        },
+        "failure_breakdown": {
+          "403": 22,
+          "SPA": 8,
+          "Network exception: ConnectionError": 5,
+          "LinkedIn": 6,
+          "429": 7,
+          "Network exception: SSLError": 2,
+          "HTTP error 247": 1,
+          "HTTP error 400": 1,
+          "Timeout": 3,
+          "HTTP error 491": 1,
+          "HTTP error 502": 1
+        },
+        "broken_404": []
+      },
+      "filtering": {
+        "candidate_links_found": 518,
+        "unseen_candidates": 446,
+        "skipped_short_description": 0,
+        "rejected_excessive_min_yoe": 205,
+        "rejected_location_gate": 97,
+        "rejected_closed_posting": 2,
+        "playwright_detail_fetch_cap_hits": 0
+      },
+      "location_rejected_sample": [
+        {
+          "company": "AllCloud",
+          "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
+          "page_location": "București, RO",
+          "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all"
+        },
+        {
+          "company": "AllCloud",
+          "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
+          "page_location": "Romania",
+          "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all"
+        },
+        {
+          "company": "AllCloud",
+          "title": "CloudOps Engineer Other  ·  Full-time  ·  Intermediate",
+          "page_location": "București, RO",
+          "url": "https://allcloud.io/careers/co/romania/0A.57B/cloudops-engineer/all"
+        },
+        {
+          "company": "AllCloud",
+          "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
+          "page_location": "București, RO",
+          "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all"
+        },
+        {
+          "company": "AllCloud",
+          "title": "Forward Deployed Engineer Professional Services  ·  Full-time  ·  Intermediate",
+          "page_location": "Romania",
+          "url": "https://allcloud.io/careers/co/romania/ED.57F/forward-deployed-engineer/all"
+        }
+      ],
+      "yoe_rejected_sample": [
+        {
+          "company": "AI21 Labs",
+          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+          "matched_phrase": "3+ years",
+          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "GenAI Security Researcher (UK)",
+          "matched_phrase": "3+ years of",
+          "url": "https://alice.io/positions/position-89_579"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "AI Child Safety Researcher",
+          "matched_phrase": "Minimum 5 years of",
+          "url": "https://alice.io/positions/position-38_576"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "AI Full-stack Engineer",
+          "matched_phrase": "5+ years",
+          "url": "https://alice.io/positions/position-fe_474"
+        },
+        {
+          "company": "apple",
+          "title": "Firmware Bluetooth Engineer",
+          "matched_phrase": "5+ years of",
+          "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR"
+        }
+      ],
+      "spa_failures_sample": [
+        {
+          "company": "Amazon",
+          "url": "https://www.amazon.jobs/en/search?base_query=&loc_query=Israel&country=ISR",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Elbit Systems Ltd",
+          "url": "https://elbitsystemscareer.com/jobs/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Gavish",
+          "url": "https://gavish.com/careers/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Haat",
+          "url": "https://careers.haat.delivery/open-positions",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Kendago",
+          "url": "https://www.kendago.com/career/",
+          "reason": "No job links found after rendering"
+        }
+      ],
+      "ai": {
+        "batches_sent": 18,
+        "http_429_count": 0,
+        "circuit_breaker_triggered": false,
+        "approved_jobs": [],
+        "rejected_sample": [
+          {
+            "company": "AI21 Labs",
+            "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+            "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
+            "location": "Tel Aviv",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "GenAI Security Researcher (UK)",
+            "url": "https://alice.io/positions/position-89_579",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years of"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "AI Child Safety Researcher",
+            "url": "https://alice.io/positions/position-38_576",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: Minimum 5 years of"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "AI Full-stack Engineer",
+            "url": "https://alice.io/positions/position-fe_474",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years"
+          },
+          {
+            "company": "apple",
+            "title": "Firmware Bluetooth Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR",
+            "location": "Haifa",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          },
+          {
+            "company": "apple",
+            "title": "ASIC Logic Design Engineer for Wireless Group",
+            "url": "https://jobs.apple.com/en-il/details/200697691-0865/asic-logic-design-engineer-for-wireless-group?team=HRDWR",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
+          },
+          {
+            "company": "apple",
+            "title": "Machine Learning Data Researcher - Q",
+            "url": "https://jobs.apple.com/en-il/details/200665429-0865/machine-learning-data-researcher-q?team=MLAI",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of industry"
+          },
+          {
+            "company": "apple",
+            "title": "BT MAC System Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697045-1451/bt-mac-system-engineer?team=HRDWR",
+            "location": "Haifa",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          },
+          {
+            "company": "apple",
+            "title": "BT MAC System Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697045-0865/bt-mac-system-engineer?team=HRDWR",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          },
+          {
+            "company": "apple",
+            "title": "PHY Firmware Design & Development Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200696454-0881/phy-firmware-design-development-engineer?team=HRDWR",
+            "location": "Israel",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
+          }
+        ],
+        "final_approved_count": 0
+      },
+      "demoted_false_positives": [],
+      "conclusions": "הרן פעל בצורה תקינה בסך הכל והקפיד על סינון משרות שאינן עומדות בדרישות הניסיון (Max YOE: 2) או המיקום (ישראל). עם זאת, קיימת בעיית צוואר בקבוק משמעותית בערוצי ה-SPA (כגון אמזון ואלביט) שבהם לא נמצאו קישורים למשרות כלל, וכן כשלים בגישת אתרים (שגיאות 403 ו-429) שמנעו סריקה של כ-57 חברות.",
+      "recommendations": [
+        "יש לשפר את מנגנון הרינדור והחלצת הקישורים עבור אתרי SPA (כגון Amazon ו-Elbit) שבהם התקבלו שגיאות 'No job links found after rendering'.",
+        "מומלץ להוסיף מנגנון התמודדות עם חסימות (Anti-bot / Rate Limiting) כדי לצמצם את מספר שגיאות ה-403 וה-429 שמנעו סריקה מוצלחת של 57 חברות.",
+        "יש לבחון את מדיניות סינון המיקום במקרים שבהם חברות כמו AllCloud מציגות משרות מחוץ לישראל (רומניה), כדי לוודא ששער הסינון עובד بكفاءة מוקדמת ככל האפשר."
+      ],
+      "second_judge": [],
       "audit_status": "completed"
     }
   ]
