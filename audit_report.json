@@ -1,38 +1,37 @@
 {
   "last_run": {
-    "timestamp": "2026-12-19T06:36:31.595228+00:00",
+    "timestamp": "2026-12-19T10:59:13.612147+00:00",
     "status": "completed",
     "companies": {
       "total": 358,
-      "successful_scrapes": 278,
-      "failed_scrapes": 80,
+      "successful_scrapes": 297,
+      "failed_scrapes": 61,
       "scrape_methods": {
         "ats_api": 22,
-        "html": 254,
+        "html": 273,
         "playwright": 2,
         "unknown": 0
       },
       "failure_breakdown": {
         "403": 22,
         "Network exception: ConnectionError": 5,
-        "SPA": 23,
+        "SPA": 7,
         "LinkedIn": 6,
         "429": 11,
         "Network exception: SSLError": 2,
-        "Blocked by server (HTTP 503)": 1,
         "HTTP error 247": 1,
-        "Timeout": 6,
         "HTTP error 400": 1,
+        "Timeout": 4,
         "HTTP error 491": 1,
-        "HTTP error 202": 1
+        "HTTP error 502": 1
       },
       "broken_404": []
     },
     "filtering": {
-      "candidate_links_found": 466,
-      "unseen_candidates": 401,
+      "candidate_links_found": 496,
+      "unseen_candidates": 422,
       "skipped_short_description": 0,
-      "rejected_excessive_min_yoe": 186,
+      "rejected_excessive_min_yoe": 200,
       "rejected_location_gate": 90,
       "rejected_closed_posting": 1,
       "playwright_detail_fetch_cap_hits": 0
@@ -77,59 +76,59 @@
         "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
       },
       {
+        "company": "Alice (Formerly ActiveFence)",
+        "title": "GenAI Security Researcher (UK)",
+        "matched_phrase": "3+ years of",
+        "url": "https://alice.io/positions/position-89_579"
+      },
+      {
+        "company": "Alice (Formerly ActiveFence)",
+        "title": "AI Child Safety Researcher",
+        "matched_phrase": "Minimum 5 years of",
+        "url": "https://alice.io/positions/position-38_576"
+      },
+      {
+        "company": "Alice (Formerly ActiveFence)",
+        "title": "AI Full-stack Engineer",
+        "matched_phrase": "5+ years",
+        "url": "https://alice.io/positions/position-fe_474"
+      },
+      {
         "company": "apple",
         "title": "Firmware Bluetooth Engineer",
         "matched_phrase": "5+ years of",
         "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR"
-      },
-      {
-        "company": "apple",
-        "title": "ASIC Logic Design Engineer for Wireless Group",
-        "matched_phrase": "5+ years of hands-on",
-        "url": "https://jobs.apple.com/en-il/details/200697691-0865/asic-logic-design-engineer-for-wireless-group?team=HRDWR"
-      },
-      {
-        "company": "apple",
-        "title": "Machine Learning Data Researcher - Q",
-        "matched_phrase": "5+ years of industry",
-        "url": "https://jobs.apple.com/en-il/details/200665429-0865/machine-learning-data-researcher-q?team=MLAI"
-      },
-      {
-        "company": "apple",
-        "title": "BT MAC System Engineer",
-        "matched_phrase": "5+ years of",
-        "url": "https://jobs.apple.com/en-il/details/200697045-1451/bt-mac-system-engineer?team=HRDWR"
       }
     ],
     "spa_failures_sample": [
-      {
-        "company": "abra",
-        "url": "https://www.abra-it.com/en/career/",
-        "reason": "No job links found after rendering"
-      },
-      {
-        "company": "Amarel",
-        "url": "https://www.amarel.net/careers1/",
-        "reason": "No job links found after rendering"
-      },
       {
         "company": "Amazon",
         "url": "https://www.amazon.jobs/en/search?base_query=&loc_query=Israel&country=ISR",
         "reason": "No job links found after rendering"
       },
       {
-        "company": "Bringup",
-        "url": "https://bringup.io/come-work-with-us/",
+        "company": "Elbit Systems Ltd",
+        "url": "https://elbitsystemscareer.com/jobs/",
         "reason": "No job links found after rendering"
       },
       {
-        "company": "co-impact",
-        "url": "https://co-impact.org.il/%D7%9E%D7%95%D7%A2%D7%9E%D7%93%D7%99%D7%9D/",
-        "reason": "Error: Page.goto: net::ERR_ABORTED at https://co-impact.org.il/%D7%9E%D7%95%D7%A2%D7%9E%D7%93%D7%99%D7%9D/\nCall log:\n  - navigating to \"https://co-impact.org.il/%D7%9E%D7%95%D7%A2%D7%9E%D7%93%D7%99%D7%9D/\", waiting until \"domcontentloaded\"\n"
+        "company": "Gavish",
+        "url": "https://gavish.com/careers/",
+        "reason": "No job links found after rendering"
+      },
+      {
+        "company": "Haat",
+        "url": "https://careers.haat.delivery/open-positions",
+        "reason": "No job links found after rendering"
+      },
+      {
+        "company": "Ness",
+        "url": "https://www.ness-tech.co.il/careers/",
+        "reason": "No job links found after rendering"
       }
     ],
     "ai": {
-      "batches_sent": 16,
+      "batches_sent": 17,
       "http_429_count": 0,
       "circuit_breaker_triggered": false,
       "approved_jobs": [],
@@ -141,6 +140,30 @@
           "location": "Tel Aviv",
           "rejection_stage": "experience_gate",
           "reason": "Minimum YOE exceeds 2: 3+ years"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "GenAI Security Researcher (UK)",
+          "url": "https://alice.io/positions/position-89_579",
+          "location": "Ramat Gan",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: 3+ years of"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "AI Child Safety Researcher",
+          "url": "https://alice.io/positions/position-38_576",
+          "location": "Ramat Gan",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: Minimum 5 years of"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "AI Full-stack Engineer",
+          "url": "https://alice.io/positions/position-fe_474",
+          "location": "Ramat Gan",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: 5+ years"
         },
         {
           "company": "apple",
@@ -189,272 +212,22 @@
           "location": "Israel",
           "rejection_stage": "experience_gate",
           "reason": "Minimum YOE exceeds 2: 5+ years of experience"
-        },
-        {
-          "company": "AllCloud",
-          "title": "D&A - Generative AI Engineer Professional Services  ·  Full-time  ·  Intermediate",
-          "url": "https://allcloud.io/careers/co/israel/90.570/da-generative-ai-engineer/all",
-          "location": "Ra'anana, Israel",
-          "rejection_stage": "experience_gate",
-          "reason": "Minimum YOE exceeds 2: 3+ years of experience"
-        },
-        {
-          "company": "AllCloud",
-          "title": "G&A - IT Specialist IT/IS  ·  Full-time  ·  Intermediate",
-          "url": "https://allcloud.io/careers/co/israel/3B.47E/ga-it-specialist/all",
-          "location": "Ra'anana, Israel",
-          "rejection_stage": "experience_gate",
-          "reason": "Minimum YOE exceeds 2: 5+ years of experience"
-        },
-        {
-          "company": "AllCloud",
-          "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
-          "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all",
-          "location": "București, RO",
-          "rejection_stage": "location_gate",
-          "reason": "Explicit non-Israel location: București, RO"
         }
       ],
       "final_approved_count": 0
     },
     "demoted_false_positives": [],
-    "conclusions": "הרן הנוכחי הסתיים ללא משרות מאושרות (0 משרות), עקב סינון מחמיר של שנות ניסיון (186 משרות נדחו) וחסמי מיקום (90 משרות נדחו). כמו כן, ישנו אחוז כישלונות ניכר בסריקה (80 משרות מתוך 358 נכשלו), כאשר בין סיבות הכישלון בולטים אתרי SPA (23) ושגיאות 403 (22).",
+    "conclusions": "מריצת הזחלן לא אישרה אף משרה בסופו של דבר (0 משרות מאושרות), בעיקר עקב סינון קפדני של שנות ניסיון (200 משרות נדחו בשל דרישת מינימום ניסיון מעל 2 שנים) וסינון מיקום (90 משרות נדחו בשל מיקום). בנוסף, ישנם כשלי SPA (כגון באמזון ואלביט) וחסימות HTTP 403 (22 מקרים) שמונעים גישה למשרות נוספות.",
     "recommendations": [
-      "יש לשפר את מנגנון הטיפול באתרי SPA ובשגיאות 403 (כגון שילוב פרוקסי או Playwright משופר) כדי לצמצם את 80 כשלונות הסריקה שנמדדו.",
-      "מומלץ לבחון מחדש את מדיניות סינון שנות הניסיון (rejected_excessive_min_yoe: 186) כדי לוודא שדרישות מינימום לא פוסלות משרות מתאימות לבוגרים או ג'וניורים.",
-      "יש לוודא שמסנן המיקום מטפל נכון בשגיאות מיפוי ענן (כגון AllCloud ברומניה לעומת ישראל) כדי למנוע פספוס של משרות רלוונטיות בארץ."
+      "יש להרחיב את טווח שנות הניסיון או לשפר את זיהוי המשרות לבוגרים וג'וניורים, שכן 200 משרות נדחו בשער הניסיון.",
+      "יש לטפל בבעיות ה-SPA (כגון ב-Amazon ו-Elbit) המדווחות בדוח כדי לאפשר חילוץ קישורים תקין בעזרת Playwright מתקדם.",
+      "יש לבחון את מנגנון סינון המיקום (location_gate), שכן 90 משרות נדחו בטענה שאינן במיקום המבוקש למרות שחלקן עשויות להיות רלוונטיות.",
+      "מומלץ לטפל בשגיאות ה-403 הנפוצות (22 מקרים) באמצעות סבב פרוקסי או התאמת User-Agent כדי להקטין את כמות החסימות מצד חברות האחסון וה-ATS."
     ],
     "second_judge": [],
     "audit_status": "completed"
   },
   "runs": [
-    {
-      "timestamp": "2026-12-18T06:39:20.631555+00:00",
-      "status": "completed",
-      "companies": {
-        "total": 358,
-        "successful_scrapes": 300,
-        "failed_scrapes": 58,
-        "scrape_methods": {
-          "ats_api": 24,
-          "html": 273,
-          "playwright": 3,
-          "unknown": 0
-        },
-        "failure_breakdown": {
-          "403": 22,
-          "Network exception: ConnectionError": 5,
-          "SPA": 7,
-          "LinkedIn": 6,
-          "429": 7,
-          "Network exception: SSLError": 2,
-          "HTTP error 247": 1,
-          "Timeout": 5,
-          "HTTP error 400": 1,
-          "HTTP error 491": 1,
-          "HTTP error 502": 1
-        },
-        "broken_404": []
-      },
-      "filtering": {
-        "candidate_links_found": 516,
-        "unseen_candidates": 441,
-        "skipped_short_description": 0,
-        "rejected_excessive_min_yoe": 203,
-        "rejected_location_gate": 106,
-        "rejected_closed_posting": 1,
-        "playwright_detail_fetch_cap_hits": 0
-      },
-      "location_rejected_sample": [
-        {
-          "company": "AllCloud",
-          "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
-          "page_location": "București, RO",
-          "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
-          "page_location": "Romania",
-          "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "CloudOps Engineer Other  ·  Full-time  ·  Intermediate",
-          "page_location": "București, RO",
-          "url": "https://allcloud.io/careers/co/romania/0A.57B/cloudops-engineer/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
-          "page_location": "București, RO",
-          "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "Forward Deployed Engineer Professional Services  ·  Full-time  ·  Intermediate",
-          "page_location": "Romania",
-          "url": "https://allcloud.io/careers/co/romania/ED.57F/forward-deployed-engineer/all"
-        }
-      ],
-      "yoe_rejected_sample": [
-        {
-          "company": "AI21 Labs",
-          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-          "matched_phrase": "3+ years",
-          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
-        },
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "GenAI Security Researcher (UK)",
-          "matched_phrase": "3+ years of",
-          "url": "https://alice.io/positions/position-89_579"
-        },
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "AI Child Safety Researcher",
-          "matched_phrase": "Minimum 5 years of",
-          "url": "https://alice.io/positions/position-38_576"
-        },
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "AI Full-stack Engineer",
-          "matched_phrase": "5+ years",
-          "url": "https://alice.io/positions/position-fe_474"
-        },
-        {
-          "company": "apple",
-          "title": "Firmware Bluetooth Engineer",
-          "matched_phrase": "5+ years of",
-          "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR"
-        }
-      ],
-      "spa_failures_sample": [
-        {
-          "company": "Amazon",
-          "url": "https://www.amazon.jobs/en/search?base_query=&loc_query=Israel&country=ISR",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Elbit Systems Ltd",
-          "url": "https://elbitsystemscareer.com/jobs/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Haat",
-          "url": "https://careers.haat.delivery/open-positions",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "intel",
-          "url": "https://intel.wd1.myworkdayjobs.com/en-US/External?shared_id=NTA3OGJmNzQtNjNiOS00MWYyLWJlNDItYjdhMDAyM2I2OWVh&locations=1e4a4eb3adf101aaeda8a474bf818ecd&locations=1e4a4eb3adf101f41cd29774bf8184cd&locations=1e4a4eb3adf101cb242c9e74bf8189cd&locations=1e4a4eb3adf1013563ba9174bf817fcd&jobFamilyGroup=ace7a3d23b7e01a0544279031a0ec85c",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Ness",
-          "url": "https://www.ness-tech.co.il/careers/",
-          "reason": "No job links found after rendering"
-        }
-      ],
-      "ai": {
-        "batches_sent": 17,
-        "http_429_count": 0,
-        "circuit_breaker_triggered": false,
-        "approved_jobs": [],
-        "rejected_sample": [
-          {
-            "company": "AI21 Labs",
-            "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-            "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
-            "location": "Tel Aviv",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 3+ years"
-          },
-          {
-            "company": "Alice (Formerly ActiveFence)",
-            "title": "GenAI Security Researcher (UK)",
-            "url": "https://alice.io/positions/position-89_579",
-            "location": "Ramat Gan",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 3+ years of"
-          },
-          {
-            "company": "Alice (Formerly ActiveFence)",
-            "title": "AI Child Safety Researcher",
-            "url": "https://alice.io/positions/position-38_576",
-            "location": "Ramat Gan",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: Minimum 5 years of"
-          },
-          {
-            "company": "Alice (Formerly ActiveFence)",
-            "title": "AI Full-stack Engineer",
-            "url": "https://alice.io/positions/position-fe_474",
-            "location": "Ramat Gan",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years"
-          },
-          {
-            "company": "apple",
-            "title": "Firmware Bluetooth Engineer",
-            "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR",
-            "location": "Haifa",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of"
-          },
-          {
-            "company": "apple",
-            "title": "ASIC Logic Design Engineer for Wireless Group",
-            "url": "https://jobs.apple.com/en-il/details/200697691-0865/asic-logic-design-engineer-for-wireless-group?team=HRDWR",
-            "location": "Herzliya",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
-          },
-          {
-            "company": "apple",
-            "title": "Machine Learning Data Researcher - Q",
-            "url": "https://jobs.apple.com/en-il/details/200665429-0865/machine-learning-data-researcher-q?team=MLAI",
-            "location": "Herzliya",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of industry"
-          },
-          {
-            "company": "apple",
-            "title": "BT MAC System Engineer",
-            "url": "https://jobs.apple.com/en-il/details/200697045-1451/bt-mac-system-engineer?team=HRDWR",
-            "location": "Haifa",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of"
-          },
-          {
-            "company": "apple",
-            "title": "BT MAC System Engineer",
-            "url": "https://jobs.apple.com/en-il/details/200697045-0865/bt-mac-system-engineer?team=HRDWR",
-            "location": "Herzliya",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of"
-          },
-          {
-            "company": "apple",
-            "title": "PHY Firmware Design & Development Engineer",
-            "url": "https://jobs.apple.com/en-il/details/200696454-0881/phy-firmware-design-development-engineer?team=HRDWR",
-            "location": "Israel",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
-          }
-        ],
-        "final_approved_count": 0
-      },
-      "demoted_false_positives": [],
-      "conclusions": "מריצת הזחלן סבלה מחסימות משמעותיות ב-SPA (כגון Amazon ו-Intel) ובשגיאות 403 (22 מקרים), מה שמנע איסוף משרות פוטנציאליות רבות. בנוסף, סינון הניסיון (max_yoe: 2) פסל בצדק משרות הדורשות מעל שנתיים ניסיון, אך בשל כך וכשלים טכניים התוצאה הסופית היא 0 משרות מאושרות.",
-      "recommendations": [
-        "יש לשפר את תמיכת ה-SPA והטיפול ב-Playwright עבור אתרים כמו Amazon ו-Intel כדי למנוע כישלונות באיסוף משרות (זוהו 7 כשלונות SPA ו-5 שגיאות Timeout).",
-        "מומלץ לטפל בשגיאות 403 (22 מקרים) באמצעות החלפת פרוקסי או התאמת User-Agent כדי להגדיל את כמות החברות הנסקרות בהצלחה.",
-        "לאור העובדה שטווח הניסיון המבוקש מוגבל ל-0-2 שנים וגרם לסינון של 203 משרות עקב דרישת מינימום ניסיון גבוהה, מומלץ לבחון מחדש את הגדרות ה-YOE או להרחיב את טอม תפקידי הג'וניור כדי לאתר יותר הזדמנויות מתאימות."
-      ],
-      "second_judge": [],
-      "audit_status": "completed"
-    },
     {
       "timestamp": "2026-12-18T11:02:26.450301+00:00",
       "status": "completed",
@@ -1370,6 +1143,234 @@
         "יש לשפר את מנגנון הטיפול באתרי SPA ובשגיאות 403 (כגון שילוב פרוקסי או Playwright משופר) כדי לצמצם את 80 כשלונות הסריקה שנמדדו.",
         "מומלץ לבחון מחדש את מדיניות סינון שנות הניסיון (rejected_excessive_min_yoe: 186) כדי לוודא שדרישות מינימום לא פוסלות משרות מתאימות לבוגרים או ג'וניורים.",
         "יש לוודא שמסנן המיקום מטפל נכון בשגיאות מיפוי ענן (כגון AllCloud ברומניה לעומת ישראל) כדי למנוע פספוס של משרות רלוונטיות בארץ."
+      ],
+      "second_judge": [],
+      "audit_status": "completed"
+    },
+    {
+      "timestamp": "2026-12-19T10:59:13.612147+00:00",
+      "status": "completed",
+      "companies": {
+        "total": 358,
+        "successful_scrapes": 297,
+        "failed_scrapes": 61,
+        "scrape_methods": {
+          "ats_api": 22,
+          "html": 273,
+          "playwright": 2,
+          "unknown": 0
+        },
+        "failure_breakdown": {
+          "403": 22,
+          "Network exception: ConnectionError": 5,
+          "SPA": 7,
+          "LinkedIn": 6,
+          "429": 11,
+          "Network exception: SSLError": 2,
+          "HTTP error 247": 1,
+          "HTTP error 400": 1,
+          "Timeout": 4,
+          "HTTP error 491": 1,
+          "HTTP error 502": 1
+        },
+        "broken_404": []
+      },
+      "filtering": {
+        "candidate_links_found": 496,
+        "unseen_candidates": 422,
+        "skipped_short_description": 0,
+        "rejected_excessive_min_yoe": 200,
+        "rejected_location_gate": 90,
+        "rejected_closed_posting": 1,
+        "playwright_detail_fetch_cap_hits": 0
+      },
+      "location_rejected_sample": [
+        {
+          "company": "AllCloud",
+          "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
+          "page_location": "București, RO",
+          "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all"
+        },
+        {
+          "company": "AllCloud",
+          "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
+          "page_location": "Romania",
+          "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all"
+        },
+        {
+          "company": "AllCloud",
+          "title": "CloudOps Engineer Other  ·  Full-time  ·  Intermediate",
+          "page_location": "București, RO",
+          "url": "https://allcloud.io/careers/co/romania/0A.57B/cloudops-engineer/all"
+        },
+        {
+          "company": "AllCloud",
+          "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
+          "page_location": "București, RO",
+          "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all"
+        },
+        {
+          "company": "AllCloud",
+          "title": "Forward Deployed Engineer Professional Services  ·  Full-time  ·  Intermediate",
+          "page_location": "Romania",
+          "url": "https://allcloud.io/careers/co/romania/ED.57F/forward-deployed-engineer/all"
+        }
+      ],
+      "yoe_rejected_sample": [
+        {
+          "company": "AI21 Labs",
+          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+          "matched_phrase": "3+ years",
+          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "GenAI Security Researcher (UK)",
+          "matched_phrase": "3+ years of",
+          "url": "https://alice.io/positions/position-89_579"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "AI Child Safety Researcher",
+          "matched_phrase": "Minimum 5 years of",
+          "url": "https://alice.io/positions/position-38_576"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "AI Full-stack Engineer",
+          "matched_phrase": "5+ years",
+          "url": "https://alice.io/positions/position-fe_474"
+        },
+        {
+          "company": "apple",
+          "title": "Firmware Bluetooth Engineer",
+          "matched_phrase": "5+ years of",
+          "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR"
+        }
+      ],
+      "spa_failures_sample": [
+        {
+          "company": "Amazon",
+          "url": "https://www.amazon.jobs/en/search?base_query=&loc_query=Israel&country=ISR",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Elbit Systems Ltd",
+          "url": "https://elbitsystemscareer.com/jobs/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Gavish",
+          "url": "https://gavish.com/careers/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Haat",
+          "url": "https://careers.haat.delivery/open-positions",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Ness",
+          "url": "https://www.ness-tech.co.il/careers/",
+          "reason": "No job links found after rendering"
+        }
+      ],
+      "ai": {
+        "batches_sent": 17,
+        "http_429_count": 0,
+        "circuit_breaker_triggered": false,
+        "approved_jobs": [],
+        "rejected_sample": [
+          {
+            "company": "AI21 Labs",
+            "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+            "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
+            "location": "Tel Aviv",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "GenAI Security Researcher (UK)",
+            "url": "https://alice.io/positions/position-89_579",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years of"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "AI Child Safety Researcher",
+            "url": "https://alice.io/positions/position-38_576",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: Minimum 5 years of"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "AI Full-stack Engineer",
+            "url": "https://alice.io/positions/position-fe_474",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years"
+          },
+          {
+            "company": "apple",
+            "title": "Firmware Bluetooth Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR",
+            "location": "Haifa",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          },
+          {
+            "company": "apple",
+            "title": "ASIC Logic Design Engineer for Wireless Group",
+            "url": "https://jobs.apple.com/en-il/details/200697691-0865/asic-logic-design-engineer-for-wireless-group?team=HRDWR",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
+          },
+          {
+            "company": "apple",
+            "title": "Machine Learning Data Researcher - Q",
+            "url": "https://jobs.apple.com/en-il/details/200665429-0865/machine-learning-data-researcher-q?team=MLAI",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of industry"
+          },
+          {
+            "company": "apple",
+            "title": "BT MAC System Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697045-1451/bt-mac-system-engineer?team=HRDWR",
+            "location": "Haifa",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          },
+          {
+            "company": "apple",
+            "title": "BT MAC System Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697045-0865/bt-mac-system-engineer?team=HRDWR",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          },
+          {
+            "company": "apple",
+            "title": "PHY Firmware Design & Development Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200696454-0881/phy-firmware-design-development-engineer?team=HRDWR",
+            "location": "Israel",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
+          }
+        ],
+        "final_approved_count": 0
+      },
+      "demoted_false_positives": [],
+      "conclusions": "מריצת הזחלן לא אישרה אף משרה בסופו של דבר (0 משרות מאושרות), בעיקר עקב סינון קפדני של שנות ניסיון (200 משרות נדחו בשל דרישת מינימום ניסיון מעל 2 שנים) וסינון מיקום (90 משרות נדחו בשל מיקום). בנוסף, ישנם כשלי SPA (כגון באמזון ואלביט) וחסימות HTTP 403 (22 מקרים) שמונעים גישה למשרות נוספות.",
+      "recommendations": [
+        "יש להרחיב את טווח שנות הניסיון או לשפר את זיהוי המשרות לבוגרים וג'וניורים, שכן 200 משרות נדחו בשער הניסיון.",
+        "יש לטפל בבעיות ה-SPA (כגון ב-Amazon ו-Elbit) המדווחות בדוח כדי לאפשר חילוץ קישורים תקין בעזרת Playwright מתקדם.",
+        "יש לבחון את מנגנון סינון המיקום (location_gate), שכן 90 משרות נדחו בטענה שאינן במיקום המבוקש למרות שחלקן עשויות להיות רלוונטיות.",
+        "מומלץ לטפל בשגיאות ה-403 הנפוצות (22 מקרים) באמצעות סבב פרוקסי או התאמת User-Agent כדי להקטין את כמות החסימות מצד חברות האחסון וה-ATS."
       ],
       "second_judge": [],
       "audit_status": "completed"
