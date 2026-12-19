@@ -1,38 +1,38 @@
 {
   "last_run": {
-    "timestamp": "2026-12-19T18:23:07.828324+00:00",
+    "timestamp": "2026-12-19T21:52:50.945407+00:00",
     "status": "completed",
     "companies": {
       "total": 358,
-      "successful_scrapes": 301,
-      "failed_scrapes": 57,
+      "successful_scrapes": 298,
+      "failed_scrapes": 60,
       "scrape_methods": {
-        "ats_api": 27,
-        "html": 272,
+        "ats_api": 23,
+        "html": 273,
         "playwright": 2,
         "unknown": 0
       },
       "failure_breakdown": {
         "403": 22,
-        "Network exception: ConnectionError": 5,
         "SPA": 7,
+        "Network exception: ConnectionError": 5,
+        "429": 10,
         "LinkedIn": 6,
-        "429": 6,
         "Network exception: SSLError": 2,
         "HTTP error 247": 1,
-        "Timeout": 5,
         "HTTP error 400": 1,
+        "Timeout": 4,
         "HTTP error 491": 1,
         "HTTP error 502": 1
       },
       "broken_404": []
     },
     "filtering": {
-      "candidate_links_found": 509,
-      "unseen_candidates": 432,
+      "candidate_links_found": 499,
+      "unseen_candidates": 425,
       "skipped_short_description": 0,
-      "rejected_excessive_min_yoe": 203,
-      "rejected_location_gate": 90,
+      "rejected_excessive_min_yoe": 200,
+      "rejected_location_gate": 89,
       "rejected_closed_posting": 1,
       "playwright_detail_fetch_cap_hits": 0
     },
@@ -88,16 +88,16 @@
         "url": "https://alice.io/positions/position-fe_474"
       },
       {
-        "company": "AI21 Labs",
-        "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-        "matched_phrase": "3+ years",
-        "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
-      },
-      {
         "company": "AllCloud",
         "title": "D&A - Generative AI Engineer Professional Services  ·  Full-time  ·  Intermediate",
         "matched_phrase": "3+ years of experience",
         "url": "https://allcloud.io/careers/co/israel/90.570/da-generative-ai-engineer/all"
+      },
+      {
+        "company": "AllCloud",
+        "title": "G&A - IT Specialist IT/IS  ·  Full-time  ·  Intermediate",
+        "matched_phrase": "5+ years of experience",
+        "url": "https://allcloud.io/careers/co/israel/3B.47E/ga-it-specialist/all"
       }
     ],
     "spa_failures_sample": [
@@ -128,27 +128,10 @@
       }
     ],
     "ai": {
-      "batches_sent": 18,
+      "batches_sent": 17,
       "http_429_count": 0,
       "circuit_breaker_triggered": false,
-      "approved_jobs": [
-        {
-          "company": "Connecteam",
-          "title": "Full Stack Engineer",
-          "url": "https://connecteam.com/careers/6227866004",
-          "location": "Tel Aviv District",
-          "experience": "2-4 years of experience",
-          "text_snippet": "Careers at Connecteam\nAll open positions\nFull Stack Engineer\nTel Aviv District, Israel\nWho Connecteam is:\nConnecteam is the leading platform for managing deskless teams, trusted by over 80,000 businesses worldwide.\nWe built Connecteam for real operators - the people running shifts, jobs, and teams across stores and sites. The kind of work that doesn’t happen behind a desk, and doesn’t have time for messy spreadsheets, scattered group chats, or tools that don’t talk to each other. Connecteam brings daily operations and team communication into one intuitive app - from hiring and scheduling to tr"
-        },
-        {
-          "company": "Applied Materials",
-          "title": "Industrial Engineer - Student",
-          "url": "https://jobs.appliedmaterials.com/job/rehovot/industrial-engineer-student/95/97124394672",
-          "location": "Rehovot, Israel",
-          "experience": "Student role (third-year B.Sc. student)",
-          "text_snippet": "Who We Are\nApplied Materials is the global leader in materials science and engineering solutions that are at the foundation of virtually every new semiconductor chip and advanced display in the world. The equipment that we create and service is essential to advancing AI and accelerating the commercialization of next-generation semiconductor chips. Join us and push the boundaries of materials science and engineering in a company at the foundation of the electronics industry. The work we do together advances the world’s technology.\nWhat We Offer\nLocation:\nRehovot,ISR\nYou’ll benefit from a suppor"
-        }
-      ],
+      "approved_jobs": [],
       "rejected_sample": [
         {
           "company": "Alice (Formerly ActiveFence)",
@@ -173,14 +156,6 @@
           "location": "Ramat Gan",
           "rejection_stage": "experience_gate",
           "reason": "Minimum YOE exceeds 2: 5+ years"
-        },
-        {
-          "company": "AI21 Labs",
-          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
-          "location": "Tel Aviv",
-          "rejection_stage": "experience_gate",
-          "reason": "Minimum YOE exceeds 2: 3+ years"
         },
         {
           "company": "AllCloud",
@@ -229,289 +204,29 @@
           "location": "București, RO",
           "rejection_stage": "location_gate",
           "reason": "Explicit non-Israel location: București, RO"
-        }
-      ],
-      "final_approved_count": 0
-    },
-    "demoted_false_positives": [
-      {
-        "company": "Connecteam",
-        "title": "Full Stack Engineer",
-        "url": "https://connecteam.com/careers/6227866004",
-        "location": "Tel Aviv District",
-        "experience": "2-4 years of experience",
-        "text_snippet": "Careers at Connecteam\nAll open positions\nFull Stack Engineer\nTel Aviv District, Israel\nWho Connecteam is:\nConnecteam is the leading platform for managing deskless teams, trusted by over 80,000 businesses worldwide.\nWe built Connecteam for real operators - the people running shifts, jobs, and teams across stores and sites. The kind of work that doesn’t happen behind a desk, and doesn’t have time for messy spreadsheets, scattered group chats, or tools that don’t talk to each other. Connecteam brings daily operations and team communication into one intuitive app - from hiring and scheduling to tr",
-        "reason": "The experience requirement states '2-4 years of experience', which exceeds the configured max_yoe of 2.",
-        "failed_checks": [
-          "is_matching_yoe"
-        ]
-      },
-      {
-        "company": "Applied Materials",
-        "title": "Industrial Engineer - Student",
-        "url": "https://jobs.appliedmaterials.com/job/rehovot/industrial-engineer-student/95/97124394672",
-        "location": "Rehovot, Israel",
-        "experience": "Student role (third-year B.Sc. student)",
-        "text_snippet": "Who We Are\nApplied Materials is the global leader in materials science and engineering solutions that are at the foundation of virtually every new semiconductor chip and advanced display in the world. The equipment that we create and service is essential to advancing AI and accelerating the commercialization of next-generation semiconductor chips. Join us and push the boundaries of materials science and engineering in a company at the foundation of the electronics industry. The work we do together advances the world’s technology.\nWhat We Offer\nLocation:\nRehovot,ISR\nYou’ll benefit from a suppor",
-        "reason": "The role 'Industrial Engineer' is outside the target roles specified in the configuration.",
-        "failed_checks": [
-          "is_target_role"
-        ]
-      }
-    ],
-    "conclusions": "מהניתוח עולה כי מערכת הזחילה סובלת מכשלים משמעותיים: ראשית, מודל הסינון המוקדם אינו אוכף את טווח הניסיון (max_yoe: 2) כראוי, כך שאושרו משרות הדורשות 2-4 שנות ניסיון. שנית, אושרה משרת הנדסת תעשייה וניהול שאינה נמצאת בתפקידי היעד. כמו כן, ישנם צווארי בקבוק משמעותיים בזחילה עקב אתרי SPA שאינם מציגים קישורים לאחר רינדור (כגון Amazon ו-Elbit) וכן חסימות 403 ברמת השרת.",
-    "recommendations": [
-      "יש להדק את מנגנון הסינון המוקדם של שנות הניסיון (Experience Gate) כך שיסנן אוטומטית משרות הדורשות מעל שנתיים ניסיון, בהתאם לנתון שנצפה במשרת Full Stack ב-Connecteam.",
-      "יש לעדכן את ולידציית תפקידי היעד כדי למנוע הכללה של תפקידים כמו 'Industrial Engineer' שאינם מוגדרים תחת target_roles.",
-      "יש לשפר את התמיכה באתרים המבוססים על Single Page Application (SPA) המייצרים כישלונות זחילה (כגון Amazon ו-Elbit) על ידי מעבר לשימוש ב-Playwright עם המתנה מפורשת לטעינת אלמנטי המשרה.",
-      "יש לטפל בבעיות הגישה (HTTP 403 וחיבוריות) שהובילו ל-57 כישלונות סריקה, באמצעות החלפת פרוקסי או התאמת כותרות User-Agent."
-    ],
-    "second_judge": [
-      {
-        "job_index": 1,
-        "is_single_specific_job": true,
-        "is_target_role": true,
-        "is_matching_yoe": false,
-        "is_matching_location": true,
-        "approved": false,
-        "reason": "The experience requirement states '2-4 years of experience', which exceeds the configured max_yoe of 2."
-      },
-      {
-        "job_index": 2,
-        "is_single_specific_job": true,
-        "is_target_role": false,
-        "is_matching_yoe": true,
-        "is_matching_location": true,
-        "approved": false,
-        "reason": "The role 'Industrial Engineer' is outside the target roles specified in the configuration."
-      }
-    ],
-    "audit_status": "completed"
-  },
-  "runs": [
-    {
-      "timestamp": "2026-12-18T18:26:13.157522+00:00",
-      "status": "completed",
-      "companies": {
-        "total": 358,
-        "successful_scrapes": 296,
-        "failed_scrapes": 62,
-        "scrape_methods": {
-          "ats_api": 22,
-          "html": 272,
-          "playwright": 2,
-          "unknown": 0
-        },
-        "failure_breakdown": {
-          "403": 22,
-          "Network exception: ConnectionError": 5,
-          "SPA": 7,
-          "LinkedIn": 6,
-          "429": 11,
-          "Network exception: SSLError": 2,
-          "HTTP error 247": 1,
-          "Timeout": 5,
-          "HTTP error 400": 1,
-          "HTTP error 491": 1,
-          "HTTP error 502": 1
-        },
-        "broken_404": []
-      },
-      "filtering": {
-        "candidate_links_found": 492,
-        "unseen_candidates": 418,
-        "skipped_short_description": 0,
-        "rejected_excessive_min_yoe": 201,
-        "rejected_location_gate": 84,
-        "rejected_closed_posting": 1,
-        "playwright_detail_fetch_cap_hits": 0
-      },
-      "location_rejected_sample": [
-        {
-          "company": "AllCloud",
-          "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
-          "page_location": "București, RO",
-          "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
-          "page_location": "Romania",
-          "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "CloudOps Engineer Other  ·  Full-time  ·  Intermediate",
-          "page_location": "București, RO",
-          "url": "https://allcloud.io/careers/co/romania/0A.57B/cloudops-engineer/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
-          "page_location": "București, RO",
-          "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all"
         },
         {
           "company": "AllCloud",
           "title": "Forward Deployed Engineer Professional Services  ·  Full-time  ·  Intermediate",
-          "page_location": "Romania",
-          "url": "https://allcloud.io/careers/co/romania/ED.57F/forward-deployed-engineer/all"
+          "url": "https://allcloud.io/careers/co/romania/ED.57F/forward-deployed-engineer/all",
+          "location": "Romania",
+          "rejection_stage": "location_gate",
+          "reason": "Explicit non-Israel location: Romania"
         }
       ],
-      "yoe_rejected_sample": [
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "GenAI Security Researcher (UK)",
-          "matched_phrase": "3+ years of",
-          "url": "https://alice.io/positions/position-89_579"
-        },
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "AI Child Safety Researcher",
-          "matched_phrase": "Minimum 5 years of",
-          "url": "https://alice.io/positions/position-38_576"
-        },
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "AI Full-stack Engineer",
-          "matched_phrase": "5+ years",
-          "url": "https://alice.io/positions/position-fe_474"
-        },
-        {
-          "company": "AI21 Labs",
-          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-          "matched_phrase": "3+ years",
-          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
-        },
-        {
-          "company": "apple",
-          "title": "Firmware Bluetooth Engineer",
-          "matched_phrase": "5+ years of",
-          "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR"
-        }
-      ],
-      "spa_failures_sample": [
-        {
-          "company": "Amazon",
-          "url": "https://www.amazon.jobs/en/search?base_query=&loc_query=Israel&country=ISR",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Elbit Systems Ltd",
-          "url": "https://elbitsystemscareer.com/jobs/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Haat",
-          "url": "https://careers.haat.delivery/open-positions",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Gavish",
-          "url": "https://gavish.com/careers/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Ness",
-          "url": "https://www.ness-tech.co.il/careers/",
-          "reason": "No job links found after rendering"
-        }
-      ],
-      "ai": {
-        "batches_sent": 17,
-        "http_429_count": 0,
-        "circuit_breaker_triggered": false,
-        "approved_jobs": [],
-        "rejected_sample": [
-          {
-            "company": "Alice (Formerly ActiveFence)",
-            "title": "GenAI Security Researcher (UK)",
-            "url": "https://alice.io/positions/position-89_579",
-            "location": "Ramat Gan",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 3+ years of"
-          },
-          {
-            "company": "Alice (Formerly ActiveFence)",
-            "title": "AI Child Safety Researcher",
-            "url": "https://alice.io/positions/position-38_576",
-            "location": "Ramat Gan",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: Minimum 5 years of"
-          },
-          {
-            "company": "Alice (Formerly ActiveFence)",
-            "title": "AI Full-stack Engineer",
-            "url": "https://alice.io/positions/position-fe_474",
-            "location": "Ramat Gan",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years"
-          },
-          {
-            "company": "AI21 Labs",
-            "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-            "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
-            "location": "Tel Aviv",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 3+ years"
-          },
-          {
-            "company": "apple",
-            "title": "Firmware Bluetooth Engineer",
-            "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR",
-            "location": "Haifa",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of"
-          },
-          {
-            "company": "apple",
-            "title": "ASIC Logic Design Engineer for Wireless Group",
-            "url": "https://jobs.apple.com/en-il/details/200697691-0865/asic-logic-design-engineer-for-wireless-group?team=HRDWR",
-            "location": "Herzliya",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
-          },
-          {
-            "company": "apple",
-            "title": "Machine Learning Data Researcher - Q",
-            "url": "https://jobs.apple.com/en-il/details/200665429-0865/machine-learning-data-researcher-q?team=MLAI",
-            "location": "Herzliya",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of industry"
-          },
-          {
-            "company": "apple",
-            "title": "BT MAC System Engineer",
-            "url": "https://jobs.apple.com/en-il/details/200697045-1451/bt-mac-system-engineer?team=HRDWR",
-            "location": "Haifa",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of"
-          },
-          {
-            "company": "apple",
-            "title": "BT MAC System Engineer",
-            "url": "https://jobs.apple.com/en-il/details/200697045-0865/bt-mac-system-engineer?team=HRDWR",
-            "location": "Herzliya",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of"
-          },
-          {
-            "company": "apple",
-            "title": "PHY Firmware Design & Development Engineer",
-            "url": "https://jobs.apple.com/en-il/details/200696454-0881/phy-firmware-design-development-engineer?team=HRDWR",
-            "location": "Israel",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
-          }
-        ],
-        "final_approved_count": 0
-      },
-      "demoted_false_positives": [],
-      "conclusions": "",
-      "recommendations": [],
-      "audit_status": "error",
-      "audit_error": "RuntimeError: Gemini API unavailable after maximum retries."
+      "final_approved_count": 0
     },
+    "demoted_false_positives": [],
+    "conclusions": "מהריצה עולה כי מערכת הסינון והזחילה פועלת ומצליחה לסנן משרות שאינן עומדות בדרישות המיקום או הניסיון (כגון דרישות מעל 2 שנות ניסיון או מיקום מחוץ לישראל). עם זאת, נמצאו צווארי בקבוק משמעותיים: 60 כשלונות בזחילה (מתוכם 22 שגיאות 403 ו-7 בעיות SPA) המונעים גישה למשרות רבות, וכן 0 משרות מאושרות בסוף המשפך (final_approved_count: 0), דבר המעיד על כך שסינון הניסיון או דרישות התפקיד מחמירים מדי או שאינם מוצאים משרות מתאימות ל-Junior/Entry-level בטווח המבוקש.",
+    "recommendations": [
+      "יש לטפל בבעיות ה-SPA ושגיאות ה-403 (המהוות 22 כשלונות) על ידי שימוש בפריימוורק עיבוד מתקדם או פרוקסי רוטציה, כדי למנוע אובדן פוטנציאלי של משרות מחברות מרכזיות כמו Amazon ו-Elbit.",
+      "מומלץ לבחון מחדש את רף דרישות הניסיון (max_yoe: 2) או את אופן חילוץ ה-YOE מטקסט המשרה, שכן נראה שכל המשרות שנבחנו נפלו בשלב ה-experience_gate, מה שמוביל לתוצאה של אפס משרות מאושרות.",
+      "כדאי להרחיב את דגימת המשרות הנדחות ב-AI ולבחון האם משרות ללא ציון שנות ניסיון מפורשות נדחות אוטומטית, על מנת לאתר ולמנוע שליסות שגויות (False Negatives) של משרות מתחילים פוטנציאליות."
+    ],
+    "second_judge": [],
+    "audit_status": "completed"
+  },
+  "runs": [
     {
       "timestamp": "2026-12-19T06:36:31.595228+00:00",
       "status": "completed",
@@ -1482,6 +1197,233 @@
           "reason": "The role 'Industrial Engineer' is outside the target roles specified in the configuration."
         }
       ],
+      "audit_status": "completed"
+    },
+    {
+      "timestamp": "2026-12-19T21:52:50.945407+00:00",
+      "status": "completed",
+      "companies": {
+        "total": 358,
+        "successful_scrapes": 298,
+        "failed_scrapes": 60,
+        "scrape_methods": {
+          "ats_api": 23,
+          "html": 273,
+          "playwright": 2,
+          "unknown": 0
+        },
+        "failure_breakdown": {
+          "403": 22,
+          "SPA": 7,
+          "Network exception: ConnectionError": 5,
+          "429": 10,
+          "LinkedIn": 6,
+          "Network exception: SSLError": 2,
+          "HTTP error 247": 1,
+          "HTTP error 400": 1,
+          "Timeout": 4,
+          "HTTP error 491": 1,
+          "HTTP error 502": 1
+        },
+        "broken_404": []
+      },
+      "filtering": {
+        "candidate_links_found": 499,
+        "unseen_candidates": 425,
+        "skipped_short_description": 0,
+        "rejected_excessive_min_yoe": 200,
+        "rejected_location_gate": 89,
+        "rejected_closed_posting": 1,
+        "playwright_detail_fetch_cap_hits": 0
+      },
+      "location_rejected_sample": [
+        {
+          "company": "AllCloud",
+          "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
+          "page_location": "București, RO",
+          "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all"
+        },
+        {
+          "company": "AllCloud",
+          "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
+          "page_location": "Romania",
+          "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all"
+        },
+        {
+          "company": "AllCloud",
+          "title": "CloudOps Engineer Other  ·  Full-time  ·  Intermediate",
+          "page_location": "București, RO",
+          "url": "https://allcloud.io/careers/co/romania/0A.57B/cloudops-engineer/all"
+        },
+        {
+          "company": "AllCloud",
+          "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
+          "page_location": "București, RO",
+          "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all"
+        },
+        {
+          "company": "AllCloud",
+          "title": "Forward Deployed Engineer Professional Services  ·  Full-time  ·  Intermediate",
+          "page_location": "Romania",
+          "url": "https://allcloud.io/careers/co/romania/ED.57F/forward-deployed-engineer/all"
+        }
+      ],
+      "yoe_rejected_sample": [
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "GenAI Security Researcher (UK)",
+          "matched_phrase": "3+ years of",
+          "url": "https://alice.io/positions/position-89_579"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "AI Child Safety Researcher",
+          "matched_phrase": "Minimum 5 years of",
+          "url": "https://alice.io/positions/position-38_576"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "AI Full-stack Engineer",
+          "matched_phrase": "5+ years",
+          "url": "https://alice.io/positions/position-fe_474"
+        },
+        {
+          "company": "AllCloud",
+          "title": "D&A - Generative AI Engineer Professional Services  ·  Full-time  ·  Intermediate",
+          "matched_phrase": "3+ years of experience",
+          "url": "https://allcloud.io/careers/co/israel/90.570/da-generative-ai-engineer/all"
+        },
+        {
+          "company": "AllCloud",
+          "title": "G&A - IT Specialist IT/IS  ·  Full-time  ·  Intermediate",
+          "matched_phrase": "5+ years of experience",
+          "url": "https://allcloud.io/careers/co/israel/3B.47E/ga-it-specialist/all"
+        }
+      ],
+      "spa_failures_sample": [
+        {
+          "company": "Amazon",
+          "url": "https://www.amazon.jobs/en/search?base_query=&loc_query=Israel&country=ISR",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Elbit Systems Ltd",
+          "url": "https://elbitsystemscareer.com/jobs/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Haat",
+          "url": "https://careers.haat.delivery/open-positions",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Gavish",
+          "url": "https://gavish.com/careers/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Ness",
+          "url": "https://www.ness-tech.co.il/careers/",
+          "reason": "No job links found after rendering"
+        }
+      ],
+      "ai": {
+        "batches_sent": 17,
+        "http_429_count": 0,
+        "circuit_breaker_triggered": false,
+        "approved_jobs": [],
+        "rejected_sample": [
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "GenAI Security Researcher (UK)",
+            "url": "https://alice.io/positions/position-89_579",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years of"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "AI Child Safety Researcher",
+            "url": "https://alice.io/positions/position-38_576",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: Minimum 5 years of"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "AI Full-stack Engineer",
+            "url": "https://alice.io/positions/position-fe_474",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years"
+          },
+          {
+            "company": "AllCloud",
+            "title": "D&A - Generative AI Engineer Professional Services  ·  Full-time  ·  Intermediate",
+            "url": "https://allcloud.io/careers/co/israel/90.570/da-generative-ai-engineer/all",
+            "location": "Ra'anana, Israel",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years of experience"
+          },
+          {
+            "company": "AllCloud",
+            "title": "G&A - IT Specialist IT/IS  ·  Full-time  ·  Intermediate",
+            "url": "https://allcloud.io/careers/co/israel/3B.47E/ga-it-specialist/all",
+            "location": "Ra'anana, Israel",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
+          },
+          {
+            "company": "AllCloud",
+            "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
+            "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all",
+            "location": "București, RO",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: București, RO"
+          },
+          {
+            "company": "AllCloud",
+            "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
+            "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all",
+            "location": "Romania",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: Romania"
+          },
+          {
+            "company": "AllCloud",
+            "title": "CloudOps Engineer Other  ·  Full-time  ·  Intermediate",
+            "url": "https://allcloud.io/careers/co/romania/0A.57B/cloudops-engineer/all",
+            "location": "București, RO",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: București, RO"
+          },
+          {
+            "company": "AllCloud",
+            "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
+            "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all",
+            "location": "București, RO",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: București, RO"
+          },
+          {
+            "company": "AllCloud",
+            "title": "Forward Deployed Engineer Professional Services  ·  Full-time  ·  Intermediate",
+            "url": "https://allcloud.io/careers/co/romania/ED.57F/forward-deployed-engineer/all",
+            "location": "Romania",
+            "rejection_stage": "location_gate",
+            "reason": "Explicit non-Israel location: Romania"
+          }
+        ],
+        "final_approved_count": 0
+      },
+      "demoted_false_positives": [],
+      "conclusions": "מהריצה עולה כי מערכת הסינון והזחילה פועלת ומצליחה לסנן משרות שאינן עומדות בדרישות המיקום או הניסיון (כגון דרישות מעל 2 שנות ניסיון או מיקום מחוץ לישראל). עם זאת, נמצאו צווארי בקבוק משמעותיים: 60 כשלונות בזחילה (מתוכם 22 שגיאות 403 ו-7 בעיות SPA) המונעים גישה למשרות רבות, וכן 0 משרות מאושרות בסוף המשפך (final_approved_count: 0), דבר המעיד על כך שסינון הניסיון או דרישות התפקיד מחמירים מדי או שאינם מוצאים משרות מתאימות ל-Junior/Entry-level בטווח המבוקש.",
+      "recommendations": [
+        "יש לטפל בבעיות ה-SPA ושגיאות ה-403 (המהוות 22 כשלונות) על ידי שימוש בפריימוורק עיבוד מתקדם או פרוקסי רוטציה, כדי למנוע אובדן פוטנציאלי של משרות מחברות מרכזיות כמו Amazon ו-Elbit.",
+        "מומלץ לבחון מחדש את רף דרישות הניסיון (max_yoe: 2) או את אופן חילוץ ה-YOE מטקסט המשרה, שכן נראה שכל המשרות שנבחנו נפלו בשלב ה-experience_gate, מה שמוביל לתוצאה של אפס משרות מאושרות.",
+        "כדאי להרחיב את דגימת המשרות הנדחות ב-AI ולבחון האם משרות ללא ציון שנות ניסיון מפורשות נדחות אוטומטית, על מנת לאתר ולמנוע שליסות שגויות (False Negatives) של משרות מתחילים פוטנציאליות."
+      ],
+      "second_judge": [],
       "audit_status": "completed"
     }
   ]
