@@ -1,28 +1,29 @@
 {
   "last_run": {
-    "timestamp": "2026-12-27T11:01:41.483147+00:00",
+    "timestamp": "2026-12-27T14:36:30.495103+00:00",
     "status": "completed",
     "companies": {
       "total": 358,
-      "successful_scrapes": 276,
-      "failed_scrapes": 82,
+      "successful_scrapes": 291,
+      "failed_scrapes": 67,
       "scrape_methods": {
-        "ats_api": 23,
-        "html": 249,
-        "playwright": 4,
+        "ats_api": 22,
+        "html": 267,
+        "playwright": 2,
         "unknown": 0
       },
       "failure_breakdown": {
-        "403": 25,
-        "Network exception: ConnectionError": 6,
-        "SPA": 23,
+        "403": 24,
+        "Network exception: ConnectionError": 5,
+        "SPA": 8,
         "LinkedIn": 6,
         "429": 9,
         "Network exception: SSLError": 2,
-        "HTTP error 247": 1,
         "Timeout": 6,
+        "HTTP error 247": 1,
         "HTTP error 400": 1,
         "404": 1,
+        "HTTP error 500": 2,
         "HTTP error 491": 1,
         "HTTP error 502": 1
       },
@@ -34,12 +35,12 @@
       ]
     },
     "filtering": {
-      "candidate_links_found": 402,
-      "unseen_candidates": 349,
+      "candidate_links_found": 424,
+      "unseen_candidates": 365,
       "skipped_short_description": 0,
-      "rejected_excessive_min_yoe": 152,
-      "rejected_location_gate": 77,
-      "rejected_closed_posting": 2,
+      "rejected_excessive_min_yoe": 165,
+      "rejected_location_gate": 76,
+      "rejected_closed_posting": 1,
       "playwright_detail_fetch_cap_hits": 0
     },
     "location_rejected_sample": [
@@ -76,34 +77,34 @@
     ],
     "yoe_rejected_sample": [
       {
-        "company": "Alice (Formerly ActiveFence)",
-        "title": "GenAI Security Researcher (UK)",
-        "matched_phrase": "3+ years of",
-        "url": "https://alice.io/positions/position-89_579"
-      },
-      {
-        "company": "Alice (Formerly ActiveFence)",
-        "title": "AI Child Safety Researcher",
-        "matched_phrase": "Minimum 5 years of",
-        "url": "https://alice.io/positions/position-38_576"
-      },
-      {
-        "company": "Alice (Formerly ActiveFence)",
-        "title": "AI Full-stack Engineer",
-        "matched_phrase": "5+ years",
-        "url": "https://alice.io/positions/position-fe_474"
-      },
-      {
-        "company": "Alice (Formerly ActiveFence)",
-        "title": "GenAI Security Researcher",
-        "matched_phrase": "5+ years of hands-on",
-        "url": "https://alice.io/positions/position-8c_47a"
-      },
-      {
         "company": "AI21 Labs",
         "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
         "matched_phrase": "3+ years",
         "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
+      },
+      {
+        "company": "apple",
+        "title": "Firmware Bluetooth Engineer",
+        "matched_phrase": "5+ years of",
+        "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR"
+      },
+      {
+        "company": "apple",
+        "title": "ASIC Logic Design Engineer for Wireless Group",
+        "matched_phrase": "5+ years of hands-on",
+        "url": "https://jobs.apple.com/en-il/details/200697691-0865/asic-logic-design-engineer-for-wireless-group?team=HRDWR"
+      },
+      {
+        "company": "apple",
+        "title": "Machine Learning Data Researcher - Q",
+        "matched_phrase": "5+ years of industry",
+        "url": "https://jobs.apple.com/en-il/details/200665429-0865/machine-learning-data-researcher-q?team=MLAI"
+      },
+      {
+        "company": "apple",
+        "title": "BT MAC System Engineer",
+        "matched_phrase": "5+ years of",
+        "url": "https://jobs.apple.com/en-il/details/200697045-1451/bt-mac-system-engineer?team=HRDWR"
       }
     ],
     "spa_failures_sample": [
@@ -113,81 +114,49 @@
         "reason": "No job links found after rendering"
       },
       {
-        "company": "Amarel",
-        "url": "https://www.amarel.net/careers1/",
-        "reason": "No job links found after rendering"
-      },
-      {
-        "company": "Bringup",
-        "url": "https://bringup.io/come-work-with-us/",
-        "reason": "No job links found after rendering"
-      },
-      {
-        "company": "co-impact",
-        "url": "https://co-impact.org.il/%D7%9E%D7%95%D7%A2%D7%9E%D7%93%D7%99%D7%9D/",
-        "reason": "No job links found after rendering"
-      },
-      {
         "company": "Elbit Systems Ltd",
         "url": "https://elbitsystemscareer.com/jobs/",
+        "reason": "No job links found after rendering"
+      },
+      {
+        "company": "Haat",
+        "url": "https://careers.haat.delivery/open-positions",
+        "reason": "No job links found after rendering"
+      },
+      {
+        "company": "Gavish",
+        "url": "https://gavish.com/careers/",
+        "reason": "No job links found after rendering"
+      },
+      {
+        "company": "Kendago",
+        "url": "https://www.kendago.com/career/",
         "reason": "No job links found after rendering"
       }
     ],
     "ai": {
-      "batches_sent": 15,
+      "batches_sent": 16,
       "http_429_count": 0,
       "circuit_breaker_triggered": false,
       "approved_jobs": [
         {
-          "company": "Connecteam",
-          "title": "Full Stack Engineer",
-          "url": "https://connecteam.com/careers/6227866004",
-          "location": "Tel Aviv District",
-          "experience": "2-4 years of experience required",
-          "text_snippet": "Careers at Connecteam\nAll open positions\nFull Stack Engineer\nTel Aviv District, Israel\nWho Connecteam is:\nConnecteam is the leading platform for managing deskless teams, trusted by over 80,000 businesses worldwide.\nWe built Connecteam for real operators - the people running shifts, jobs, and teams across stores and sites. The kind of work that doesn’t happen behind a desk, and doesn’t have time for messy spreadsheets, scattered group chats, or tools that don’t talk to each other. Connecteam brings daily operations and team communication into one intuitive app - from hiring and scheduling to tr"
+          "company": "Medtronic",
+          "title": "Algorithm Test Engineer – Student Position",
+          "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Caesarea-Haifa-Israel/Algorithm-Test-Engineer---Student-Position_R84212-1",
+          "location": "Caesarea, Israel",
+          "experience": "Student position requiring at least 1.5 years of studies remaining, fitting the 0-2 YOE range.",
+          "text_snippet": "Careers that change lives start here. Medtronic is a global leader in healthcare technology with a Mission to alleviate pain, restore health, and extend life. Our 95,000 employees work across more than 150 countries to put patients first — developing innovative medical technologies that improve the lives of 72+ million patients each year. Your unique talents will help shape the future of healthcare while building a career grounded in purpose, growth, and impact. A Day in the Life Across our global Neuroscience organization, we advance care for some of medicine’s most complex neurological and s"
         },
         {
           "company": "Mobileye",
           "title": "NOC Service Analyst (Student Position)",
           "url": "https://jobs.eu.lever.co/mobileye/6892d38a-5370-4aa4-ac42-572e9afaeb25",
-          "location": "Jerusalem",
-          "experience": "Student Position requiring at least four semesters remaining",
+          "location": "Jerusalem, Israel",
+          "experience": "Student position with at least four semesters remaining",
           "text_snippet": "We're on the lookout for a\nNOC Engineer\nto join our team in Jerusalem and work with a team of NOC engineers to support the operation of the network operation center.\nOur NOC Engineers monitor, troubleshoot, and proactively manage customer engagements through technical analysis and outstanding communication skills in multiple channels.\n\\n\nWhat will your job look like?\nMonitor the network, servers, hardware, routers, switches, firewalls, and remote technologies.\nField incoming calls, help clients troubleshoot IT 1st level issues, diagnose network and server problems, and provide resolutions.\nOve"
         }
       ],
       "rejected_sample": [
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "GenAI Security Researcher (UK)",
-          "url": "https://alice.io/positions/position-89_579",
-          "location": "Ramat Gan",
-          "rejection_stage": "experience_gate",
-          "reason": "Minimum YOE exceeds 2: 3+ years of"
-        },
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "AI Child Safety Researcher",
-          "url": "https://alice.io/positions/position-38_576",
-          "location": "Ramat Gan",
-          "rejection_stage": "experience_gate",
-          "reason": "Minimum YOE exceeds 2: Minimum 5 years of"
-        },
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "AI Full-stack Engineer",
-          "url": "https://alice.io/positions/position-fe_474",
-          "location": "Ramat Gan",
-          "rejection_stage": "experience_gate",
-          "reason": "Minimum YOE exceeds 2: 5+ years"
-        },
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "GenAI Security Researcher",
-          "url": "https://alice.io/positions/position-8c_47a",
-          "location": "Ramat Gan",
-          "rejection_stage": "experience_gate",
-          "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
-        },
         {
           "company": "AI21 Labs",
           "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
@@ -235,331 +204,84 @@
           "location": "Herzliya",
           "rejection_stage": "experience_gate",
           "reason": "Minimum YOE exceeds 2: 5+ years of"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "GenAI Security Researcher (UK)",
+          "url": "https://alice.io/positions/position-89_579",
+          "location": "Ramat Gan",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: 3+ years of"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "AI Child Safety Researcher",
+          "url": "https://alice.io/positions/position-38_576",
+          "location": "Ramat Gan",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: Minimum 5 years of"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "AI Full-stack Engineer",
+          "url": "https://alice.io/positions/position-fe_474",
+          "location": "Ramat Gan",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: 5+ years"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "GenAI Security Researcher",
+          "url": "https://alice.io/positions/position-8c_47a",
+          "location": "Ramat Gan",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
         }
       ],
-      "final_approved_count": 0
+      "final_approved_count": 1
     },
     "demoted_false_positives": [
-      {
-        "company": "Connecteam",
-        "title": "Full Stack Engineer",
-        "url": "https://connecteam.com/careers/6227866004",
-        "location": "Tel Aviv District",
-        "experience": "2-4 years of experience required",
-        "text_snippet": "Careers at Connecteam\nAll open positions\nFull Stack Engineer\nTel Aviv District, Israel\nWho Connecteam is:\nConnecteam is the leading platform for managing deskless teams, trusted by over 80,000 businesses worldwide.\nWe built Connecteam for real operators - the people running shifts, jobs, and teams across stores and sites. The kind of work that doesn’t happen behind a desk, and doesn’t have time for messy spreadsheets, scattered group chats, or tools that don’t talk to each other. Connecteam brings daily operations and team communication into one intuitive app - from hiring and scheduling to tr",
-        "reason": "The job explicitly requires 2-4 years of experience, which exceeds the maximum configured YOE of 2.",
-        "failed_checks": [
-          "is_matching_yoe"
-        ]
-      },
       {
         "company": "Mobileye",
         "title": "NOC Service Analyst (Student Position)",
         "url": "https://jobs.eu.lever.co/mobileye/6892d38a-5370-4aa4-ac42-572e9afaeb25",
-        "location": "Jerusalem",
-        "experience": "Student Position requiring at least four semesters remaining",
+        "location": "Jerusalem, Israel",
+        "experience": "Student position with at least four semesters remaining",
         "text_snippet": "We're on the lookout for a\nNOC Engineer\nto join our team in Jerusalem and work with a team of NOC engineers to support the operation of the network operation center.\nOur NOC Engineers monitor, troubleshoot, and proactively manage customer engagements through technical analysis and outstanding communication skills in multiple channels.\n\\n\nWhat will your job look like?\nMonitor the network, servers, hardware, routers, switches, firewalls, and remote technologies.\nField incoming calls, help clients troubleshoot IT 1st level issues, diagnose network and server problems, and provide resolutions.\nOve",
-        "reason": "The role is NOC Service Analyst (IT/Network Operations), which does not match any of the target software development, engineering, or technical roles in config and aligns closer with excluded roles like technical support.",
-        "failed_checks": [
-          "is_target_role"
-        ]
+        "reason": "אמנם משרה ספציפית ומיקום תקין בישראל, אך תפקיד ה-NOC נופל תחת הקטגוריה המוחרגת של Technical Support / Operations, ולכן אינו תואם ל-target_roles.",
+        "failed_checks": []
       }
     ],
-    "conclusions": "ריצת הזחילה סובלת מכשלים משמעותיים בסינון משרות ועיבוד אתרי Single Page Applications (SPA). למרות שאושרו 2 משרות בשלב ה-AI, שחקירה שנייה מעלה כי שתיהן שגויות (אחת חורגת מדרישת הניסיון המקסימלית של 2 שנות וותק, והשנייה שייכת לתפקיד תמיכה/NOC שאינו ברשימת היעד). בנוסף, ישנם צווארי בקבוק מרכזיים בזחילה: 82 כישלונות גישה (ביניהם 23 שגיאות SPA ו-25 שגיאות 403) וכן 77 פסילות מיקום שגויות עקב חילוץ טקסט לא מדויק מעמודי קריירה בינלאומיים.",
+    "conclusions": "ריצת הזחילה סובלת ממספר צווארי בקבוק מרכזיים: כשלים בטעינת אתרי SPA (כגון Amazon ו-Elbit) גרמו לאובדן משרות פוטנציאליות, חסימות HTTP 403 ו-429 פגעו ב-24 וב-9 אתרים בהתאמה, וסינון קפדני מדי של ניסיון (165 משרות) ומיקום (76 משרות) מציג שיעור גבוה של דחיות שגויות פוטנציאליות עקב בעיות חילוץ טקסטואלי.",
     "recommendations": [
-      "יש לשפר את מנגנון הרינדור לעמודי SPA (כגון אמזון ואלביט) באמצעות שימוש ב-Playwright באופן נרחב יותר במקום HTML פשוט, כדי לצמצם את 23 כישלונות ה-SPA שנצפו.",
-      "יש לתקן את מנגנון סינון המיקום (Location Gate) כדי למנוע פסילות שגויות של משרות בישראל וקליטת עמודי חברות גלובליים כלליים (כמו EY או Intuit) המכילים מיקומי חוץ-ארציים.",
-      "יש לעדכן את הנחיות ה-AI ואת שלב סינון ה-YOE כך שיאכפו בצורה נוקשה יותר את הגבלת ה-2 שנות ניסיון מקסימליות, למניעת אישור שגוי של משרות הדורשות 2-4 שנות ניסיון כמו במקרה של Connecteam.",
-      "יש להוסיף מנגנון זיהוי מוקדם לתפקידי תמיכה ו-IT דוגמת NOC Engineer כדי לסנן אותם עוד לפני שלב ה-AI, בהתאם לרשימת תפקידי ה-Excluded Roles המוגדרת בקונפיגורציה."
+      "יש לשפר את מנגנון ה-Playwright והרינדור עבור אתרי SPA (כגון Amazon ו-Elbit Systems) כדי למנוע הודעות 'No job links found after rendering' ולקלוט משרות נוספות.",
+      "מומלץ להוסיף מנגנון התמודדות עם שגיאות 403 ו-429 (כגון שימוש ב-Rotating Proxies והשהיות דינמיות) שכן זוהו 24 כשלונות מסוג 403 ו-9 מסוג 429.",
+      "יש לבצע בדיקה וכיול למסנן מיקום ה-URL או מילות המפתח (location_gate), מאחר שחלק מהדחיות ב-location_rejected_sample (כגון Fullpath) התרחשו למרות שהמיקום המקורי היה בישראל.",
+      "כדאי לחדד את ההבחנה של מודל ה-AI עבור משרות סטודנטים ותמיכה טכנית (כדוגמת NOC Service Analyst), כדי למנוע אישור שגוי של תפקידים הנופלים תחת קטגוריות מוחרגות כמו Operations או Technical Support."
     ],
     "second_judge": [
       {
         "job_index": 1,
         "is_single_specific_job": true,
         "is_target_role": true,
-        "is_matching_yoe": false,
+        "is_matching_yoe": true,
         "is_matching_location": true,
-        "approved": false,
-        "reason": "The job explicitly requires 2-4 years of experience, which exceeds the maximum configured YOE of 2."
+        "approved": true,
+        "reason": "משרה ספציפית וממוקדת, מתאימה לתפקידי אלגוריתמים/פיתוח, דרישת הסטודנטים תואמת לטווח 0-2 שנות ניסיון, והמיקום בישראל (קיסריה/חיפה)."
       },
       {
         "job_index": 2,
         "is_single_specific_job": true,
-        "is_target_role": false,
+        "is_target_role": true,
         "is_matching_yoe": true,
         "is_matching_location": true,
         "approved": false,
-        "reason": "The role is NOC Service Analyst (IT/Network Operations), which does not match any of the target software development, engineering, or technical roles in config and aligns closer with excluded roles like technical support."
+        "reason": "אמנם משרה ספציפית ומיקום תקין בישראל, אך תפקיד ה-NOC נופל תחת הקטגוריה המוחרגת של Technical Support / Operations, ולכן אינו תואם ל-target_roles."
       }
     ],
     "audit_status": "completed"
   },
   "runs": [
-    {
-      "timestamp": "2026-12-26T14:35:47.162592+00:00",
-      "status": "completed",
-      "companies": {
-        "total": 358,
-        "successful_scrapes": 292,
-        "failed_scrapes": 66,
-        "scrape_methods": {
-          "ats_api": 23,
-          "html": 267,
-          "playwright": 2,
-          "unknown": 0
-        },
-        "failure_breakdown": {
-          "403": 24,
-          "Network exception: ConnectionError": 6,
-          "SPA": 8,
-          "LinkedIn": 6,
-          "429": 10,
-          "Network exception: SSLError": 2,
-          "HTTP error 247": 1,
-          "HTTP error 400": 1,
-          "Timeout": 5,
-          "404": 1,
-          "HTTP error 491": 1,
-          "HTTP error 502": 1
-        },
-        "broken_404": [
-          {
-            "name": "Papaya Global",
-            "url": "https://www.papayaglobal.com/careers/?_gl=1*1iq06zf*_up*MQ..*_ga*NDY4Mzk3Njc0LjE3ODQwNTQxNTk.*_ga_GSH9QPV469*czE3ODQwNTQxNTkkbzEkZzAkdDE3ODQwNTQxNTkkajYwJGwwJGgxNzA0NTA5MTYz"
-          }
-        ]
-      },
-      "filtering": {
-        "candidate_links_found": 435,
-        "unseen_candidates": 370,
-        "skipped_short_description": 0,
-        "rejected_excessive_min_yoe": 164,
-        "rejected_location_gate": 77,
-        "rejected_closed_posting": 3,
-        "playwright_detail_fetch_cap_hits": 0
-      },
-      "location_rejected_sample": [
-        {
-          "company": "Buildots",
-          "title": "Schedule Integration Specialist Full-time London, UK Read more",
-          "page_location": "London, GB",
-          "url": "https://buildots.com/careers/E7.67A/"
-        },
-        {
-          "company": "EY ISRAEL",
-          "title": "Learn about AI-empowered career experiences at EY",
-          "page_location": "Select your locationLocal sites / Select your location",
-          "url": "https://www.ey.com/en_gl/careers/ai"
-        },
-        {
-          "company": "Fullpath",
-          "title": "DevSecOps Engineer Israel: Tel Aviv More Details",
-          "page_location": "Location Type (from Google maps) / Country/Region",
-          "url": "https://www.fullpath.com/careers/co/israel-tel-aviv/F3.578/devsecops-engineer/all/"
-        },
-        {
-          "company": "intuit",
-          "title": "Software Engineering",
-          "page_location": "EN-USUnited States (EN)Canada (EN)Canada (FR)India (EN) / EN-US",
-          "url": "https://www.intuit.com/careers/teams/software-engineering/"
-        },
-        {
-          "company": "intuit",
-          "title": "Data Science",
-          "page_location": "EN-USUnited States (EN)Canada (EN)Canada (FR)India (EN) / EN-US",
-          "url": "https://www.intuit.com/careers/teams/data-science/"
-        }
-      ],
-      "yoe_rejected_sample": [
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "GenAI Security Researcher (UK)",
-          "matched_phrase": "3+ years of",
-          "url": "https://alice.io/positions/position-89_579"
-        },
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "AI Child Safety Researcher",
-          "matched_phrase": "Minimum 5 years of",
-          "url": "https://alice.io/positions/position-38_576"
-        },
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "AI Full-stack Engineer",
-          "matched_phrase": "5+ years",
-          "url": "https://alice.io/positions/position-fe_474"
-        },
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "GenAI Security Researcher",
-          "matched_phrase": "5+ years of hands-on",
-          "url": "https://alice.io/positions/position-8c_47a"
-        },
-        {
-          "company": "AI21 Labs",
-          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-          "matched_phrase": "3+ years",
-          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
-        }
-      ],
-      "spa_failures_sample": [
-        {
-          "company": "Amazon",
-          "url": "https://www.amazon.jobs/en/search?base_query=&loc_query=Israel&country=ISR",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Broadcom Israel",
-          "url": "https://broadcom.wd1.myworkdayjobs.com/External_Career",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Elbit Systems Ltd",
-          "url": "https://elbitsystemscareer.com/jobs/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Haat",
-          "url": "https://careers.haat.delivery/open-positions",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Gavish",
-          "url": "https://gavish.com/careers/",
-          "reason": "No job links found after rendering"
-        }
-      ],
-      "ai": {
-        "batches_sent": 16,
-        "http_429_count": 0,
-        "circuit_breaker_triggered": false,
-        "approved_jobs": [
-          {
-            "company": "Aman Group",
-            "title": "מפתח/ת Full Stack",
-            "url": "https://www.aman.co.il/careers/%d7%a4%d7%99%d7%aa%d7%95%d7%97-%d7%aa%d7%95%d7%9b%d7%a0%d7%94/%d7%9e%d7%a4%d7%aa%d7%97-%d7%aa-full-stack/",
-            "location": "Jerusalem",
-            "experience": "Non-senior technical posting without minimum years requirement, matching 0-2 YOE range.",
-            "text_snippet": "לארגון ממשלתי גדול בירושלים דרוש/ה מפתח/ת Full Stackיום אחד מהביתתחומי אחריות:פיתוח רכיבי תוכנה בצד הלקוח והשרת בהתאם לאפיונים ולדרישות המערכת. ביצוע משימות פיתוח מורכבות, תכנון ועיצוב רכיבי תוכנה. עבודה בשיתוף פעולה עם צוותי פיתוח ומנתחי מערכות, תוך הנחיה מקצועית של מפתחים בצוות. תחזוקה שוטפת, איתור ופתרון תקלות ומתן מענה למערכות קריטיות בעלות חשיבות מבצעית."
-          }
-        ],
-        "rejected_sample": [
-          {
-            "company": "Alice (Formerly ActiveFence)",
-            "title": "GenAI Security Researcher (UK)",
-            "url": "https://alice.io/positions/position-89_579",
-            "location": "Ramat Gan",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 3+ years of"
-          },
-          {
-            "company": "Alice (Formerly ActiveFence)",
-            "title": "AI Child Safety Researcher",
-            "url": "https://alice.io/positions/position-38_576",
-            "location": "Ramat Gan",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: Minimum 5 years of"
-          },
-          {
-            "company": "Alice (Formerly ActiveFence)",
-            "title": "AI Full-stack Engineer",
-            "url": "https://alice.io/positions/position-fe_474",
-            "location": "Ramat Gan",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years"
-          },
-          {
-            "company": "Alice (Formerly ActiveFence)",
-            "title": "GenAI Security Researcher",
-            "url": "https://alice.io/positions/position-8c_47a",
-            "location": "Ramat Gan",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
-          },
-          {
-            "company": "AI21 Labs",
-            "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-            "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
-            "location": "Tel Aviv",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 3+ years"
-          },
-          {
-            "company": "apple",
-            "title": "Firmware Bluetooth Engineer",
-            "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR",
-            "location": "Haifa",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of"
-          },
-          {
-            "company": "apple",
-            "title": "ASIC Logic Design Engineer for Wireless Group",
-            "url": "https://jobs.apple.com/en-il/details/200697691-0865/asic-logic-design-engineer-for-wireless-group?team=HRDWR",
-            "location": "Herzliya",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
-          },
-          {
-            "company": "apple",
-            "title": "Machine Learning Data Researcher - Q",
-            "url": "https://jobs.apple.com/en-il/details/200665429-0865/machine-learning-data-researcher-q?team=MLAI",
-            "location": "Herzliya",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of industry"
-          },
-          {
-            "company": "apple",
-            "title": "BT MAC System Engineer",
-            "url": "https://jobs.apple.com/en-il/details/200697045-1451/bt-mac-system-engineer?team=HRDWR",
-            "location": "Haifa",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of"
-          },
-          {
-            "company": "apple",
-            "title": "BT MAC System Engineer",
-            "url": "https://jobs.apple.com/en-il/details/200697045-0865/bt-mac-system-engineer?team=HRDWR",
-            "location": "Herzliya",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of"
-          }
-        ],
-        "final_approved_count": 0
-      },
-      "demoted_false_positives": [
-        {
-          "company": "Aman Group",
-          "title": "מפתח/ת Full Stack",
-          "url": "https://www.aman.co.il/careers/%d7%a4%d7%99%d7%aa%d7%95%d7%97-%d7%aa%d7%95%d7%9b%d7%a0%d7%94/%d7%9e%d7%a4%d7%aa%d7%97-%d7%aa-full-stack/",
-          "location": "Jerusalem",
-          "experience": "Non-senior technical posting without minimum years requirement, matching 0-2 YOE range.",
-          "text_snippet": "לארגון ממשלתי גדול בירושלים דרוש/ה מפתח/ת Full Stackיום אחד מהביתתחומי אחריות:פיתוח רכיבי תוכנה בצד הלקוח והשרת בהתאם לאפיונים ולדרישות המערכת. ביצוע משימות פיתוח מורכבות, תכנון ועיצוב רכיבי תוכנה. עבודה בשיתוף פעולה עם צוותי פיתוח ומנתחי מערכות, תוך הנחיה מקצועית של מפתחים בצוות. תחזוקה שוטפת, איתור ופתרון תקלות ומתן מענה למערכות קריטיות בעלות חשיבות מבצעית.",
-          "reason": "התפקיד כולל דרישה להנחיה מקצועית של מפתחים בצוות ואחריות על מערכות קריטיות, ומציין תפקיד המצריך ניסיון מעבר לטווח של 0-2 שנים שמוגדר בקונפיגורציה.",
-          "failed_checks": [
-            "is_matching_yoe"
-          ]
-        }
-      ],
-      "conclusions": "ריצת הזחילה סובלת מפער משמעותי ביכולת ההתמודדות עם אתרי SPA (כגון Amazon ו-Broadcom) ומשיעור כישלונות גבוה (66 חברות נכשלו, מתוכן 24 שגיאות 403 ו-10 שגיאות 429), מה שמצמצם דרסטית את היצע המשרות. בנוסף, משרות רבות נדחות בשערי הניסיון והמיקום עקב חילוץ לא מדויק של שדות או דרישות סף נוקשות מדי.",
-      "recommendations": [
-        "יש לשפר את התמיכה באתרים מבוססי SPA (כגון שימוש ב-Playwright באופן נרחב יותר או עדכון סלקטורים) כדי למנוע את 8 נסיונות הכשל שנרשמו בקטגוריה זו.",
-        "יש ליישם מנגנון השהייה (Rate Limiting) והחלפת פרוקסי חכמה כדי לצמצם את 24 שגיאות ה-403 ו-10 שגיאות ה-429 שגרמו לאובדן חברות פוטנציאליות.",
-        "מומלץ לבדוק את לוג סינון המיקום (location_rejected_sample) שכן חלק מהמשרות בארץ נדחו בטעות בשל פורמט מיקום שגוי מצד האתרים המקורסלים."
-      ],
-      "second_judge": [
-        {
-          "job_index": 1,
-          "is_single_specific_job": true,
-          "is_target_role": true,
-          "is_matching_yoe": false,
-          "is_matching_location": true,
-          "approved": false,
-          "reason": "התפקיד כולל דרישה להנחיה מקצועית של מפתחים בצוות ואחריות על מערכות קריטיות, ומציין תפקיד המצריך ניסיון מעבר לטווח של 0-2 שנים שמוגדר בקונפיגורציה."
-        }
-      ],
-      "audit_status": "completed"
-    },
     {
       "timestamp": "2026-12-26T18:23:35.324429+00:00",
       "status": "completed",
@@ -1571,6 +1293,288 @@
           "is_matching_location": true,
           "approved": false,
           "reason": "The role is NOC Service Analyst (IT/Network Operations), which does not match any of the target software development, engineering, or technical roles in config and aligns closer with excluded roles like technical support."
+        }
+      ],
+      "audit_status": "completed"
+    },
+    {
+      "timestamp": "2026-12-27T14:36:30.495103+00:00",
+      "status": "completed",
+      "companies": {
+        "total": 358,
+        "successful_scrapes": 291,
+        "failed_scrapes": 67,
+        "scrape_methods": {
+          "ats_api": 22,
+          "html": 267,
+          "playwright": 2,
+          "unknown": 0
+        },
+        "failure_breakdown": {
+          "403": 24,
+          "Network exception: ConnectionError": 5,
+          "SPA": 8,
+          "LinkedIn": 6,
+          "429": 9,
+          "Network exception: SSLError": 2,
+          "Timeout": 6,
+          "HTTP error 247": 1,
+          "HTTP error 400": 1,
+          "404": 1,
+          "HTTP error 500": 2,
+          "HTTP error 491": 1,
+          "HTTP error 502": 1
+        },
+        "broken_404": [
+          {
+            "name": "Papaya Global",
+            "url": "https://www.papayaglobal.com/careers/?_gl=1*1iq06zf*_up*MQ..*_ga*NDY4Mzk3Njc0LjE3ODQwNTQxNTk.*_ga_GSH9QPV469*czE3ODQwNTQxNTkkbzEkZzAkdDE3ODQwNTQxNTkkajYwJGwwJGgxNzA0NTA5MTYz"
+          }
+        ]
+      },
+      "filtering": {
+        "candidate_links_found": 424,
+        "unseen_candidates": 365,
+        "skipped_short_description": 0,
+        "rejected_excessive_min_yoe": 165,
+        "rejected_location_gate": 76,
+        "rejected_closed_posting": 1,
+        "playwright_detail_fetch_cap_hits": 0
+      },
+      "location_rejected_sample": [
+        {
+          "company": "Buildots",
+          "title": "Schedule Integration Specialist Full-time London, UK Read more",
+          "page_location": "London, GB",
+          "url": "https://buildots.com/careers/E7.67A/"
+        },
+        {
+          "company": "EY ISRAEL",
+          "title": "Learn about AI-empowered career experiences at EY",
+          "page_location": "Select your locationLocal sites / Select your location",
+          "url": "https://www.ey.com/en_gl/careers/ai"
+        },
+        {
+          "company": "Fullpath",
+          "title": "DevSecOps Engineer Israel: Tel Aviv More Details",
+          "page_location": "Location Type (from Google maps) / Country/Region",
+          "url": "https://www.fullpath.com/careers/co/israel-tel-aviv/F3.578/devsecops-engineer/all/"
+        },
+        {
+          "company": "intuit",
+          "title": "Software Engineering",
+          "page_location": "EN-USUnited States (EN)Canada (EN)Canada (FR)India (EN) / EN-US",
+          "url": "https://www.intuit.com/careers/teams/software-engineering/"
+        },
+        {
+          "company": "intuit",
+          "title": "Data Science",
+          "page_location": "EN-USUnited States (EN)Canada (EN)Canada (FR)India (EN) / EN-US",
+          "url": "https://www.intuit.com/careers/teams/data-science/"
+        }
+      ],
+      "yoe_rejected_sample": [
+        {
+          "company": "AI21 Labs",
+          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+          "matched_phrase": "3+ years",
+          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
+        },
+        {
+          "company": "apple",
+          "title": "Firmware Bluetooth Engineer",
+          "matched_phrase": "5+ years of",
+          "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR"
+        },
+        {
+          "company": "apple",
+          "title": "ASIC Logic Design Engineer for Wireless Group",
+          "matched_phrase": "5+ years of hands-on",
+          "url": "https://jobs.apple.com/en-il/details/200697691-0865/asic-logic-design-engineer-for-wireless-group?team=HRDWR"
+        },
+        {
+          "company": "apple",
+          "title": "Machine Learning Data Researcher - Q",
+          "matched_phrase": "5+ years of industry",
+          "url": "https://jobs.apple.com/en-il/details/200665429-0865/machine-learning-data-researcher-q?team=MLAI"
+        },
+        {
+          "company": "apple",
+          "title": "BT MAC System Engineer",
+          "matched_phrase": "5+ years of",
+          "url": "https://jobs.apple.com/en-il/details/200697045-1451/bt-mac-system-engineer?team=HRDWR"
+        }
+      ],
+      "spa_failures_sample": [
+        {
+          "company": "Amazon",
+          "url": "https://www.amazon.jobs/en/search?base_query=&loc_query=Israel&country=ISR",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Elbit Systems Ltd",
+          "url": "https://elbitsystemscareer.com/jobs/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Haat",
+          "url": "https://careers.haat.delivery/open-positions",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Gavish",
+          "url": "https://gavish.com/careers/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Kendago",
+          "url": "https://www.kendago.com/career/",
+          "reason": "No job links found after rendering"
+        }
+      ],
+      "ai": {
+        "batches_sent": 16,
+        "http_429_count": 0,
+        "circuit_breaker_triggered": false,
+        "approved_jobs": [
+          {
+            "company": "Medtronic",
+            "title": "Algorithm Test Engineer – Student Position",
+            "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Caesarea-Haifa-Israel/Algorithm-Test-Engineer---Student-Position_R84212-1",
+            "location": "Caesarea, Israel",
+            "experience": "Student position requiring at least 1.5 years of studies remaining, fitting the 0-2 YOE range.",
+            "text_snippet": "Careers that change lives start here. Medtronic is a global leader in healthcare technology with a Mission to alleviate pain, restore health, and extend life. Our 95,000 employees work across more than 150 countries to put patients first — developing innovative medical technologies that improve the lives of 72+ million patients each year. Your unique talents will help shape the future of healthcare while building a career grounded in purpose, growth, and impact. A Day in the Life Across our global Neuroscience organization, we advance care for some of medicine’s most complex neurological and s"
+          },
+          {
+            "company": "Mobileye",
+            "title": "NOC Service Analyst (Student Position)",
+            "url": "https://jobs.eu.lever.co/mobileye/6892d38a-5370-4aa4-ac42-572e9afaeb25",
+            "location": "Jerusalem, Israel",
+            "experience": "Student position with at least four semesters remaining",
+            "text_snippet": "We're on the lookout for a\nNOC Engineer\nto join our team in Jerusalem and work with a team of NOC engineers to support the operation of the network operation center.\nOur NOC Engineers monitor, troubleshoot, and proactively manage customer engagements through technical analysis and outstanding communication skills in multiple channels.\n\\n\nWhat will your job look like?\nMonitor the network, servers, hardware, routers, switches, firewalls, and remote technologies.\nField incoming calls, help clients troubleshoot IT 1st level issues, diagnose network and server problems, and provide resolutions.\nOve"
+          }
+        ],
+        "rejected_sample": [
+          {
+            "company": "AI21 Labs",
+            "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+            "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
+            "location": "Tel Aviv",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years"
+          },
+          {
+            "company": "apple",
+            "title": "Firmware Bluetooth Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR",
+            "location": "Haifa",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          },
+          {
+            "company": "apple",
+            "title": "ASIC Logic Design Engineer for Wireless Group",
+            "url": "https://jobs.apple.com/en-il/details/200697691-0865/asic-logic-design-engineer-for-wireless-group?team=HRDWR",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
+          },
+          {
+            "company": "apple",
+            "title": "Machine Learning Data Researcher - Q",
+            "url": "https://jobs.apple.com/en-il/details/200665429-0865/machine-learning-data-researcher-q?team=MLAI",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of industry"
+          },
+          {
+            "company": "apple",
+            "title": "BT MAC System Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697045-1451/bt-mac-system-engineer?team=HRDWR",
+            "location": "Haifa",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          },
+          {
+            "company": "apple",
+            "title": "BT MAC System Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697045-0865/bt-mac-system-engineer?team=HRDWR",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "GenAI Security Researcher (UK)",
+            "url": "https://alice.io/positions/position-89_579",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years of"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "AI Child Safety Researcher",
+            "url": "https://alice.io/positions/position-38_576",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: Minimum 5 years of"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "AI Full-stack Engineer",
+            "url": "https://alice.io/positions/position-fe_474",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "GenAI Security Researcher",
+            "url": "https://alice.io/positions/position-8c_47a",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
+          }
+        ],
+        "final_approved_count": 1
+      },
+      "demoted_false_positives": [
+        {
+          "company": "Mobileye",
+          "title": "NOC Service Analyst (Student Position)",
+          "url": "https://jobs.eu.lever.co/mobileye/6892d38a-5370-4aa4-ac42-572e9afaeb25",
+          "location": "Jerusalem, Israel",
+          "experience": "Student position with at least four semesters remaining",
+          "text_snippet": "We're on the lookout for a\nNOC Engineer\nto join our team in Jerusalem and work with a team of NOC engineers to support the operation of the network operation center.\nOur NOC Engineers monitor, troubleshoot, and proactively manage customer engagements through technical analysis and outstanding communication skills in multiple channels.\n\\n\nWhat will your job look like?\nMonitor the network, servers, hardware, routers, switches, firewalls, and remote technologies.\nField incoming calls, help clients troubleshoot IT 1st level issues, diagnose network and server problems, and provide resolutions.\nOve",
+          "reason": "אמנם משרה ספציפית ומיקום תקין בישראל, אך תפקיד ה-NOC נופל תחת הקטגוריה המוחרגת של Technical Support / Operations, ולכן אינו תואם ל-target_roles.",
+          "failed_checks": []
+        }
+      ],
+      "conclusions": "ריצת הזחילה סובלת ממספר צווארי בקבוק מרכזיים: כשלים בטעינת אתרי SPA (כגון Amazon ו-Elbit) גרמו לאובדן משרות פוטנציאליות, חסימות HTTP 403 ו-429 פגעו ב-24 וב-9 אתרים בהתאמה, וסינון קפדני מדי של ניסיון (165 משרות) ומיקום (76 משרות) מציג שיעור גבוה של דחיות שגויות פוטנציאליות עקב בעיות חילוץ טקסטואלי.",
+      "recommendations": [
+        "יש לשפר את מנגנון ה-Playwright והרינדור עבור אתרי SPA (כגון Amazon ו-Elbit Systems) כדי למנוע הודעות 'No job links found after rendering' ולקלוט משרות נוספות.",
+        "מומלץ להוסיף מנגנון התמודדות עם שגיאות 403 ו-429 (כגון שימוש ב-Rotating Proxies והשהיות דינמיות) שכן זוהו 24 כשלונות מסוג 403 ו-9 מסוג 429.",
+        "יש לבצע בדיקה וכיול למסנן מיקום ה-URL או מילות המפתח (location_gate), מאחר שחלק מהדחיות ב-location_rejected_sample (כגון Fullpath) התרחשו למרות שהמיקום המקורי היה בישראל.",
+        "כדאי לחדד את ההבחנה של מודל ה-AI עבור משרות סטודנטים ותמיכה טכנית (כדוגמת NOC Service Analyst), כדי למנוע אישור שגוי של תפקידים הנופלים תחת קטגוריות מוחרגות כמו Operations או Technical Support."
+      ],
+      "second_judge": [
+        {
+          "job_index": 1,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "משרה ספציפית וממוקדת, מתאימה לתפקידי אלגוריתמים/פיתוח, דרישת הסטודנטים תואמת לטווח 0-2 שנות ניסיון, והמיקום בישראל (קיסריה/חיפה)."
+        },
+        {
+          "job_index": 2,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": false,
+          "reason": "אמנם משרה ספציפית ומיקום תקין בישראל, אך תפקיד ה-NOC נופל תחת הקטגוריה המוחרגת של Technical Support / Operations, ולכן אינו תואם ל-target_roles."
         }
       ],
       "audit_status": "completed"
