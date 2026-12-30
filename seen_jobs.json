@@ -2308,5 +2308,25 @@
     "url": "https://www.guesty.com/careers-open-positions/co/israel/08.774/data-scientist-product-builder/",
     "experience": "Data Scientist role with no minimum years requirement stated, defaults to true for 0-2 YOE range.",
     "discovered_at": "2026-12-29T14:38:45.652712+00:00"
+  },
+  {
+    "company": "Mobileye",
+    "title": "Deep Learning Algorithm Developer - SUN",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Ramat Gan, Israel",
+    "url": "https://jobs.eu.lever.co/mobileye/48bc6d00-8668-41e4-803d-22fe7c74fcf8",
+    "experience": "Requires 2+ years of experience (minimum 2 years, which is within 0-2 range).",
+    "discovered_at": "2026-12-30T14:30:47.103770+00:00"
+  },
+  {
+    "company": "Logica-it",
+    "title": "Data Engineer",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Tel Aviv - Yafo, Israel",
+    "url": "https://logica-it.com/jobs/22404/",
+    "experience": "Requires over 2 years of experience in Python and Big Data (minimum 2 years).",
+    "discovered_at": "2026-12-30T14:30:47.103820+00:00"
   }
 ]
